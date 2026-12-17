@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="493" viewBox="0 0 740 493" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Figure 3. Three inputs, one reconstruction target</title>
+<desc id="chart-desc">Three separate examples of Chemformer pretraining with chlorobenzene. Masking gives Clc1cc&lt;MASK&gt;1. Augmentation gives c1ccccc1Cl. Augmentation followed by masking gives c1cc&lt;MASK&gt;1Cl. Each mask replaces three consecutive aromatic carbon tokens in these examples. Each target is Clc1ccccc1. Sequence boundaries are omitted.</desc>
+<rect width="740" height="493" fill="#fff"/>
+<g font-family="Inter, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="8" y="19" font-size="11.5" font-weight="700" text-anchor="start" letter-spacing="1.65" fill="#146674">FIGURE 3</text>
+<path d="M87 14.5 L732 14.5" fill="none" stroke="#cedde3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="53" font-size="27" font-weight="700" text-anchor="start" letter-spacing="-0.62" fill="#142f42">Three inputs, one reconstruction target</text>
+<text x="8" y="81" font-size="14.5" font-weight="450" text-anchor="start" letter-spacing="-0.07" fill="#455d6d">Each input is a separate pretraining example for chlorobenzene.</text>
+<text x="8" y="134" font-size="17.5" font-weight="700" text-anchor="start" letter-spacing="-0.25" fill="#142f42">Masking</text>
+<text x="8" y="156" font-size="14" font-weight="450" text-anchor="start" letter-spacing="-0.07" fill="#455d6d">Hide three carbon tokens.</text>
+<g data-role="masking">
+<rect x="220" y="116.5" width="46.11" height="43" rx="5" fill="#d7f2e7" stroke="none" stroke-width="0"/>
+<text x="243.06" y="144.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#00725b" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">Cl</text>
+<rect x="271.11" y="116.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="294.17" y="144.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="322.22" y="116.5" width="46.11" height="43" rx="5" fill="#ffebd4" stroke="none" stroke-width="0"/>
+<text x="345.28" y="144.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">1</text>
+<rect x="373.33" y="116.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="396.39" y="144.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="424.44" y="116.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="447.5" y="144.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="475.56" y="116.5" width="148.33" height="43" rx="5" fill="#f3e8f7" stroke="#aa78bc" stroke-width="1.25" stroke-dasharray="4 3"/>
+<text x="549.72" y="143.76" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#6b397f" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">&lt;MASK&gt;</text>
+<rect x="628.89" y="116.5" width="46.11" height="43" rx="5" fill="#ffebd4" stroke="none" stroke-width="0"/>
+<text x="651.94" y="144.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">1</text>
+</g>
+<path d="M8 180.5 L675 180.5" fill="none" stroke="#cedde3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="218" font-size="17.5" font-weight="700" text-anchor="start" letter-spacing="-0.25" fill="#142f42">Augmentation</text>
+<text x="8" y="240" font-size="14" font-weight="450" text-anchor="start" letter-spacing="-0.07" fill="#455d6d">Start at a ring carbon.</text>
+<g data-role="augmentation">
+<rect x="220" y="200.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="243.06" y="228.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="271.11" y="200.5" width="46.11" height="43" rx="5" fill="#ffebd4" stroke="none" stroke-width="0"/>
+<text x="294.17" y="228.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">1</text>
+<rect x="322.22" y="200.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="345.28" y="228.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="373.33" y="200.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="396.39" y="228.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="424.44" y="200.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="447.5" y="228.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="475.56" y="200.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="498.61" y="228.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="526.67" y="200.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="549.72" y="228.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="577.78" y="200.5" width="46.11" height="43" rx="5" fill="#ffebd4" stroke="none" stroke-width="0"/>
+<text x="600.83" y="228.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">1</text>
+<rect x="628.89" y="200.5" width="46.11" height="43" rx="5" fill="#d7f2e7" stroke="none" stroke-width="0"/>
+<text x="651.94" y="228.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#00725b" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">Cl</text>
+</g>
+<path d="M8 264.5 L675 264.5" fill="none" stroke="#cedde3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="302" font-size="17.5" font-weight="700" text-anchor="start" letter-spacing="-0.25" fill="#142f42">Combined</text>
+<text x="8" y="324" font-size="14" font-weight="450" text-anchor="start" letter-spacing="-0.07" fill="#455d6d">Augment, then mask.</text>
+<g data-role="combined">
+<rect x="220" y="284.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="243.06" y="312.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="271.11" y="284.5" width="46.11" height="43" rx="5" fill="#ffebd4" stroke="none" stroke-width="0"/>
+<text x="294.17" y="312.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">1</text>
+<rect x="322.22" y="284.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="345.28" y="312.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="373.33" y="284.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="396.39" y="312.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="424.44" y="284.5" width="148.33" height="43" rx="5" fill="#f3e8f7" stroke="#aa78bc" stroke-width="1.25" stroke-dasharray="4 3"/>
+<text x="498.61" y="311.76" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#6b397f" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">&lt;MASK&gt;</text>
+<rect x="577.78" y="284.5" width="46.11" height="43" rx="5" fill="#ffebd4" stroke="none" stroke-width="0"/>
+<text x="600.83" y="312.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">1</text>
+<rect x="628.89" y="284.5" width="46.11" height="43" rx="5" fill="#d7f2e7" stroke="none" stroke-width="0"/>
+<text x="651.94" y="312.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#00725b" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">Cl</text>
+</g>
+<path d="M8 348.5 L675 348.5" fill="none" stroke="#8fb2b7" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="391" font-size="17.5" font-weight="700" text-anchor="start" letter-spacing="-0.25" fill="#146674">Shared target</text>
+<text x="8" y="413" font-size="14" font-weight="450" text-anchor="start" letter-spacing="-0.07" fill="#455d6d">Original SMILES string</text>
+<g data-role="target">
+<rect x="220" y="373.5" width="46.11" height="43" rx="5" fill="#d7f2e7" stroke="#00725b" stroke-width="1.25"/>
+<text x="243.06" y="401.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#00725b" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">Cl</text>
+<rect x="271.11" y="373.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="#20557e" stroke-width="1.25"/>
+<text x="294.17" y="401.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="322.22" y="373.5" width="46.11" height="43" rx="5" fill="#ffebd4" stroke="#a54c07" stroke-width="1.25"/>
+<text x="345.28" y="401.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">1</text>
+<rect x="373.33" y="373.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="#20557e" stroke-width="1.25"/>
+<text x="396.39" y="401.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="424.44" y="373.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="#20557e" stroke-width="1.25"/>
+<text x="447.5" y="401.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="475.56" y="373.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="#20557e" stroke-width="1.25"/>
+<text x="498.61" y="401.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="526.67" y="373.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="#20557e" stroke-width="1.25"/>
+<text x="549.72" y="401.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="577.78" y="373.5" width="46.11" height="43" rx="5" fill="#e6f0f8" stroke="#20557e" stroke-width="1.25"/>
+<text x="600.83" y="401.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">c</text>
+<rect x="628.89" y="373.5" width="46.11" height="43" rx="5" fill="#ffebd4" stroke="#a54c07" stroke-width="1.25"/>
+<text x="651.94" y="401.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-token="true">1</text>
+</g>
+<path d="M683 138 H710 q8 0 8 8 V387 q0 8 -8 8 H684" fill="none" stroke="#146674" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M683 222 L718 222" fill="none" stroke="#146674" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="718" cy="222" r="2.9" fill="#146674"/>
+<path d="M683 306 L718 306" fill="none" stroke="#146674" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="718" cy="306" r="2.9" fill="#146674"/>
+<path d="M690 390 l-7 5 l7 5" fill="none" stroke="#146674" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 435.5 L732 435.5" fill="none" stroke="#cedde3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="8" y="450" width="28" height="28" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="22" y="468.8" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">c</text>
+<rect x="39" y="450" width="28" height="28" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="53" y="468.8" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">c</text>
+<rect x="70" y="450" width="28" height="28" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="84" y="468.8" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">c</text>
+<path d="M106 464 L128 464" fill="none" stroke="#455d6d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M123 460 l5 4 l-5 4" fill="none" stroke="#455d6d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="137" y="450" width="88" height="28" rx="5" fill="#f3e8f7" stroke="#aa78bc" stroke-width="1.25" stroke-dasharray="4 3"/>
+<text x="181" y="468.48" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#6b397f" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">&lt;MASK&gt;</text>
+<text x="241" y="469" font-size="14.1" font-weight="450" text-anchor="start" letter-spacing="-0.14" fill="#455d6d">A single mask replaces three consecutive tokens in these examples.</text>
+</g></svg>

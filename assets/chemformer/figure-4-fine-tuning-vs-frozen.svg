@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="608" viewBox="0 0 740 608" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Figure 4. Two ways to predict solubility</title>
+<desc id="chart-desc">Chlorobenzene with Chemformer Base. Irwin and colleagues fine-tuned the encoder jointly with a neural regression head using three property datasets. The head reads the vector at the ESOL task token. Our benchmark uses a frozen encoder and averages nine SMILES vectors including the two ring markers. A separate ridge model learns from ESOL labels. Both readouts have 512 values. Sequence boundary markers are omitted.</desc>
+<rect width="740" height="608" fill="#ffffff"/>
+<g font-family="Inter, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="8" y="19" font-size="11.5" font-weight="700" text-anchor="start" letter-spacing="1.65" fill="#146674">FIGURE 4</text>
+<path d="M87 14.5 L732 14.5" fill="none" stroke="#cedde3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="53" font-size="27" font-weight="700" text-anchor="start" letter-spacing="-0.62" fill="#142f42">Two ways to predict solubility</text>
+<text x="8" y="80" font-size="14.5" font-weight="450" text-anchor="start" letter-spacing="-0.07" fill="#455d6d">Chlorobenzene with Chemformer Base</text>
+<path d="M370 104 L370 546" fill="none" stroke="#cedde3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-route="paper">
+<text x="182" y="112" font-size="11.5" font-weight="700" text-anchor="middle" letter-spacing="1.35" fill="#146674">ORIGINAL PAPER</text>
+<text x="182" y="140" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.45" fill="#142f42">Fine-tuning</text>
+<g data-role="tokens">
+<rect x="12" y="159" width="64" height="33" rx="4" fill="#f3e8f7" stroke="none" stroke-width="0"/>
+<text x="44" y="180.01" font-size="14.1" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#6b397f" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">&lt;ESOL&gt;</text>
+<rect x="79" y="159" width="27.67" height="33" rx="4" fill="#d7f2e7" stroke="none" stroke-width="0"/>
+<text x="92.83" y="180.46" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#00725b" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">Cl</text>
+<rect x="109.67" y="159" width="27.67" height="33" rx="4" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="123.5" y="180.46" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">c</text>
+<rect x="140.33" y="159" width="27.67" height="33" rx="4" fill="#ffebd4" stroke="none" stroke-width="0"/>
+<text x="154.17" y="180.46" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">1</text>
+<rect x="171" y="159" width="27.67" height="33" rx="4" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="184.83" y="180.46" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">c</text>
+<rect x="201.67" y="159" width="27.67" height="33" rx="4" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="215.5" y="180.46" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">c</text>
+<rect x="232.33" y="159" width="27.67" height="33" rx="4" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="246.17" y="180.46" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">c</text>
+<rect x="263" y="159" width="27.67" height="33" rx="4" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="276.83" y="180.46" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">c</text>
+<rect x="293.67" y="159" width="27.67" height="33" rx="4" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="307.5" y="180.46" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">c</text>
+<rect x="324.33" y="159" width="27.67" height="33" rx="4" fill="#ffebd4" stroke="none" stroke-width="0"/>
+<text x="338.17" y="180.46" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">1</text>
+</g>
+<path d="M44 194 L44 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M41.09 205.3 L44 210 L46.91 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92.83 194 L92.83 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M89.92 205.3 L92.83 210 L95.75 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M123.5 194 L123.5 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120.59 205.3 L123.5 210 L126.41 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M154.17 194 L154.17 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M151.25 205.3 L154.17 210 L157.08 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184.83 194 L184.83 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M181.92 205.3 L184.83 210 L187.75 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M215.5 194 L215.5 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M212.59 205.3 L215.5 210 L218.41 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M246.17 194 L246.17 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M243.25 205.3 L246.17 210 L249.08 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M276.83 194 L276.83 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M273.92 205.3 L276.83 210 L279.75 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M307.5 194 L307.5 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M304.59 205.3 L307.5 210 L310.41 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M338.17 194 L338.17 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M335.25 205.3 L338.17 210 L341.08 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-weights="updated">
+<rect x="12" y="213" width="340" height="62" rx="7" fill="#e4f3f1" stroke="none" stroke-width="0"/>
+<text x="182" y="238" font-size="17.2" font-weight="700" text-anchor="middle" letter-spacing="-0.22" fill="#142f42">Chemformer encoder</text>
+<g transform="translate(74,255)">
+<path d="M-6.3 -1.2 A6.4 6.4 0 0 1 5.7 -3 M5.7 -7 V-2.7 H1.4 M6.3 1.2 A6.4 6.4 0 0 1 -5.7 3 M-5.7 7 V2.7 H-1.4" fill="none" stroke="#146674" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="192" y="260" font-size="14" font-weight="550" text-anchor="middle" letter-spacing="-0.1" fill="#146674">Fine-tuned on three properties</text>
+</g>
+<g data-role="vectors">
+<path d="M44 277 L44 290.65" fill="none" stroke="#6b397f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M41.09 288.3 L44 293 L46.91 288.3 Z" fill="#6b397f" stroke="#6b397f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="12" y="296" width="64" height="31" rx="4" fill="#f3e8f7" stroke="#b489c2" stroke-width="0.95"/>
+<text x="44" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#6b397f" data-selected="true"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">ESOL</tspan></text>
+<path d="M92.83 277 L92.83 290.65" fill="none" stroke="#99aab3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M89.92 288.3 L92.83 293 L95.75 288.3 Z" fill="#99aab3" stroke="#99aab3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="79" y="296" width="27.67" height="31" rx="4" fill="#f1f3f5" stroke="#d9e1e6" stroke-width="0.95"/>
+<text x="92.83" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#607382" data-selected="false"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">1</tspan></text>
+<path d="M123.5 277 L123.5 290.65" fill="none" stroke="#99aab3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120.59 288.3 L123.5 293 L126.41 288.3 Z" fill="#99aab3" stroke="#99aab3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="109.67" y="296" width="27.67" height="31" rx="4" fill="#f1f3f5" stroke="#d9e1e6" stroke-width="0.95"/>
+<text x="123.5" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#607382" data-selected="false"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">2</tspan></text>
+<path d="M154.17 277 L154.17 290.65" fill="none" stroke="#99aab3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M151.25 288.3 L154.17 293 L157.08 288.3 Z" fill="#99aab3" stroke="#99aab3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="140.33" y="296" width="27.67" height="31" rx="4" fill="#f1f3f5" stroke="#d9e1e6" stroke-width="0.95"/>
+<text x="154.17" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#607382" data-selected="false"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">3</tspan></text>
+<path d="M184.83 277 L184.83 290.65" fill="none" stroke="#99aab3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M181.92 288.3 L184.83 293 L187.75 288.3 Z" fill="#99aab3" stroke="#99aab3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="171" y="296" width="27.67" height="31" rx="4" fill="#f1f3f5" stroke="#d9e1e6" stroke-width="0.95"/>
+<text x="184.83" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#607382" data-selected="false"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">4</tspan></text>
+<path d="M215.5 277 L215.5 290.65" fill="none" stroke="#99aab3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M212.59 288.3 L215.5 293 L218.41 288.3 Z" fill="#99aab3" stroke="#99aab3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="201.67" y="296" width="27.67" height="31" rx="4" fill="#f1f3f5" stroke="#d9e1e6" stroke-width="0.95"/>
+<text x="215.5" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#607382" data-selected="false"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">5</tspan></text>
+<path d="M246.17 277 L246.17 290.65" fill="none" stroke="#99aab3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M243.25 288.3 L246.17 293 L249.08 288.3 Z" fill="#99aab3" stroke="#99aab3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="232.33" y="296" width="27.67" height="31" rx="4" fill="#f1f3f5" stroke="#d9e1e6" stroke-width="0.95"/>
+<text x="246.17" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#607382" data-selected="false"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">6</tspan></text>
+<path d="M276.83 277 L276.83 290.65" fill="none" stroke="#99aab3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M273.92 288.3 L276.83 293 L279.75 288.3 Z" fill="#99aab3" stroke="#99aab3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="263" y="296" width="27.67" height="31" rx="4" fill="#f1f3f5" stroke="#d9e1e6" stroke-width="0.95"/>
+<text x="276.83" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#607382" data-selected="false"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">7</tspan></text>
+<path d="M307.5 277 L307.5 290.65" fill="none" stroke="#99aab3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M304.59 288.3 L307.5 293 L310.41 288.3 Z" fill="#99aab3" stroke="#99aab3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="293.67" y="296" width="27.67" height="31" rx="4" fill="#f1f3f5" stroke="#d9e1e6" stroke-width="0.95"/>
+<text x="307.5" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#607382" data-selected="false"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">8</tspan></text>
+<path d="M338.17 277 L338.17 290.65" fill="none" stroke="#99aab3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M335.25 288.3 L338.17 293 L341.08 288.3 Z" fill="#99aab3" stroke="#99aab3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="324.33" y="296" width="27.67" height="31" rx="4" fill="#f1f3f5" stroke="#d9e1e6" stroke-width="0.95"/>
+<text x="338.17" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#607382" data-selected="false"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">9</tspan></text>
+</g>
+<path d="M44 331 v4 q0 6 6 6 H176 q6 0 6 6" fill="none" stroke="#6b397f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M182 346 L182 357.2" fill="none" stroke="#6b397f" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178.53 354.4 L182 360 L185.47 354.4 Z" fill="#6b397f" stroke="#6b397f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="182" y="381" font-size="16.1" font-weight="650" text-anchor="middle" letter-spacing="-0.21" fill="#6b397f">Select the task token vector</text>
+<text x="182" y="403" font-size="14.2" font-weight="450" text-anchor="middle" letter-spacing="-0.09" fill="#455d6d">One vector with 512 values</text>
+<path d="M182 411 L182 429.2" fill="none" stroke="#455d6d" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178.53 426.4 L182 432 L185.47 426.4 Z" fill="#455d6d" stroke="#455d6d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-weights="updated">
+<rect x="12" y="435" width="340" height="62" rx="7" fill="#e4f3f1" stroke="none" stroke-width="0"/>
+<text x="182" y="460" font-size="17.2" font-weight="700" text-anchor="middle" letter-spacing="-0.22" fill="#142f42">MLP regression head</text>
+<g transform="translate(92,477)">
+<path d="M-6.3 -1.2 A6.4 6.4 0 0 1 5.7 -3 M5.7 -7 V-2.7 H1.4 M6.3 1.2 A6.4 6.4 0 0 1 -5.7 3 M-5.7 7 V2.7 H-1.4" fill="none" stroke="#146674" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="192" y="482" font-size="14" font-weight="550" text-anchor="middle" letter-spacing="-0.1" fill="#146674">Trained with the encoder</text>
+</g>
+<path d="M182 500 L182 517.2" fill="none" stroke="#455d6d" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178.53 514.4 L182 520 L185.47 514.4 Z" fill="#455d6d" stroke="#455d6d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="182" y="542" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="-0.24" fill="#142f42">Predicted solubility</text>
+</g>
+<g data-route="benchmark">
+<text x="558" y="112" font-size="11.5" font-weight="700" text-anchor="middle" letter-spacing="1.35" fill="#146674">OUR BENCHMARK</text>
+<text x="558" y="140" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.45" fill="#142f42">Frozen embeddings</text>
+<g data-role="tokens">
+<rect x="388" y="159" width="35.11" height="33" rx="4" fill="#d7f2e7" stroke="none" stroke-width="0"/>
+<text x="405.56" y="180.75" font-size="16.4" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#00725b" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">Cl</text>
+<rect x="426.11" y="159" width="35.11" height="33" rx="4" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="443.67" y="180.75" font-size="16.4" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">c</text>
+<rect x="464.22" y="159" width="35.11" height="33" rx="4" fill="#ffebd4" stroke="none" stroke-width="0"/>
+<text x="481.78" y="180.75" font-size="16.4" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">1</text>
+<rect x="502.33" y="159" width="35.11" height="33" rx="4" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="519.89" y="180.75" font-size="16.4" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">c</text>
+<rect x="540.44" y="159" width="35.11" height="33" rx="4" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="558" y="180.75" font-size="16.4" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">c</text>
+<rect x="578.56" y="159" width="35.11" height="33" rx="4" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="596.11" y="180.75" font-size="16.4" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">c</text>
+<rect x="616.67" y="159" width="35.11" height="33" rx="4" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="634.22" y="180.75" font-size="16.4" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">c</text>
+<rect x="654.78" y="159" width="35.11" height="33" rx="4" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="672.33" y="180.75" font-size="16.4" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">c</text>
+<rect x="692.89" y="159" width="35.11" height="33" rx="4" fill="#ffebd4" stroke="none" stroke-width="0"/>
+<text x="710.44" y="180.75" font-size="16.4" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace">1</text>
+</g>
+<path d="M405.56 194 L405.56 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M402.64 205.3 L405.56 210 L408.47 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M443.67 194 L443.67 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M440.75 205.3 L443.67 210 L446.58 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M481.78 194 L481.78 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M478.86 205.3 L481.78 210 L484.69 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M519.89 194 L519.89 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M516.97 205.3 L519.89 210 L522.8 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M558 194 L558 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M555.09 205.3 L558 210 L560.91 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M596.11 194 L596.11 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M593.2 205.3 L596.11 210 L599.03 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M634.22 194 L634.22 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M631.31 205.3 L634.22 210 L637.14 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M672.33 194 L672.33 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M669.42 205.3 L672.33 210 L675.25 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M710.44 194 L710.44 207.65" fill="none" stroke="#628692" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M707.53 205.3 L710.44 210 L713.36 205.3 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-weights="fixed">
+<rect x="388" y="213" width="340" height="62" rx="7" fill="#eef2f5" stroke="none" stroke-width="0"/>
+<text x="558" y="238" font-size="17.2" font-weight="700" text-anchor="middle" letter-spacing="-0.22" fill="#142f42">Chemformer encoder</text>
+<g transform="translate(478,255)">
+<path d="M-3.7 -1 V-4 a3.7 3.7 0 0 1 7.4 0 V-1" fill="none" stroke="#455d6d" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-6" y="-1.5" width="12" height="9" rx="1.8" fill="none" stroke="#455d6d" stroke-width="1.55"/>
+<path d="M0 2 L0 4" fill="none" stroke="#455d6d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="568" y="260" font-size="14" font-weight="550" text-anchor="middle" letter-spacing="-0.1" fill="#455d6d">Frozen during training</text>
+</g>
+<g data-role="vectors">
+<path d="M405.56 277 L405.56 290.65" fill="none" stroke="#146674" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M402.64 288.3 L405.56 293 L408.47 288.3 Z" fill="#146674" stroke="#146674" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="388" y="296" width="35.11" height="31" rx="4" fill="#e5f4f2" stroke="#84b9b5" stroke-width="0.95"/>
+<text x="405.56" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-selected="true"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">1</tspan></text>
+<path d="M443.67 277 L443.67 290.65" fill="none" stroke="#146674" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M440.75 288.3 L443.67 293 L446.58 288.3 Z" fill="#146674" stroke="#146674" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="426.11" y="296" width="35.11" height="31" rx="4" fill="#e5f4f2" stroke="#84b9b5" stroke-width="0.95"/>
+<text x="443.67" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-selected="true"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">2</tspan></text>
+<path d="M481.78 277 L481.78 290.65" fill="none" stroke="#146674" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M478.86 288.3 L481.78 293 L484.69 288.3 Z" fill="#146674" stroke="#146674" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="464.22" y="296" width="35.11" height="31" rx="4" fill="#e5f4f2" stroke="#84b9b5" stroke-width="0.95"/>
+<text x="481.78" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-selected="true"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">3</tspan></text>
+<path d="M519.89 277 L519.89 290.65" fill="none" stroke="#146674" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M516.97 288.3 L519.89 293 L522.8 288.3 Z" fill="#146674" stroke="#146674" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="502.33" y="296" width="35.11" height="31" rx="4" fill="#e5f4f2" stroke="#84b9b5" stroke-width="0.95"/>
+<text x="519.89" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-selected="true"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">4</tspan></text>
+<path d="M558 277 L558 290.65" fill="none" stroke="#146674" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M555.09 288.3 L558 293 L560.91 288.3 Z" fill="#146674" stroke="#146674" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="540.44" y="296" width="35.11" height="31" rx="4" fill="#e5f4f2" stroke="#84b9b5" stroke-width="0.95"/>
+<text x="558" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-selected="true"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">5</tspan></text>
+<path d="M596.11 277 L596.11 290.65" fill="none" stroke="#146674" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M593.2 288.3 L596.11 293 L599.03 288.3 Z" fill="#146674" stroke="#146674" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="578.56" y="296" width="35.11" height="31" rx="4" fill="#e5f4f2" stroke="#84b9b5" stroke-width="0.95"/>
+<text x="596.11" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-selected="true"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">6</tspan></text>
+<path d="M634.22 277 L634.22 290.65" fill="none" stroke="#146674" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M631.31 288.3 L634.22 293 L637.14 288.3 Z" fill="#146674" stroke="#146674" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="616.67" y="296" width="35.11" height="31" rx="4" fill="#e5f4f2" stroke="#84b9b5" stroke-width="0.95"/>
+<text x="634.22" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-selected="true"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">7</tspan></text>
+<path d="M672.33 277 L672.33 290.65" fill="none" stroke="#146674" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M669.42 288.3 L672.33 293 L675.25 288.3 Z" fill="#146674" stroke="#146674" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="654.78" y="296" width="35.11" height="31" rx="4" fill="#e5f4f2" stroke="#84b9b5" stroke-width="0.95"/>
+<text x="672.33" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-selected="true"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">8</tspan></text>
+<path d="M710.44 277 L710.44 290.65" fill="none" stroke="#146674" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M707.53 288.3 L710.44 293 L713.36 288.3 Z" fill="#146674" stroke="#146674" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="692.89" y="296" width="35.11" height="31" rx="4" fill="#e5f4f2" stroke="#84b9b5" stroke-width="0.95"/>
+<text x="710.44" y="315.5" font-size="15.3" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-selected="true"><tspan font-style="italic">h</tspan><tspan font-size="10.2" dy="3.7">9</tspan></text>
+</g>
+<path d="M405.56 331 v4 q0 6 6 6 H704.44 q6 0 6 -6 v-4" fill="none" stroke="#146674" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M558 341 L558 357.2" fill="none" stroke="#146674" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M554.53 354.4 L558 360 L561.47 354.4 Z" fill="#146674" stroke="#146674" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="558" y="381" font-size="16.1" font-weight="650" text-anchor="middle" letter-spacing="-0.21" fill="#146674">Average all nine SMILES vectors</text>
+<text x="558" y="403" font-size="14.2" font-weight="450" text-anchor="middle" letter-spacing="-0.09" fill="#455d6d">One vector with 512 values</text>
+<path d="M558 411 L558 429.2" fill="none" stroke="#455d6d" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M554.53 426.4 L558 432 L561.47 426.4 Z" fill="#455d6d" stroke="#455d6d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-weights="updated">
+<rect x="388" y="435" width="340" height="62" rx="7" fill="#e4f3f1" stroke="none" stroke-width="0"/>
+<text x="558" y="460" font-size="17.2" font-weight="700" text-anchor="middle" letter-spacing="-0.22" fill="#142f42">Ridge regression</text>
+<g transform="translate(480,477)">
+<path d="M-6.3 -1.2 A6.4 6.4 0 0 1 5.7 -3 M5.7 -7 V-2.7 H1.4 M6.3 1.2 A6.4 6.4 0 0 1 -5.7 3 M-5.7 7 V2.7 H-1.4" fill="none" stroke="#146674" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="568" y="482" font-size="14" font-weight="550" text-anchor="middle" letter-spacing="-0.1" fill="#146674">Fitted on ESOL labels</text>
+</g>
+<path d="M558 500 L558 517.2" fill="none" stroke="#455d6d" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M554.53 514.4 L558 520 L561.47 514.4 Z" fill="#455d6d" stroke="#455d6d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="558" y="542" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="-0.24" fill="#142f42">Predicted solubility</text>
+</g>
+<path d="M8 567 L732 567" fill="none" stroke="#cedde3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="370" y="593" font-size="13.4" font-weight="450" text-anchor="middle" letter-spacing="-0.05" fill="#455d6d">Start and end markers are omitted. The mean includes both ring closure tokens.</text>
+</g></svg>

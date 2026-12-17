@@ -153,6 +153,18 @@ title: Chem Blog
   <div class="home-grid">
 
     <a class="home-card"
+       href="{{ '/chemformer.html' | relative_url }}">
+      <span class="home-tag">Pretrained Models</span>
+      <h3>Understanding Chemformer: From SMILES to Molecular Embeddings</h3>
+      <p>
+        Follow chlorobenzene from a SMILES string to a solubility
+        prediction, then compare Chemformer Base and Large on ESOL.
+        Includes a Python example.
+      </p>
+      <span class="home-link">Read article →</span>
+    </a>
+
+    <a class="home-card"
        href="{{ '/esol-results.html' | relative_url }}">
       <span class="home-tag">Benchmark Results</span>
       <h3>Do Molecular Embeddings Outperform Morgan Fingerprints on ESOL?</h3>

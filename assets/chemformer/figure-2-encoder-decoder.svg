@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="704" viewBox="0 0 740 704" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Figure 2. How Chemformer predicts the next token</title>
+<desc id="chart-desc">One reconstruction step for chlorobenzene. Chemformer Base encodes c1ccccc1Cl with start and end markers into eleven vectors of 512 values each. The decoder uses masked self-attention over the start marker and Clc1, then cross-attention to the encoder vectors. It assigns probabilities to 523 tokens. The next target in Clc1ccccc1 is c. Later target positions are hidden at this step.</desc>
+<rect width="740" height="704" fill="#fff"/>
+<g font-family="Inter, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="8" y="19" font-size="11.5" font-weight="700" text-anchor="start" letter-spacing="1.65" fill="#146674">FIGURE 2</text>
+<path d="M87 14.5 L732 14.5" fill="none" stroke="#cedde3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="53" font-size="27" font-weight="700" text-anchor="start" letter-spacing="-0.62" fill="#142f42">How Chemformer predicts the next token</text>
+<text x="8" y="91" font-size="16.5" font-weight="650" text-anchor="start" letter-spacing="-0.23" fill="#142f42">Encoder input</text>
+<text x="732" y="91" font-size="14" font-weight="500" text-anchor="end" letter-spacing="0" fill="#455d6d">Chlorobenzene · Chemformer Base</text>
+<g data-role="encoder-input">
+<rect x="8" y="104" width="60.36" height="40" rx="5" fill="#eef1f4" stroke="none" stroke-width="0"/>
+<text x="38.18" y="130.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#455d6d" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="1">^</text>
+<rect x="74.36" y="104" width="60.36" height="40" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="104.55" y="130.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="2">c</text>
+<rect x="140.73" y="104" width="60.36" height="40" rx="5" fill="#ffebd4" stroke="none" stroke-width="0"/>
+<text x="170.91" y="130.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="3">1</text>
+<rect x="207.09" y="104" width="60.36" height="40" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="237.27" y="130.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="4">c</text>
+<rect x="273.45" y="104" width="60.36" height="40" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="303.64" y="130.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="5">c</text>
+<rect x="339.82" y="104" width="60.36" height="40" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="370" y="130.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="6">c</text>
+<rect x="406.18" y="104" width="60.36" height="40" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="436.36" y="130.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="7">c</text>
+<rect x="472.55" y="104" width="60.36" height="40" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="502.73" y="130.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="8">c</text>
+<rect x="538.91" y="104" width="60.36" height="40" rx="5" fill="#ffebd4" stroke="none" stroke-width="0"/>
+<text x="569.09" y="130.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="9">1</text>
+<rect x="605.27" y="104" width="60.36" height="40" rx="5" fill="#d7f2e7" stroke="none" stroke-width="0"/>
+<text x="635.45" y="130.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#00725b" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="10">Cl</text>
+<rect x="671.64" y="104" width="60.36" height="40" rx="5" fill="#eef1f4" stroke="none" stroke-width="0"/>
+<text x="701.82" y="130.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#455d6d" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="11">&amp;</text>
+</g>
+<path d="M38.18 146 L38.18 162.5" fill="none" stroke="#628692" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35.08 160 L38.18 165 L41.28 160 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M104.55 146 L104.55 162.5" fill="none" stroke="#628692" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M101.45 160 L104.55 165 L107.65 160 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170.91 146 L170.91 162.5" fill="none" stroke="#628692" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.81 160 L170.91 165 L174.01 160 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M237.27 146 L237.27 162.5" fill="none" stroke="#628692" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M234.17 160 L237.27 165 L240.37 160 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M303.64 146 L303.64 162.5" fill="none" stroke="#628692" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300.54 160 L303.64 165 L306.74 160 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370 146 L370 162.5" fill="none" stroke="#628692" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M366.9 160 L370 165 L373.1 160 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M436.36 146 L436.36 162.5" fill="none" stroke="#628692" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M433.26 160 L436.36 165 L439.46 160 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M502.73 146 L502.73 162.5" fill="none" stroke="#628692" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M499.63 160 L502.73 165 L505.83 160 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M569.09 146 L569.09 162.5" fill="none" stroke="#628692" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M565.99 160 L569.09 165 L572.19 160 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M635.45 146 L635.45 162.5" fill="none" stroke="#628692" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M632.35 160 L635.45 165 L638.55 160 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M701.82 146 L701.82 162.5" fill="none" stroke="#628692" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M698.72 160 L701.82 165 L704.92 160 Z" fill="#628692" stroke="#628692" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="8" y="168" width="724" height="73" rx="8" fill="#e4f3f1" stroke="none" stroke-width="0"/>
+<text x="370" y="196" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="-0.24" fill="#146674">Encoder</text>
+<text x="370" y="222" font-size="15.2" font-weight="500" text-anchor="middle" letter-spacing="-0.1" fill="#142f42">Self-attention across the full input sequence</text>
+<path d="M38.18 242 L38.18 258.5" fill="none" stroke="#478688" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35.08 256 L38.18 261 L41.28 256 Z" fill="#478688" stroke="#478688" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M104.55 242 L104.55 258.5" fill="none" stroke="#478688" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M101.45 256 L104.55 261 L107.65 256 Z" fill="#478688" stroke="#478688" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170.91 242 L170.91 258.5" fill="none" stroke="#478688" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.81 256 L170.91 261 L174.01 256 Z" fill="#478688" stroke="#478688" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M237.27 242 L237.27 258.5" fill="none" stroke="#478688" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M234.17 256 L237.27 261 L240.37 256 Z" fill="#478688" stroke="#478688" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M303.64 242 L303.64 258.5" fill="none" stroke="#478688" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300.54 256 L303.64 261 L306.74 256 Z" fill="#478688" stroke="#478688" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370 242 L370 258.5" fill="none" stroke="#478688" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M366.9 256 L370 261 L373.1 256 Z" fill="#478688" stroke="#478688" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M436.36 242 L436.36 258.5" fill="none" stroke="#478688" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M433.26 256 L436.36 261 L439.46 256 Z" fill="#478688" stroke="#478688" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M502.73 242 L502.73 258.5" fill="none" stroke="#478688" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M499.63 256 L502.73 261 L505.83 256 Z" fill="#478688" stroke="#478688" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M569.09 242 L569.09 258.5" fill="none" stroke="#478688" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M565.99 256 L569.09 261 L572.19 256 Z" fill="#478688" stroke="#478688" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M635.45 242 L635.45 258.5" fill="none" stroke="#478688" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M632.35 256 L635.45 261 L638.55 256 Z" fill="#478688" stroke="#478688" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M701.82 242 L701.82 258.5" fill="none" stroke="#478688" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M698.72 256 L701.82 261 L704.92 256 Z" fill="#478688" stroke="#478688" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-role="contextual-vectors">
+<rect x="8" y="264" width="60.36" height="39" rx="5" fill="#f1f8f7" stroke="#aed1cd" stroke-width="1"/>
+<text x="38.18" y="288.5" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-position="1"><tspan font-style="italic">h</tspan><tspan font-size="12" dy="4">1</tspan></text>
+<rect x="74.36" y="264" width="60.36" height="39" rx="5" fill="#f1f8f7" stroke="#aed1cd" stroke-width="1"/>
+<text x="104.55" y="288.5" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-position="2"><tspan font-style="italic">h</tspan><tspan font-size="12" dy="4">2</tspan></text>
+<rect x="140.73" y="264" width="60.36" height="39" rx="5" fill="#f1f8f7" stroke="#aed1cd" stroke-width="1"/>
+<text x="170.91" y="288.5" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-position="3"><tspan font-style="italic">h</tspan><tspan font-size="12" dy="4">3</tspan></text>
+<rect x="207.09" y="264" width="60.36" height="39" rx="5" fill="#f1f8f7" stroke="#aed1cd" stroke-width="1"/>
+<text x="237.27" y="288.5" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-position="4"><tspan font-style="italic">h</tspan><tspan font-size="12" dy="4">4</tspan></text>
+<rect x="273.45" y="264" width="60.36" height="39" rx="5" fill="#f1f8f7" stroke="#aed1cd" stroke-width="1"/>
+<text x="303.64" y="288.5" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-position="5"><tspan font-style="italic">h</tspan><tspan font-size="12" dy="4">5</tspan></text>
+<rect x="339.82" y="264" width="60.36" height="39" rx="5" fill="#f1f8f7" stroke="#aed1cd" stroke-width="1"/>
+<text x="370" y="288.5" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-position="6"><tspan font-style="italic">h</tspan><tspan font-size="12" dy="4">6</tspan></text>
+<rect x="406.18" y="264" width="60.36" height="39" rx="5" fill="#f1f8f7" stroke="#aed1cd" stroke-width="1"/>
+<text x="436.36" y="288.5" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-position="7"><tspan font-style="italic">h</tspan><tspan font-size="12" dy="4">7</tspan></text>
+<rect x="472.55" y="264" width="60.36" height="39" rx="5" fill="#f1f8f7" stroke="#aed1cd" stroke-width="1"/>
+<text x="502.73" y="288.5" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-position="8"><tspan font-style="italic">h</tspan><tspan font-size="12" dy="4">8</tspan></text>
+<rect x="538.91" y="264" width="60.36" height="39" rx="5" fill="#f1f8f7" stroke="#aed1cd" stroke-width="1"/>
+<text x="569.09" y="288.5" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-position="9"><tspan font-style="italic">h</tspan><tspan font-size="12" dy="4">9</tspan></text>
+<rect x="605.27" y="264" width="60.36" height="39" rx="5" fill="#f1f8f7" stroke="#aed1cd" stroke-width="1"/>
+<text x="635.45" y="288.5" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-position="10"><tspan font-style="italic">h</tspan><tspan font-size="12" dy="4">10</tspan></text>
+<rect x="671.64" y="264" width="60.36" height="39" rx="5" fill="#f1f8f7" stroke="#aed1cd" stroke-width="1"/>
+<text x="701.82" y="288.5" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#146674" data-position="11"><tspan font-style="italic">h</tspan><tspan font-size="12" dy="4">11</tspan></text>
+</g>
+<path d="M38.18 308 V314 q0 5 5 5 H696.82 q5 0 5 -5 V308" fill="none" stroke="#146674" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M551 319 L551 338.5" fill="none" stroke="#146674" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M547.9 336 L551 341 L554.1 336 Z" fill="#146674" stroke="#146674" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="189" y="357" font-size="16" font-weight="650" text-anchor="middle" letter-spacing="-0.2" fill="#142f42">Decoder input</text>
+<g data-role="decoder-input">
+<rect x="84" y="369" width="48" height="38" rx="5" fill="#eef1f4" stroke="none" stroke-width="0"/>
+<text x="108" y="394.4" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#455d6d" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="1">^</text>
+<rect x="138" y="369" width="48" height="38" rx="5" fill="#d7f2e7" stroke="none" stroke-width="0"/>
+<text x="162" y="394.4" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#00725b" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="2">Cl</text>
+<rect x="192" y="369" width="48" height="38" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="216" y="394.4" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="3">c</text>
+<rect x="246" y="369" width="48" height="38" rx="5" fill="#ffebd4" stroke="none" stroke-width="0"/>
+<text x="270" y="394.4" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="4">1</text>
+</g>
+<text x="551" y="357" font-size="16" font-weight="650" text-anchor="middle" letter-spacing="-0.25" fill="#146674">11 contextual vectors</text>
+<text x="551" y="388" font-size="15" font-weight="450" text-anchor="middle" letter-spacing="0" fill="#455d6d">512 values each</text>
+<path d="M189 411 L189 430.7" fill="none" stroke="#20557e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184.91 427.4 L189 434 L193.09 427.4 Z" fill="#20557e" stroke="#20557e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M551 403 L551 430.7" fill="none" stroke="#146674" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M546.91 427.4 L551 434 L555.09 427.4 Z" fill="#146674" stroke="#146674" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="8" y="435" width="724" height="113" rx="8" fill="#edf3fa" stroke="none" stroke-width="0"/>
+<text x="370" y="464" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="-0.24" fill="#20557e">Decoder</text>
+<text x="189" y="498" font-size="16.5" font-weight="650" text-anchor="middle" letter-spacing="-0.25" fill="#20557e">Masked self-attention</text>
+<text x="551" y="498" font-size="16.5" font-weight="650" text-anchor="middle" letter-spacing="-0.25" fill="#20557e">Cross-attention</text>
+<text x="189" y="523" font-size="14.6" font-weight="450" text-anchor="middle" letter-spacing="0" fill="#142f42">Uses earlier target tokens</text>
+<text x="551" y="523" font-size="14.6" font-weight="450" text-anchor="middle" letter-spacing="0" fill="#142f42">Uses the encoder output</text>
+<path d="M347 501 L393 501" fill="none" stroke="#20557e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M387.0 496 l6 5 l-6 5" fill="none" stroke="#20557e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M551 548 V561 q0 6 -6 6 H309.64 q-6 0 -6 6" fill="none" stroke="#20557e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M303.64 573 L303.64 608.7" fill="none" stroke="#20557e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M299.54 605.4 L303.64 612 L307.73 605.4 Z" fill="#20557e" stroke="#20557e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="604" font-size="16.4" font-weight="650" text-anchor="start" letter-spacing="-0.23" fill="#142f42">Target sequence</text>
+<text x="732" y="604" font-size="14.1" font-weight="500" text-anchor="end" letter-spacing="-0.14" fill="#455d6d">The decoder scores 523 possible next tokens.</text>
+<g data-role="target">
+<rect x="8" y="617" width="60.36" height="40" rx="5" fill="#eef1f4" stroke="none" stroke-width="0"/>
+<text x="38.18" y="643.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#455d6d" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="1">^</text>
+<rect x="74.36" y="617" width="60.36" height="40" rx="5" fill="#d7f2e7" stroke="none" stroke-width="0"/>
+<text x="104.55" y="643.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#00725b" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="2">Cl</text>
+<rect x="140.73" y="617" width="60.36" height="40" rx="5" fill="#e6f0f8" stroke="none" stroke-width="0"/>
+<text x="170.91" y="643.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#20557e" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="3">c</text>
+<rect x="207.09" y="617" width="60.36" height="40" rx="5" fill="#ffebd4" stroke="none" stroke-width="0"/>
+<text x="237.27" y="643.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#a54c07" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="4">1</text>
+<rect x="273.45" y="617" width="60.36" height="40" rx="5" fill="#20557e" stroke="none" stroke-width="0"/>
+<text x="303.64" y="643.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#ffffff" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="5">c</text>
+<rect x="339.82" y="617" width="60.36" height="40" rx="5" fill="#f0f3f5" stroke="none" stroke-width="0"/>
+<text x="370" y="643.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#586c79" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="6">c</text>
+<rect x="406.18" y="617" width="60.36" height="40" rx="5" fill="#f0f3f5" stroke="none" stroke-width="0"/>
+<text x="436.36" y="643.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#586c79" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="7">c</text>
+<rect x="472.55" y="617" width="60.36" height="40" rx="5" fill="#f0f3f5" stroke="none" stroke-width="0"/>
+<text x="502.73" y="643.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#586c79" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="8">c</text>
+<rect x="538.91" y="617" width="60.36" height="40" rx="5" fill="#f0f3f5" stroke="none" stroke-width="0"/>
+<text x="569.09" y="643.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#586c79" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="9">c</text>
+<rect x="605.27" y="617" width="60.36" height="40" rx="5" fill="#f0f3f5" stroke="none" stroke-width="0"/>
+<text x="635.45" y="643.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#586c79" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="10">1</text>
+<rect x="671.64" y="617" width="60.36" height="40" rx="5" fill="#f0f3f5" stroke="none" stroke-width="0"/>
+<text x="701.82" y="643.72" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="-0.2" fill="#586c79" font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" data-position="11">&amp;</text>
+</g>
+<path d="M9 663 L266.45 663" fill="none" stroke="#cedde3" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="137.73" y="685" font-size="14" font-weight="500" text-anchor="middle" letter-spacing="-0.18" fill="#455d6d">Previous tokens</text>
+<path d="M274.45 663 L332.82 663" fill="none" stroke="#20557e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="303.64" y="685" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="-0.18" fill="#20557e">Next target</text>
+<path d="M340.82 663 L731 663" fill="none" stroke="#cedde3" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="535.91" y="685" font-size="14" font-weight="500" text-anchor="middle" letter-spacing="-0.18" fill="#455d6d">Later tokens</text>
+</g></svg>
