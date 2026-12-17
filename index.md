@@ -153,6 +153,18 @@ title: Chem Blog
   <div class="home-grid">
 
     <a class="home-card"
+       href="{{ '/benchmark-methods.html' | relative_url }}">
+      <span class="home-tag">Benchmark Methods</span>
+      <h3>Benchmarking Molecular Embeddings</h3>
+      <p>
+        How we compare frozen embeddings with Morgan fingerprints
+        across 19 datasets, from splitting molecules to testing
+        whether performance differences are significant.
+      </p>
+      <span class="home-link">Read article →</span>
+    </a>
+
+    <a class="home-card"
        href="{{ '/uspto-reactions.html' | relative_url }}">
       <span class="home-tag">Reaction Data</span>
       <h3>From Chemical Patents to Reaction Data</h3>
