@@ -1181,3 +1181,6 @@ No strategy answers every scientific question. Group-aware random splitting prot
 | Pairwise scaffold overlap in the scaffold split | 0 in all three comparisons |
 
 
+---
+
+**[Read the ESOL benchmark results →](./esol-results.html)**
