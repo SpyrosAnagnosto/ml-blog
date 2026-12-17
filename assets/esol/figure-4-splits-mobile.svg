@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="581" viewBox="0 0 360 581" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Figure 4. Test RMSE by splitting strategy on ESOL</title>
+<desc id="chart-desc">The horizontal axis shows grouped-random RMSE, the vertical axis shows scaffold RMSE. Circles represent linear, squares main-flexible, and triangles SVR. Primary markers are solid, supplementary markers are hollow. All 45 points are above the equal-error line. Each original representation and prediction track has a higher mean test RMSE under scaffold splitting. ChemBERTa 77M-MTR shows the largest increase, 75.8 percent on the main-flexible track.</desc>
+<rect width="360" height="581" fill="#ffffff"/>
+<g font-family="Inter, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="5" y="19" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.65" fill="#146674">FIGURE 4</text>
+<rect x="84" y="14" width="271" height="1" rx="0" fill="#cedde3"/>
+<text x="5" y="52" text-anchor="start" font-size="22" font-weight="700" letter-spacing="-0.55" fill="#142f42">Test RMSE by splitting strategy</text>
+<text x="5" y="76" text-anchor="start" font-size="13" font-weight="400" letter-spacing="0" fill="#455d6d">ESOL  ·  Mean over five repetitions. Lower is better.</text>
+<circle cx="12" cy="99" r="3.8640000000000003" fill="#4b6379" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+<text x="24" y="104" text-anchor="start" font-size="13.5" font-weight="600" letter-spacing="0" fill="#142f42">Linear</text>
+<rect x="106.43" y="95.43" width="7.14" height="7.14" rx=".45" fill="#006e86" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+<text x="122" y="104" text-anchor="start" font-size="13.5" font-weight="600" letter-spacing="0" fill="#142f42">Main-flexible</text>
+<path d="M265 94.338l4.368 7.896 h-8.736 Z" fill="#904268" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+<text x="277" y="104" text-anchor="start" font-size="13.5" font-weight="600" letter-spacing="0" fill="#142f42">SVR</text>
+<circle cx="12" cy="126" r="3.8640000000000003" fill="#142f42" fill-opacity="0.85" stroke="#142f42" stroke-width="1.3"/>
+<text x="24" y="131" text-anchor="start" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">Primary</text>
+<circle cx="110" cy="126" r="3.8640000000000003" fill="none" fill-opacity="0.85" stroke="#142f42" stroke-width="1.3"/>
+<text x="122" y="131" text-anchor="start" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">Supplementary</text>
+<path d="M41 172 H342 L41 473Z" fill="#eef6f6"/>
+<path d="M41.0 172L41.0 473.0" stroke="#d7e4e6" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M41 473.0L41.0 473.0" stroke="#d7e4e6" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M41.0 473L41.0 477" stroke="#a1b5bf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="41.0" y="493" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.6</text>
+<text x="34" y="477.5" text-anchor="end" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.6</text>
+<path d="M116.25 172L116.25 397.75" stroke="#d7e4e6" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M41 397.75L116.25 397.75" stroke="#d7e4e6" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M116.25 473L116.25 477" stroke="#a1b5bf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="116.25" y="493" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.8</text>
+<text x="34" y="402.25" text-anchor="end" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.8</text>
+<path d="M191.5 172L191.5 322.5" stroke="#d7e4e6" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M41 322.5L191.5 322.5" stroke="#d7e4e6" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M191.5 473L191.5 477" stroke="#a1b5bf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="191.5" y="493" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.0</text>
+<text x="34" y="327.0" text-anchor="end" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.0</text>
+<path d="M266.75 172L266.75 247.25" stroke="#d7e4e6" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M41 247.25L266.75 247.25" stroke="#d7e4e6" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M266.75 473L266.75 477" stroke="#a1b5bf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="266.75" y="493" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.2</text>
+<text x="34" y="251.75" text-anchor="end" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.2</text>
+<path d="M342.0 172L342.0 172.0" stroke="#d7e4e6" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M41 172.0L342.0 172.0" stroke="#d7e4e6" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M342.0 473L342.0 477" stroke="#a1b5bf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="342.0" y="493" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.4</text>
+<text x="34" y="176.5" text-anchor="end" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.4</text>
+<path d="M41 473L342 473" stroke="#8ba3ae" stroke-width="1.25" fill="none" stroke-dasharray="none"/>
+<path d="M41 172L41 473" stroke="#8ba3ae" stroke-width="1.25" fill="none" stroke-dasharray="none"/>
+<path d="M41 473L342 172" stroke="#527586" stroke-width="1.6" fill="none" stroke-dasharray="6 5"/>
+<text x="191.5" y="517" text-anchor="middle" font-size="14" font-weight="600" letter-spacing="0" fill="#142f42">Grouped-random RMSE</text>
+<text x="41" y="157" text-anchor="start" font-size="13" font-weight="600" letter-spacing="0" fill="#142f42">Scaffold RMSE</text>
+<g transform="rotate(-45 263.74 250.26)">
+<text x="263.74" y="267.26" text-anchor="middle" font-size="11" font-weight="600" letter-spacing="0" fill="#455d6d">Equal RMSE</text>
+</g>
+<text x="49" y="188" text-anchor="start" font-size="12" font-weight="700" letter-spacing="0" fill="#142f42">ChemBERTa 77M-MTR</text>
+<text x="108.08166655584571" y="210.8652871031772" text-anchor="start" font-size="11.8" font-weight="600" letter-spacing="0" fill="#4b6379">+72.7%</text>
+<text x="83.53358167800508" y="245.22934478219707" text-anchor="start" font-size="11.8" font-weight="600" letter-spacing="0" fill="#006e86">+75.8%</text>
+<path d="M81.05829689156661 335.58321360648847L70.05829689156661 313.58321360648847" stroke="#97758a" stroke-width="1.1" fill="none" stroke-dasharray="none"/>
+<text x="49.05829689156661" y="307.58321360648847" text-anchor="start" font-size="11.8" font-weight="600" letter-spacing="0" fill="#904268">+34.2%</text>
+<g data-grouped="1.194797060893226" data-scaffold="1.3508053068885628" data-model="Morgan" data-track="Linear"><title>Morgan, Linear. Grouped-random 1.195. Scaffold 1.351. Increase 13.1%.</title>
+<circle cx="264.79239416107623" cy="190.50950328317828" r="2.6220000000000003" fill="#4b6379" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+</g>
+<g data-grouped="1.0716924992580374" data-scaffold="1.27565013372591" data-model="Morgan" data-track="Main-flexible"><title>Morgan, Main-flexible. Grouped-random 1.072. Scaffold 1.276. Increase 19.0%.</title>
+<rect x="216.0518028458366" y="216.36413718562633" width="4.845" height="4.845" rx=".45" fill="#006e86" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+</g>
+<g data-grouped="1.0698983839382414" data-scaffold="1.264771203311387" data-model="Morgan" data-track="SVR"><title>Morgan, SVR. Grouped-random 1.070. Scaffold 1.265. Increase 18.2%.</title>
+<path d="M217.79926695676335 219.71633475409067l2.9640000000000004 5.358 h-5.928000000000001 Z" fill="#904268" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.9964515520829215" data-scaffold="1.1737694354077823" data-model="ChemBERTa 100M-MLM" data-track="Linear"><title>ChemBERTa 100M-MLM, Linear. Grouped-random 0.996. Scaffold 1.174. Increase 17.8%.</title>
+<circle cx="190.1648964711992" cy="257.1192499278219" r="2.6220000000000003" fill="#4b6379" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.9870316347831357" data-scaffold="1.1121681253937195" data-model="ChemBERTa 100M-MLM" data-track="Main-flexible"><title>ChemBERTa 100M-MLM, Main-flexible. Grouped-random 0.987. Scaffold 1.112. Increase 12.7%.</title>
+<rect x="184.1981525871548" y="277.87424282061306" width="4.845" height="4.845" rx=".45" fill="#006e86" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.9926414012242407" data-scaffold="1.1802003609910234" data-model="ChemBERTa 100M-MLM" data-track="SVR"><title>ChemBERTa 100M-MLM, SVR. Grouped-random 0.993. Scaffold 1.180. Increase 18.9%.</title>
+<path d="M188.73132721062058 251.53611417712742l2.9640000000000004 5.358 h-5.928000000000001 Z" fill="#904268" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.795004346110018" data-scaffold="0.8982658308070398" data-model="MoLFormer XL-both-10pct" data-track="Linear"><title>MoLFormer XL-both-10pct, Linear. Grouped-random 0.795. Scaffold 0.898. Increase 13.0%.</title>
+<circle cx="114.37038522389429" cy="360.7774811588513" r="2.6220000000000003" fill="#4b6379" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.7401384719160916" data-scaffold="0.927635440226386" data-model="MoLFormer XL-both-10pct" data-track="Main-flexible"><title>MoLFormer XL-both-10pct, Main-flexible. Grouped-random 0.740. Scaffold 0.928. Increase 25.3%.</title>
+<rect x="91.30460005842947" y="347.3046656148222" width="4.845" height="4.845" rx=".45" fill="#006e86" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.7247380659991667" data-scaffold="0.8203662827637339" data-model="MoLFormer XL-both-10pct" data-track="SVR"><title>MoLFormer XL-both-10pct, SVR. Grouped-random 0.725. Scaffold 0.820. Increase 13.2%.</title>
+<path d="M87.93269733218648 386.9236861101451l2.9640000000000004 5.358 h-5.928000000000001 Z" fill="#904268" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.7888333823395997" data-scaffold="0.8898652007995463" data-model="MoLFormer c3-1.1B" data-track="Linear"><title>MoLFormer c3-1.1B, Linear. Grouped-random 0.789. Scaffold 0.890. Increase 12.8%.</title>
+<circle cx="112.04856010527438" cy="363.9382181991707" r="2.6220000000000003" fill="#4b6379" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.7253369166369198" data-scaffold="0.894362777828383" data-model="MoLFormer c3-1.1B" data-track="Main-flexible"><title>MoLFormer c3-1.1B, Main-flexible. Grouped-random 0.725. Scaffold 0.894. Increase 23.3%.</title>
+<rect x="85.73551488464108" y="359.82350484207086" width="4.845" height="4.845" rx=".45" fill="#006e86" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.741862342443162" data-scaffold="0.819223019158307" data-model="MoLFormer c3-1.1B" data-track="SVR"><title>MoLFormer c3-1.1B, SVR. Grouped-random 0.742. Scaffold 0.819. Increase 10.4%.</title>
+<path d="M94.37570634423969 387.353839041687l2.9640000000000004 5.358 h-5.928000000000001 Z" fill="#904268" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.9517441426016914" data-scaffold="1.081942787363378" data-model="ChemFM 1B" data-track="Linear"><title>ChemFM 1B, Linear. Grouped-random 0.952. Scaffold 1.082. Increase 13.7%.</title>
+<circle cx="173.34373365388637" cy="291.66902625452906" r="2.6220000000000003" fill="#4b6379" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.9510026576169487" data-scaffold="1.1421157912603797" data-model="ChemFM 1B" data-track="Main-flexible"><title>ChemFM 1B, Main-flexible. Grouped-random 0.951. Scaffold 1.142. Increase 20.1%.</title>
+<rect x="170.6422499283769" y="266.60643353828215" width="4.845" height="4.845" rx=".45" fill="#006e86" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.9286405441213477" data-scaffold="1.0661757094147917" data-model="ChemFM 1B" data-track="SVR"><title>ChemFM 1B, SVR. Grouped-random 0.929. Scaffold 1.066. Increase 14.8%.</title>
+<path d="M164.65100472565706 294.4378893326847l2.9640000000000004 5.358 h-5.928000000000001 Z" fill="#904268" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.9722409528465487" data-scaffold="1.0334442547429485" data-model="ChemFM 3B" data-track="Linear"><title>ChemFM 3B, Linear. Grouped-random 0.972. Scaffold 1.033. Increase 6.3%.</title>
+<circle cx="181.05565850851391" cy="309.91659915296566" r="2.6220000000000003" fill="#4b6379" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.949460566812813" data-scaffold="1.122423389685446" data-model="ChemFM 3B" data-track="Main-flexible"><title>ChemFM 3B, Main-flexible. Grouped-random 0.949. Scaffold 1.122. Increase 18.2%.</title>
+<rect x="170.06203826332086" y="274.0156996308509" width="4.845" height="4.845" rx=".45" fill="#006e86" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.9198894742005056" data-scaffold="1.0037147226154444" data-model="ChemFM 3B" data-track="SVR"><title>ChemFM 3B, SVR. Grouped-random 0.920. Scaffold 1.004. Increase 9.1%.</title>
+<path d="M161.35841466794022 317.93883561593907l2.9640000000000004 5.358 h-5.928000000000001 Z" fill="#904268" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.6593545402310999" data-scaffold="0.6929439407037451" data-model="Chemformer Base" data-track="Linear"><title>Chemformer Base, Linear. Grouped-random 0.659. Scaffold 0.693. Increase 5.1%.</title>
+<circle cx="63.332145761951324" cy="438.0298423102159" r="2.6220000000000003" fill="#4b6379" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.6195253205880706" data-scaffold="0.6938469407990118" data-model="Chemformer Base" data-track="Main-flexible"><title>Chemformer Base, Main-flexible. Grouped-random 0.620. Scaffold 0.694. Increase 12.0%.</title>
+<rect x="45.923901871261585" y="435.26758852437183" width="4.845" height="4.845" rx=".45" fill="#006e86" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.6404286424808603" data-scaffold="0.6762618655333611" data-model="Chemformer Base" data-track="SVR"><title>Chemformer Base, SVR. Grouped-random 0.640. Scaffold 0.676. Increase 5.6%.</title>
+<path d="M56.21127673342369 441.1429730930729l2.9640000000000004 5.358 h-5.928000000000001 Z" fill="#904268" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.6510432694109193" data-scaffold="0.7201269439466725" data-model="Chemformer Large" data-track="Linear"><title>Chemformer Large, Linear. Grouped-random 0.651. Scaffold 0.720. Increase 10.6%.</title>
+<circle cx="60.205030115858385" cy="427.80223734006444" r="2.6220000000000003" fill="#4b6379" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.610621154265306" data-scaffold="0.6871201791005086" data-model="Chemformer Large" data-track="Main-flexible"><title>Chemformer Large, Main-flexible. Grouped-random 0.611. Scaffold 0.687. Increase 12.5%.</title>
+<rect x="42.57370929232141" y="437.7985326134336" width="4.845" height="4.845" rx=".45" fill="#006e86" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.6512636140946433" data-scaffold="0.6827075752044499" data-model="Chemformer Large" data-track="SVR"><title>Chemformer Large, SVR. Grouped-random 0.651. Scaffold 0.683. Increase 4.8%.</title>
+<path d="M60.28793480310954 438.7177748293257l2.9640000000000004 5.358 h-5.928000000000001 Z" fill="#904268" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.8045651875871543" data-scaffold="0.9140568613696899" data-model="CLAMP" data-track="Linear"><title>CLAMP, Linear. Grouped-random 0.805. Scaffold 0.914. Increase 13.6%.</title>
+<circle cx="117.96765182966682" cy="354.8361059096542" r="2.6220000000000003" fill="none" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.7523802532537691" data-scaffold="0.9664368085647568" data-model="CLAMP" data-track="Main-flexible"><title>CLAMP, Main-flexible. Grouped-random 0.752. Scaffold 0.966. Increase 28.5%.</title>
+<rect x="95.91057028673065" y="332.70565077751024" width="4.845" height="4.845" rx=".45" fill="none" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.8027233160761859" data-scaffold="0.8965737461503451" data-model="CLAMP" data-track="SVR"><title>CLAMP, SVR. Grouped-random 0.803. Scaffold 0.897. Increase 11.7%.</title>
+<path d="M117.27464767366493 358.25062801093264l2.9640000000000004 5.358 h-5.928000000000001 Z" fill="none" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.8289083571322415" data-scaffold="0.97789867025383" data-model="ChemBERTa 5M-MLM" data-track="Linear"><title>ChemBERTa 5M-MLM, Linear. Grouped-random 0.829. Scaffold 0.978. Increase 18.0%.</title>
+<circle cx="127.12676937100588" cy="330.81562531699643" r="2.6220000000000003" fill="none" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.7221751245903202" data-scaffold="0.7996446600560649" data-model="ChemBERTa 5M-MLM" data-track="Main-flexible"><title>ChemBERTa 5M-MLM, Main-flexible. Grouped-random 0.722. Scaffold 0.800. Increase 10.7%.</title>
+<rect x="84.54589062710797" y="395.4611966539055" width="4.845" height="4.845" rx=".45" fill="none" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.7574632615484053" data-scaffold="0.8838907814871044" data-model="ChemBERTa 5M-MLM" data-track="SVR"><title>ChemBERTa 5M-MLM, SVR. Grouped-random 0.757. Scaffold 0.884. Increase 16.7%.</title>
+<path d="M100.2455521575875 363.022593465477l2.9640000000000004 5.358 h-5.928000000000001 Z" fill="none" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.8641421904987124" data-scaffold="0.9364114838720686" data-model="ChemBERTa 10M-MLM" data-track="Linear"><title>ChemBERTa 10M-MLM, Linear. Grouped-random 0.864. Scaffold 0.936. Increase 8.4%.</title>
+<circle cx="140.38349917514057" cy="346.42517919313417" r="2.6220000000000003" fill="none" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.7468715228299304" data-scaffold="0.8181127388164317" data-model="ChemBERTa 10M-MLM" data-track="Main-flexible"><title>ChemBERTa 10M-MLM, Main-flexible. Grouped-random 0.747. Scaffold 0.818. Increase 9.5%.</title>
+<rect x="93.83791046476132" y="388.51258202031755" width="4.845" height="4.845" rx=".45" fill="none" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.7596195108221855" data-scaffold="0.7952431216870449" data-model="ChemBERTa 10M-MLM" data-track="SVR"><title>ChemBERTa 10M-MLM, SVR. Grouped-random 0.760. Scaffold 0.795. Increase 4.7%.</title>
+<path d="M101.0568409468473 396.37627546524936l2.9640000000000004 5.358 h-5.928000000000001 Z" fill="none" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.8911400514607493" data-scaffold="0.8978142174500138" data-model="ChemBERTa 77M-MLM" data-track="Linear"><title>ChemBERTa 77M-MLM, Linear. Grouped-random 0.891. Scaffold 0.898. Increase 0.7%.</title>
+<circle cx="150.54144436210692" cy="360.9474006844323" r="2.6220000000000003" fill="none" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.7638970045193351" data-scaffold="0.8122707746107706" data-model="ChemBERTa 77M-MLM" data-track="Main-flexible"><title>ChemBERTa 77M-MLM, Main-flexible. Grouped-random 0.764. Scaffold 0.812. Increase 6.3%.</title>
+<rect x="100.24374795039982" y="390.71062105269755" width="4.845" height="4.845" rx=".45" fill="none" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.7682802301819643" data-scaffold="0.8452044426560413" data-model="ChemBERTa 77M-MLM" data-track="SVR"><title>ChemBERTa 77M-MLM, SVR. Grouped-random 0.768. Scaffold 0.845. Increase 10.0%.</title>
+<path d="M104.3154366059641 377.57832845066446l2.9640000000000004 5.358 h-5.928000000000001 Z" fill="none" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.7160010927865185" data-scaffold="0.8057770805855489" data-model="ChemBERTa 5M-MTR" data-track="Linear"><title>ChemBERTa 5M-MTR, Linear. Grouped-random 0.716. Scaffold 0.806. Increase 12.5%.</title>
+<circle cx="84.64541116092758" cy="395.57637342968724" r="2.6220000000000003" fill="none" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.6680563546339938" data-scaffold="0.7849509758138777" data-model="ChemBERTa 5M-MTR" data-track="Main-flexible"><title>ChemBERTa 5M-MTR, Main-flexible. Grouped-random 0.668. Scaffold 0.785. Increase 17.5%.</title>
+<rect x="64.18370343104019" y="400.98969535002846" width="4.845" height="4.845" rx=".45" fill="none" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.6942971133298896" data-scaffold="0.8009679426933799" data-model="ChemBERTa 5M-MTR" data-track="SVR"><title>ChemBERTa 5M-MTR, SVR. Grouped-random 0.694. Scaffold 0.801. Increase 15.4%.</title>
+<path d="M76.47928889037098 394.2223115616158l2.9640000000000004 5.358 h-5.928000000000001 Z" fill="none" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.7353620599262528" data-scaffold="0.7834011064983109" data-model="ChemBERTa 10M-MTR" data-track="Linear"><title>ChemBERTa 10M-MTR, Linear. Grouped-random 0.735. Scaffold 0.783. Increase 6.5%.</title>
+<circle cx="91.92997504725263" cy="403.99533368001056" r="2.6220000000000003" fill="none" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.6657809106169212" data-scaffold="0.7512123454605886" data-model="ChemBERTa 10M-MTR" data-track="Main-flexible"><title>ChemBERTa 10M-MTR, Main-flexible. Grouped-random 0.666. Scaffold 0.751. Increase 12.8%.</title>
+<rect x="63.32756761961663" y="413.6838550204535" width="4.845" height="4.845" rx=".45" fill="none" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.6872235254064641" data-scaffold="0.7950469372671893" data-model="ChemBERTa 10M-MTR" data-track="SVR"><title>ChemBERTa 10M-MTR, SVR. Grouped-random 0.687. Scaffold 0.795. Increase 15.7%.</title>
+<path d="M73.81785143418213 396.45008985322l2.9640000000000004 5.358 h-5.928000000000001 Z" fill="none" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.757027685198261" data-scaffold="1.3073347851078347" data-model="ChemBERTa 77M-MTR" data-track="Linear"><title>ChemBERTa 77M-MTR, Linear. Grouped-random 0.757. Scaffold 1.307. Increase 72.7%.</title>
+<circle cx="100.08166655584571" cy="206.8652871031772" r="3.19884" fill="none" fill-opacity="0.85" stroke="#4b6379" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.6917836057887178" data-scaffold="1.2160017414426656" data-model="ChemBERTa 77M-MTR" data-track="Main-flexible"><title>ChemBERTa 77M-MTR, Main-flexible. Grouped-random 0.692. Scaffold 1.216. Increase 75.8%.</title>
+<rect x="72.57813167800508" y="238.27389478219706" width="5.9109" height="5.9109" rx=".45" fill="none" fill-opacity="0.85" stroke="#006e86" stroke-width="1.3"/>
+</g>
+<g data-grouped="0.7091250415722701" data-scaffold="0.9519383027070073" data-model="ChemBERTa 77M-MTR" data-track="SVR"><title>ChemBERTa 77M-MTR, SVR. Grouped-random 0.709. Scaffold 0.952. Increase 34.2%.</title>
+<path d="M82.05829689156661 336.7237436064885l3.61608 6.536759999999999 h-7.23216 Z" fill="none" fill-opacity="0.85" stroke="#904268" stroke-width="1.3"/>
+</g>
+<text x="330" y="409" text-anchor="end" font-size="22" font-weight="700" letter-spacing="0" fill="#146674">45 of 45</text>
+<text x="330" y="431" text-anchor="end" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">comparisons show</text>
+<text x="330" y="449" text-anchor="end" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">higher scaffold RMSE.</text>
+<rect x="5" y="533" width="350" height="1" rx="0" fill="#cedde3"/>
+<text x="5" y="553" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#455d6d">Each point pairs the two splits for one track.</text>
+<text x="5" y="571" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#455d6d">Percentages show the increase for 77M-MTR.</text>
+</g>
+</svg>

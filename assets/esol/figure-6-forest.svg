@@ -1,0 +1,1063 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="1079" viewBox="0 0 740 1079" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Figure 6. Mean paired RMSE reduction versus Morgan fingerprints on ESOL</title>
+<desc id="chart-desc">Each marker shows the mean of five paired differences in test RMSE, Morgan minus the learned representation. Lines show approximate pointwise 95% confidence intervals without a multiplicity adjustment. Diamonds show seven of 84 comparisons significant after Holm correction. Five were main comparisons on grouped-random splits and two were exploratory comparisons on scaffold splits. Two scaffold intervals for ChemBERTa 77M-MTR extend beyond the axes.</desc>
+<rect width="740" height="1079" fill="#ffffff"/>
+<g font-family="Inter, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="8" y="19" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.65" fill="#146674">FIGURE 6</text>
+<rect x="87" y="14" width="645" height="1" rx="0" fill="#cedde3"/>
+<text x="8" y="53" text-anchor="start" font-size="27" font-weight="700" letter-spacing="-0.55" fill="#142f42">RMSE reduction versus Morgan</text>
+<text x="8" y="79" text-anchor="start" font-size="14.5" font-weight="400" letter-spacing="0" fill="#455d6d">ESOL  ·  Mean of five paired differences. Positive values favor the learned representation.</text>
+<polygon points="15,99.3 20.7,105 15,110.7 9.3,105" fill="#006368" stroke="#ffffff" stroke-width="0.65"/>
+<text x="28" y="110" text-anchor="start" font-size="14" font-weight="600" letter-spacing="0" fill="#006368">Holm-adjusted p ≤ 0.05</text>
+<circle cx="241" cy="105" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+<text x="254" y="110" text-anchor="start" font-size="14" font-weight="600" letter-spacing="0" fill="#4b6379">Holm-adjusted p &gt; 0.05</text>
+<line x1="461" y1="105" x2="487" y2="105" stroke="#687f92" stroke-width="1.5"/>
+<line x1="461" y1="101.5" x2="461" y2="108.5" stroke="#687f92" stroke-width="1.5"/>
+<line x1="487" y1="101.5" x2="487" y2="108.5" stroke="#687f92" stroke-width="1.5"/>
+<text x="496" y="110" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="0" fill="#455d6d">Pointwise 95% confidence interval</text>
+<rect x="8" y="127" width="724" height="32" rx="2" fill="#eaf1f4"/>
+<text x="16" y="149" text-anchor="start" font-size="17" font-weight="700" letter-spacing="-0.2" fill="#142f42">Grouped-random</text>
+<text x="280.6666666666667" y="149" text-anchor="middle" font-size="14.5" font-weight="600" letter-spacing="0" fill="#142f42">Linear</text>
+<text x="463.00000000000006" y="149" text-anchor="middle" font-size="14.5" font-weight="600" letter-spacing="0" fill="#142f42">Main-flexible</text>
+<text x="645.3333333333334" y="149" text-anchor="middle" font-size="14.5" font-weight="600" letter-spacing="0" fill="#142f42">SVR</text>
+<text x="10" y="179" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.05" fill="#146674">PRIMARY</text>
+<text x="210.82051282051282" y="178" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">−0.25</text>
+<text x="239.9230769230769" y="178" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#142f42">0</text>
+<text x="298.12820512820514" y="178" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">0.5</text>
+<text x="356.33333333333337" y="178" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">1</text>
+<text x="393.1538461538462" y="178" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">−0.25</text>
+<text x="422.2564102564103" y="178" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#142f42">0</text>
+<text x="480.4615384615385" y="178" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">0.5</text>
+<text x="538.6666666666667" y="178" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">1</text>
+<text x="575.4871794871796" y="178" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">−0.25</text>
+<text x="604.5897435897436" y="178" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#142f42">0</text>
+<text x="662.7948717948718" y="178" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">0.5</text>
+<text x="721.0000000000001" y="178" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">1</text>
+<rect x="8" y="185" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="201.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemBERTa 100M-MLM</text>
+<line x1="210.82051282051282" y1="185" x2="210.82051282051282" y2="208" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="185" x2="239.9230769230769" y2="208" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="185" x2="298.12820512820514" y2="208" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="185" x2="356.33333333333337" y2="208" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 100M-MLM" data-split="Grouped-random" data-track="Linear" data-low="0.0633620765641622" data-mean="0.19834550881030444" data-high="0.33332894105644667" data-holm="0.18122186101787352">
+<title>ChemBERTa 100M-MLM, Grouped-random, Linear. Mean RMSE reduction 0.198. Pointwise 95% CI [0.063, 0.333]. Holm-adjusted p = 0.1812.</title>
+<line x1="247.29907250259734" y1="196.5" x2="278.72598442041715" y2="196.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="247.29907250259734" y1="193.0" x2="247.29907250259734" y2="200.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="278.72598442041715" y1="193.0" x2="278.72598442041715" y2="200.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="263.01252846150726" cy="196.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="185" x2="393.1538461538462" y2="208" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="185" x2="422.2564102564103" y2="208" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="185" x2="480.4615384615385" y2="208" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="185" x2="538.6666666666667" y2="208" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 100M-MLM" data-split="Grouped-random" data-track="Main-flexible" data-low="-0.050652194173522944" data-mean="0.0846608644749018" data-high="0.21997392312332653" data-holm="1.0">
+<title>ChemBERTa 100M-MLM, Grouped-random, Main-flexible. Mean RMSE reduction 0.085. Pointwise 95% CI [-0.051, 0.220]. Holm-adjusted p = 1.0000.</title>
+<line x1="416.3599753449284" y1="196.5" x2="447.86363105076674" y2="196.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="416.3599753449284" y1="193.0" x2="416.3599753449284" y2="200.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="447.86363105076674" y1="193.0" x2="447.86363105076674" y2="200.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="432.11180319784756" cy="196.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="185" x2="575.4871794871796" y2="208" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="185" x2="604.5897435897436" y2="208" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="185" x2="662.7948717948718" y2="208" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="185" x2="721.0000000000001" y2="208" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 100M-MLM" data-split="Grouped-random" data-track="SVR" data-low="-0.01900999575049435" data-mean="0.07725698271400064" data-high="0.1735239611784956" data-holm="1.0">
+<title>ChemBERTa 100M-MLM, Grouped-random, SVR. Mean RMSE reduction 0.077. Pointwise 95% CI [-0.019, 0.174]. Holm-adjusted p = 1.0000.</title>
+<line x1="602.3767851100707" y1="196.5" x2="624.7897124038557" y2="196.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="602.3767851100707" y1="193.0" x2="602.3767851100707" y2="200.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="624.7897124038557" y1="193.0" x2="624.7897124038557" y2="200.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="613.5832487569633" cy="196.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<text x="11" y="224.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">MoLFormer XL-both-10pct</text>
+<line x1="210.82051282051282" y1="208" x2="210.82051282051282" y2="231" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="208" x2="239.9230769230769" y2="231" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="208" x2="298.12820512820514" y2="231" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="208" x2="356.33333333333337" y2="231" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="MoLFormer XL-both-10pct" data-split="Grouped-random" data-track="Linear" data-low="0.2023106854243682" data-mean="0.399792714783208" data-high="0.5972747441420478" data-holm="0.0644653385529689">
+<title>MoLFormer XL-both-10pct, Grouped-random, Linear. Mean RMSE reduction 0.400. Pointwise 95% CI [0.202, 0.597]. Holm-adjusted p = 0.0645.</title>
+<line x1="263.47411568786237" y1="219.5" x2="309.451983036023" y2="219.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="263.47411568786237" y1="216.0" x2="263.47411568786237" y2="223.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="309.451983036023" y1="216.0" x2="309.451983036023" y2="223.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="286.4630493619427" cy="219.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="383.33333333333337" y="209.5" width="159.33333333333334" height="20" rx="2" fill="#d6f1ec"/>
+<line x1="393.1538461538462" y1="208" x2="393.1538461538462" y2="231" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="208" x2="422.2564102564103" y2="231" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="208" x2="480.4615384615385" y2="231" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="208" x2="538.6666666666667" y2="231" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="MoLFormer XL-both-10pct" data-split="Grouped-random" data-track="Main-flexible" data-low="0.19205043762845556" data-mean="0.3315540273419459" data-high="0.47105761705543625" data-holm="0.043722823769866304">
+<title>MoLFormer XL-both-10pct, Grouped-random, Main-flexible. Mean RMSE reduction 0.332. Pointwise 95% CI [0.192, 0.471]. Holm-adjusted p = 0.0437.</title>
+<line x1="444.6130509444408" y1="219.5" x2="477.092348241838" y2="219.5" stroke="#006368" stroke-width="2"/>
+<line x1="444.6130509444408" y1="216.0" x2="444.6130509444408" y2="223.0" stroke="#006368" stroke-width="2"/>
+<line x1="477.092348241838" y1="216.0" x2="477.092348241838" y2="223.0" stroke="#006368" stroke-width="2"/>
+<polygon points="460.8526995931394,213.8 466.5526995931394,219.5 460.8526995931394,225.2 455.1526995931394,219.5" fill="#006368" stroke="#ffffff" stroke-width="0.65"/>
+</g>
+<line x1="575.4871794871796" y1="208" x2="575.4871794871796" y2="231" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="208" x2="604.5897435897436" y2="231" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="208" x2="662.7948717948718" y2="231" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="208" x2="721.0000000000001" y2="231" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="MoLFormer XL-both-10pct" data-split="Grouped-random" data-track="SVR" data-low="0.17298295273846018" data-mean="0.3451603179390747" data-high="0.5173376831396892" data-holm="0.5614161520166061">
+<title>MoLFormer XL-both-10pct, Grouped-random, SVR. Mean RMSE reduction 0.345. Pointwise 95% CI [0.173, 0.517]. Holm-adjusted p = 0.5614.</title>
+<line x1="624.726733472631" y1="219.5" x2="664.8131559347229" y2="219.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="624.726733472631" y1="216.0" x2="624.726733472631" y2="223.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="664.8131559347229" y1="216.0" x2="664.8131559347229" y2="223.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="644.769944703677" cy="219.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="8" y="231" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="247.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">MoLFormer c3-1.1B</text>
+<line x1="210.82051282051282" y1="231" x2="210.82051282051282" y2="254" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="231" x2="239.9230769230769" y2="254" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="231" x2="298.12820512820514" y2="254" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="231" x2="356.33333333333337" y2="254" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="MoLFormer c3-1.1B" data-split="Grouped-random" data-track="Linear" data-low="0.2091216591731812" data-mean="0.40596367855362636" data-high="0.6028056979340715" data-holm="0.0644653385529689">
+<title>MoLFormer c3-1.1B, Grouped-random, Linear. Mean RMSE reduction 0.406. Pointwise 95% CI [0.209, 0.603]. Holm-adjusted p = 0.0645.</title>
+<line x1="264.2669828883652" y1="242.5" x2="310.09584278514575" y2="242.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="264.2669828883652" y1="239.0" x2="264.2669828883652" y2="246.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="310.09584278514575" y1="239.0" x2="310.09584278514575" y2="246.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="287.1814128367555" cy="242.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="383.33333333333337" y="232.5" width="159.33333333333334" height="20" rx="2" fill="#d6f1ec"/>
+<line x1="393.1538461538462" y1="231" x2="393.1538461538462" y2="254" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="231" x2="422.2564102564103" y2="254" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="231" x2="480.4615384615385" y2="254" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="231" x2="538.6666666666667" y2="254" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="MoLFormer c3-1.1B" data-split="Grouped-random" data-track="Main-flexible" data-low="0.2634818149077389" data-mean="0.3463555826211178" data-high="0.4292293503344967" data-holm="0.006303785840969999">
+<title>MoLFormer c3-1.1B, Grouped-random, Main-flexible. Mean RMSE reduction 0.346. Pointwise 95% CI [0.263, 0.429]. Holm-adjusted p = 0.0063.</title>
+<line x1="452.9283958892599" y1="242.5" x2="472.2231089876568" y2="242.5" stroke="#006368" stroke-width="2"/>
+<line x1="452.9283958892599" y1="239.0" x2="452.9283958892599" y2="246.0" stroke="#006368" stroke-width="2"/>
+<line x1="472.2231089876568" y1="239.0" x2="472.2231089876568" y2="246.0" stroke="#006368" stroke-width="2"/>
+<polygon points="462.5757524384584,236.8 468.27575243845837,242.5 462.5757524384584,248.2 456.8757524384584,242.5" fill="#006368" stroke="#ffffff" stroke-width="0.65"/>
+</g>
+<line x1="575.4871794871796" y1="231" x2="575.4871794871796" y2="254" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="231" x2="604.5897435897436" y2="254" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="231" x2="662.7948717948718" y2="254" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="231" x2="721.0000000000001" y2="254" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="MoLFormer c3-1.1B" data-split="Grouped-random" data-track="SVR" data-low="0.1316700694752768" data-mean="0.32803604149507937" data-high="0.5244020135148819" data-holm="0.9357625661843246">
+<title>MoLFormer c3-1.1B, Grouped-random, SVR. Mean RMSE reduction 0.328. Pointwise 95% CI [0.132, 0.524]. Holm-adjusted p = 0.9358.</title>
+<line x1="619.917490138917" y1="242.5" x2="665.6355164450658" y2="242.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="619.917490138917" y1="239.0" x2="619.917490138917" y2="246.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="665.6355164450658" y1="239.0" x2="665.6355164450658" y2="246.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="642.7765032919914" cy="242.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<text x="11" y="270.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemFM 1B</text>
+<line x1="210.82051282051282" y1="254" x2="210.82051282051282" y2="277" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="254" x2="239.9230769230769" y2="277" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="254" x2="298.12820512820514" y2="277" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="254" x2="356.33333333333337" y2="277" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemFM 1B" data-split="Grouped-random" data-track="Linear" data-low="0.03360989110870563" data-mean="0.24305291829153455" data-high="0.45249594547436345" data-holm="0.3544154686357714">
+<title>ChemFM 1B, Grouped-random, Linear. Mean RMSE reduction 0.243. Pointwise 95% CI [0.034, 0.452]. Holm-adjusted p = 0.3544.</title>
+<line x1="243.83561296496214" y1="265.5" x2="292.598245960349" y2="265.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="243.83561296496214" y1="262.0" x2="243.83561296496214" y2="269.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="292.598245960349" y1="262.0" x2="292.598245960349" y2="269.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="268.21692946265557" cy="265.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="254" x2="393.1538461538462" y2="277" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="254" x2="422.2564102564103" y2="277" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="254" x2="480.4615384615385" y2="277" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="254" x2="538.6666666666667" y2="277" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemFM 1B" data-split="Grouped-random" data-track="Main-flexible" data-low="0.012087867071185796" data-mean="0.1206898416410888" data-high="0.22929181621099182" data-holm="0.36735473875118996">
+<title>ChemFM 1B, Grouped-random, Main-flexible. Mean RMSE reduction 0.121. Pointwise 95% CI [0.012, 0.229]. Holm-adjusted p = 0.3674.</title>
+<line x1="423.66356196162013" y1="265.5" x2="448.9483293743053" y2="265.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="423.66356196162013" y1="262.0" x2="423.66356196162013" y2="269.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="448.9483293743053" y1="262.0" x2="448.9483293743053" y2="269.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="436.3059456679627" cy="265.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="254" x2="575.4871794871796" y2="277" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="254" x2="604.5897435897436" y2="277" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="254" x2="662.7948717948718" y2="277" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="254" x2="721.0000000000001" y2="277" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemFM 1B" data-split="Grouped-random" data-track="SVR" data-low="0.019047654337586734" data-mean="0.14125783981689372" data-high="0.2634680252962007" data-holm="1.0">
+<title>ChemFM 1B, Grouped-random, SVR. Mean RMSE reduction 0.141. Pointwise 95% CI [0.019, 0.263]. Holm-adjusted p = 1.0000.</title>
+<line x1="606.8070859151961" y1="265.5" x2="635.2601239703783" y2="265.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="606.8070859151961" y1="262.0" x2="606.8070859151961" y2="269.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="635.2601239703783" y1="262.0" x2="635.2601239703783" y2="269.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="621.0336049427872" cy="265.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="8" y="277" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="293.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemFM 3B</text>
+<line x1="210.82051282051282" y1="277" x2="210.82051282051282" y2="300" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="277" x2="239.9230769230769" y2="300" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="277" x2="298.12820512820514" y2="300" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="277" x2="356.33333333333337" y2="300" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemFM 3B" data-split="Grouped-random" data-track="Linear" data-low="0.021984858090889514" data-mean="0.22255610804667728" data-high="0.42312735800246504" data-holm="0.36735473875118996">
+<title>ChemFM 3B, Grouped-random, Linear. Mean RMSE reduction 0.223. Pointwise 95% CI [0.022, 0.423]. Holm-adjusted p = 0.3674.</title>
+<line x1="242.48233989058048" y1="288.5" x2="289.1794411623382" y2="288.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="242.48233989058048" y1="285.0" x2="242.48233989058048" y2="292.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="289.1794411623382" y1="285.0" x2="289.1794411623382" y2="292.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="265.83089052645937" cy="288.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="277" x2="393.1538461538462" y2="300" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="277" x2="422.2564102564103" y2="300" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="277" x2="480.4615384615385" y2="300" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="277" x2="538.6666666666667" y2="300" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemFM 3B" data-split="Grouped-random" data-track="Main-flexible" data-low="-0.022967800650786324" data-mean="0.1222319324452246" data-high="0.26743166554123554" data-holm="0.6369300373658142">
+<title>ChemFM 3B, Grouped-random, Main-flexible. Mean RMSE reduction 0.122. Pointwise 95% CI [-0.023, 0.267]. Holm-adjusted p = 0.6369.</title>
+<line x1="419.5827226934726" y1="288.5" x2="453.38819901428747" y2="288.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="419.5827226934726" y1="285.0" x2="419.5827226934726" y2="292.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="453.38819901428747" y1="285.0" x2="453.38819901428747" y2="292.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="436.48546085388006" cy="288.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="277" x2="575.4871794871796" y2="300" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="277" x2="604.5897435897436" y2="300" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="277" x2="662.7948717948718" y2="300" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="277" x2="721.0000000000001" y2="300" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemFM 3B" data-split="Grouped-random" data-track="SVR" data-low="0.022117769937032766" data-mean="0.15000890973773573" data-high="0.2779000495384387" data-holm="1.0">
+<title>ChemFM 3B, Grouped-random, SVR. Mean RMSE reduction 0.150. Pointwise 95% CI [0.022, 0.278]. Holm-adjusted p = 1.0000.</title>
+<line x1="607.1644788593367" y1="288.5" x2="636.9401596129363" y2="288.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="607.1644788593367" y1="285.0" x2="607.1644788593367" y2="292.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="636.9401596129363" y1="285.0" x2="636.9401596129363" y2="292.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="622.0523192361366" cy="288.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<text x="11" y="316.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">Chemformer Base</text>
+<rect x="201.0" y="301.5" width="159.33333333333334" height="20" rx="2" fill="#d6f1ec"/>
+<line x1="210.82051282051282" y1="300" x2="210.82051282051282" y2="323" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="300" x2="239.9230769230769" y2="323" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="300" x2="298.12820512820514" y2="323" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="300" x2="356.33333333333337" y2="323" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="Chemformer Base" data-split="Grouped-random" data-track="Linear" data-low="0.3274400495982268" data-mean="0.535442520662126" data-high="0.7434449917260253" data-holm="0.03649506590207371">
+<title>Chemformer Base, Grouped-random, Linear. Mean RMSE reduction 0.535. Pointwise 95% CI [0.327, 0.743]. Holm-adjusted p = 0.0365.</title>
+<line x1="278.0404570557936" y1="311.5" x2="326.4676990368245" y2="311.5" stroke="#006368" stroke-width="2"/>
+<line x1="278.0404570557936" y1="308.0" x2="278.0404570557936" y2="315.0" stroke="#006368" stroke-width="2"/>
+<line x1="326.4676990368245" y1="308.0" x2="326.4676990368245" y2="315.0" stroke="#006368" stroke-width="2"/>
+<polygon points="302.254078046309,305.8 307.954078046309,311.5 302.254078046309,317.2 296.55407804630903,311.5" fill="#006368" stroke="#ffffff" stroke-width="0.65"/>
+</g>
+<rect x="383.33333333333337" y="301.5" width="159.33333333333334" height="20" rx="2" fill="#d6f1ec"/>
+<line x1="393.1538461538462" y1="300" x2="393.1538461538462" y2="323" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="300" x2="422.2564102564103" y2="323" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="300" x2="480.4615384615385" y2="323" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="300" x2="538.6666666666667" y2="323" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="Chemformer Base" data-split="Grouped-random" data-track="Main-flexible" data-low="0.28399820306083245" data-mean="0.45216717866996686" data-high="0.6203361542791013" data-holm="0.0326956689468593">
+<title>Chemformer Base, Grouped-random, Main-flexible. Mean RMSE reduction 0.452. Pointwise 95% CI [0.284, 0.620]. Holm-adjusted p = 0.0327.</title>
+<line x1="455.31671389477384" y1="311.5" x2="494.4699010365929" y2="311.5" stroke="#006368" stroke-width="2"/>
+<line x1="455.31671389477384" y1="308.0" x2="455.31671389477384" y2="315.0" stroke="#006368" stroke-width="2"/>
+<line x1="494.4699010365929" y1="308.0" x2="494.4699010365929" y2="315.0" stroke="#006368" stroke-width="2"/>
+<polygon points="474.8933074656834,305.8 480.5933074656834,311.5 474.8933074656834,317.2 469.1933074656834,311.5" fill="#006368" stroke="#ffffff" stroke-width="0.65"/>
+</g>
+<line x1="575.4871794871796" y1="300" x2="575.4871794871796" y2="323" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="300" x2="604.5897435897436" y2="323" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="300" x2="662.7948717948718" y2="323" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="300" x2="721.0000000000001" y2="323" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="Chemformer Base" data-split="Grouped-random" data-track="SVR" data-low="0.2614281927684759" data-mean="0.42946974145738104" data-high="0.5975112901462862" data-holm="0.25622165581219986">
+<title>Chemformer Base, Grouped-random, SVR. Mean RMSE reduction 0.429. Pointwise 95% CI [0.261, 0.598]. Holm-adjusted p = 0.2562.</title>
+<line x1="635.0226665427919" y1="311.5" x2="674.146186083696" y2="311.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="635.0226665427919" y1="308.0" x2="635.0226665427919" y2="315.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="674.146186083696" y1="308.0" x2="674.146186083696" y2="315.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="654.584426313244" cy="311.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="8" y="323" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="339.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">Chemformer Large</text>
+<line x1="210.82051282051282" y1="323" x2="210.82051282051282" y2="346" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="323" x2="239.9230769230769" y2="346" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="323" x2="298.12820512820514" y2="346" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="323" x2="356.33333333333337" y2="346" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="Chemformer Large" data-split="Grouped-random" data-track="Linear" data-low="0.29045154081177976" data-mean="0.5437537914823067" data-high="0.7970560421528337" data-holm="0.059679620537137545">
+<title>Chemformer Large, Grouped-random, Linear. Mean RMSE reduction 0.544. Pointwise 95% CI [0.290, 0.797]. Holm-adjusted p = 0.0597.</title>
+<line x1="273.73461526373023" y1="334.5" x2="332.70857516343244" y2="334.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="273.73461526373023" y1="331.0" x2="273.73461526373023" y2="338.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="332.70857516343244" y1="331.0" x2="332.70857516343244" y2="338.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="303.22159521358134" cy="334.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="383.33333333333337" y="324.5" width="159.33333333333334" height="20" rx="2" fill="#d6f1ec"/>
+<line x1="393.1538461538462" y1="323" x2="393.1538461538462" y2="346" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="323" x2="422.2564102564103" y2="346" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="323" x2="480.4615384615385" y2="346" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="323" x2="538.6666666666667" y2="346" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="Chemformer Large" data-split="Grouped-random" data-track="Main-flexible" data-low="0.27999021556031256" data-mean="0.46107134499273145" data-high="0.6421524744251503" data-holm="0.03649506590207371">
+<title>Chemformer Large, Grouped-random, Main-flexible. Mean RMSE reduction 0.461. Pointwise 95% CI [0.280, 0.642]. Holm-adjusted p = 0.0365.</title>
+<line x1="454.8501430421492" y1="334.5" x2="497.0095444587227" y2="334.5" stroke="#006368" stroke-width="2"/>
+<line x1="454.8501430421492" y1="331.0" x2="454.8501430421492" y2="338.0" stroke="#006368" stroke-width="2"/>
+<line x1="497.0095444587227" y1="331.0" x2="497.0095444587227" y2="338.0" stroke="#006368" stroke-width="2"/>
+<polygon points="475.92984375043596,328.8 481.62984375043595,334.5 475.92984375043596,340.2 470.229843750436,334.5" fill="#006368" stroke="#ffffff" stroke-width="0.65"/>
+</g>
+<line x1="575.4871794871796" y1="323" x2="575.4871794871796" y2="346" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="323" x2="604.5897435897436" y2="346" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="323" x2="662.7948717948718" y2="346" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="323" x2="721.0000000000001" y2="346" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="Chemformer Large" data-split="Grouped-random" data-track="SVR" data-low="0.19455007809439837" data-mean="0.41863476984359804" data-high="0.6427194615927977" data-holm="0.684075271122198">
+<title>Chemformer Large, Grouped-random, SVR. Mean RMSE reduction 0.419. Pointwise 95% CI [0.195, 0.643]. Holm-adjusted p = 0.6841.</title>
+<line x1="627.2373680653479" y1="334.5" x2="679.4088809136232" y2="334.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="627.2373680653479" y1="331.0" x2="627.2373680653479" y2="338.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="679.4088809136232" y1="331.0" x2="679.4088809136232" y2="338.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="653.3231244894856" cy="334.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<text x="10" y="371" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.05" fill="#146674">SUPPLEMENTARY</text>
+<text x="210.82051282051282" y="370" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">−0.25</text>
+<text x="239.9230769230769" y="370" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#142f42">0</text>
+<text x="298.12820512820514" y="370" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">0.5</text>
+<text x="356.33333333333337" y="370" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">1</text>
+<text x="393.1538461538462" y="370" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">−0.25</text>
+<text x="422.2564102564103" y="370" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#142f42">0</text>
+<text x="480.4615384615385" y="370" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">0.5</text>
+<text x="538.6666666666667" y="370" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">1</text>
+<text x="575.4871794871796" y="370" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">−0.25</text>
+<text x="604.5897435897436" y="370" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#142f42">0</text>
+<text x="662.7948717948718" y="370" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">0.5</text>
+<text x="721.0000000000001" y="370" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">1</text>
+<rect x="8" y="377" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="393.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">CLAMP</text>
+<line x1="210.82051282051282" y1="377" x2="210.82051282051282" y2="400" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="377" x2="239.9230769230769" y2="400" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="377" x2="298.12820512820514" y2="400" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="377" x2="356.33333333333337" y2="400" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="CLAMP" data-split="Grouped-random" data-track="Linear" data-low="0.17112615969320533" data-mean="0.39023187330607156" data-high="0.6093375869189378" data-holm="0.7789449998685155">
+<title>CLAMP, Grouped-random, Linear. Mean RMSE reduction 0.390. Pointwise 95% CI [0.171, 0.609]. Holm-adjusted p = 0.7789.</title>
+<line x1="259.84391705146544" y1="388.5" x2="310.85622165671737" y2="388.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="259.84391705146544" y1="385.0" x2="259.84391705146544" y2="392.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="310.85622165671737" y1="385.0" x2="310.85622165671737" y2="392.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="285.3500693540914" cy="388.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="377" x2="393.1538461538462" y2="400" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="377" x2="422.2564102564103" y2="400" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="377" x2="480.4615384615385" y2="400" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="377" x2="538.6666666666667" y2="400" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="CLAMP" data-split="Grouped-random" data-track="Main-flexible" data-low="0.050093276378662566" data-mean="0.31931224600426844" data-high="0.5885312156298743" data-holm="1.0">
+<title>CLAMP, Grouped-random, Main-flexible. Mean RMSE reduction 0.319. Pointwise 95% CI [0.050, 0.589]. Holm-adjusted p = 1.0000.</title>
+<line x1="428.08778140408026" y1="388.5" x2="490.7674799733239" y2="388.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="428.08778140408026" y1="385.0" x2="428.08778140408026" y2="392.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="490.7674799733239" y1="385.0" x2="490.7674799733239" y2="392.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="459.42763068870204" cy="388.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="377" x2="575.4871794871796" y2="400" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="377" x2="604.5897435897436" y2="400" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="377" x2="662.7948717948718" y2="400" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="377" x2="721.0000000000001" y2="400" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="CLAMP" data-split="Grouped-random" data-track="SVR" data-low="0.07605914826577559" data-mean="0.26717506786205547" data-high="0.45829098745833535" data-holm="1.0">
+<title>CLAMP, Grouped-random, SVR. Mean RMSE reduction 0.267. Pointwise 95% CI [0.076, 0.458]. Holm-adjusted p = 1.0000.</title>
+<line x1="613.4438085417083" y1="388.5" x2="657.9395149502781" y2="388.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="613.4438085417083" y1="385.0" x2="613.4438085417083" y2="392.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="657.9395149502781" y1="385.0" x2="657.9395149502781" y2="392.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="635.6916617459932" cy="388.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<text x="11" y="416.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemBERTa 5M-MLM</text>
+<line x1="210.82051282051282" y1="400" x2="210.82051282051282" y2="423" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="400" x2="239.9230769230769" y2="423" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="400" x2="298.12820512820514" y2="423" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="400" x2="356.33333333333337" y2="423" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 5M-MLM" data-split="Grouped-random" data-track="Linear" data-low="0.1414178521976881" data-mean="0.36588870376098437" data-high="0.5903595553242806" data-holm="1.0">
+<title>ChemBERTa 5M-MLM, Grouped-random, Linear. Mean RMSE reduction 0.366. Pointwise 95% CI [0.141, 0.590]. Holm-adjusted p = 1.0000.</title>
+<line x1="256.38556535839757" y1="411.5" x2="308.6469841326214" y2="411.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="256.38556535839757" y1="408.0" x2="256.38556535839757" y2="415.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="308.6469841326214" y1="408.0" x2="308.6469841326214" y2="415.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="282.51627474550946" cy="411.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="400" x2="393.1538461538462" y2="423" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="400" x2="422.2564102564103" y2="423" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="400" x2="480.4615384615385" y2="423" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="400" x2="538.6666666666667" y2="423" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 5M-MLM" data-split="Grouped-random" data-track="Main-flexible" data-low="0.21883942217277846" data-mean="0.3495173746677174" data-high="0.4801953271626563" data-holm="0.2245342906470664">
+<title>ChemBERTa 5M-MLM, Grouped-random, Main-flexible. Mean RMSE reduction 0.350. Pointwise 95% CI [0.219, 0.480]. Holm-adjusted p = 0.2245.</title>
+<line x1="447.7315635042158" y1="411.5" x2="478.1560714184221" y2="411.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="447.7315635042158" y1="408.0" x2="447.7315635042158" y2="415.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="478.1560714184221" y1="408.0" x2="478.1560714184221" y2="415.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="462.94381746131893" cy="411.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="400" x2="575.4871794871796" y2="423" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="400" x2="604.5897435897436" y2="423" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="400" x2="662.7948717948718" y2="423" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="400" x2="721.0000000000001" y2="423" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 5M-MLM" data-split="Grouped-random" data-track="SVR" data-low="0.14562429498754725" data-mean="0.3124351223898361" data-high="0.479245949792125" data-holm="0.684075271122198">
+<title>ChemBERTa 5M-MLM, Grouped-random, SVR. Mean RMSE reduction 0.312. Pointwise 95% CI [0.146, 0.479]. Holm-adjusted p = 0.6841.</title>
+<line x1="621.5419051088069" y1="411.5" x2="660.3788874886218" y2="411.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="621.5419051088069" y1="408.0" x2="621.5419051088069" y2="415.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="660.3788874886218" y1="408.0" x2="660.3788874886218" y2="415.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="640.9603962987144" cy="411.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="8" y="423" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="439.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemBERTa 10M-MLM</text>
+<line x1="210.82051282051282" y1="423" x2="210.82051282051282" y2="446" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="423" x2="239.9230769230769" y2="446" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="423" x2="298.12820512820514" y2="446" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="423" x2="356.33333333333337" y2="446" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 10M-MLM" data-split="Grouped-random" data-track="Linear" data-low="0.124622479308835" data-mean="0.3306548703945135" data-high="0.5366872614801921" data-holm="1.0">
+<title>ChemBERTa 10M-MLM, Grouped-random, Linear. Mean RMSE reduction 0.331. Pointwise 95% CI [0.125, 0.537]. Holm-adjusted p = 1.0000.</title>
+<line x1="254.43041169390028" y1="434.5" x2="302.39897864410443" y2="434.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="254.43041169390028" y1="431.0" x2="254.43041169390028" y2="438.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="302.39897864410443" y1="431.0" x2="302.39897864410443" y2="438.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="278.41469516900236" cy="434.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="423" x2="393.1538461538462" y2="446" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="423" x2="422.2564102564103" y2="446" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="423" x2="480.4615384615385" y2="446" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="423" x2="538.6666666666667" y2="446" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 10M-MLM" data-split="Grouped-random" data-track="Main-flexible" data-low="0.18934556847082643" data-mean="0.32482097642810714" data-high="0.4602963843853879" data-holm="0.31473251556762816">
+<title>ChemBERTa 10M-MLM, Grouped-random, Main-flexible. Mean RMSE reduction 0.325. Pointwise 95% CI [0.189, 0.460]. Holm-adjusted p = 0.3147.</title>
+<line x1="444.298176432245" y1="434.5" x2="475.83963038742723" y2="434.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="444.298176432245" y1="431.0" x2="444.298176432245" y2="438.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="475.83963038742723" y1="431.0" x2="475.83963038742723" y2="438.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="460.06890340983614" cy="434.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="423" x2="575.4871794871796" y2="446" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="423" x2="604.5897435897436" y2="446" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="423" x2="662.7948717948718" y2="446" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="423" x2="721.0000000000001" y2="446" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 10M-MLM" data-split="Grouped-random" data-track="SVR" data-low="0.10269908860301905" data-mean="0.31027887311605584" data-high="0.5178586576290927" data-holm="1.0">
+<title>ChemBERTa 10M-MLM, Grouped-random, SVR. Mean RMSE reduction 0.310. Pointwise 95% CI [0.103, 0.518]. Holm-adjusted p = 1.0000.</title>
+<line x1="616.5449708271208" y1="434.5" x2="664.8738027086175" y2="434.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="616.5449708271208" y1="431.0" x2="616.5449708271208" y2="438.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="664.8738027086175" y1="431.0" x2="664.8738027086175" y2="438.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="640.7093867678691" cy="434.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<text x="11" y="462.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemBERTa 77M-MLM</text>
+<line x1="210.82051282051282" y1="446" x2="210.82051282051282" y2="469" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="446" x2="239.9230769230769" y2="469" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="446" x2="298.12820512820514" y2="469" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="446" x2="356.33333333333337" y2="469" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 77M-MLM" data-split="Grouped-random" data-track="Linear" data-low="0.09339555167933375" data-mean="0.3036570094324767" data-high="0.5139184671856196" data-holm="1.0">
+<title>ChemBERTa 77M-MLM, Grouped-random, Linear. Mean RMSE reduction 0.304. Pointwise 95% CI [0.093, 0.514]. Holm-adjusted p = 1.0000.</title>
+<line x1="250.79527704164553" y1="457.5" x2="299.7484574621209" y2="457.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="250.79527704164553" y1="454.0" x2="250.79527704164553" y2="461.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="299.7484574621209" y1="454.0" x2="299.7484574621209" y2="461.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="275.2718672518832" cy="457.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="446" x2="393.1538461538462" y2="469" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="446" x2="422.2564102564103" y2="469" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="446" x2="480.4615384615385" y2="469" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="446" x2="538.6666666666667" y2="469" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 77M-MLM" data-split="Grouped-random" data-track="Main-flexible" data-low="0.13551319081738455" data-mean="0.30779549473870244" data-high="0.4800777986600203" data-holm="0.7781335148648689">
+<title>ChemBERTa 77M-MLM, Grouped-random, Main-flexible. Mean RMSE reduction 0.308. Pointwise 95% CI [0.136, 0.480]. Holm-adjusted p = 0.7781.</title>
+<line x1="438.03153554643404" y1="457.5" x2="478.14238989529474" y2="457.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="438.03153554643404" y1="454.0" x2="438.03153554643404" y2="461.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="478.14238989529474" y1="454.0" x2="478.14238989529474" y2="461.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="458.08696272086434" cy="457.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="446" x2="575.4871794871796" y2="469" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="446" x2="604.5897435897436" y2="469" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="446" x2="662.7948717948718" y2="469" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="446" x2="721.0000000000001" y2="469" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 77M-MLM" data-split="Grouped-random" data-track="SVR" data-low="0.1494432878058818" data-mean="0.301618153756277" data-high="0.4537930197066722" data-holm="0.5742868592917351">
+<title>ChemBERTa 77M-MLM, Grouped-random, SVR. Mean RMSE reduction 0.302. Pointwise 95% CI [0.149, 0.454]. Holm-adjusted p = 0.5743.</title>
+<line x1="621.9864750420181" y1="457.5" x2="657.4159053709819" y2="457.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="621.9864750420181" y1="454.0" x2="621.9864750420181" y2="461.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="657.4159053709819" y1="454.0" x2="657.4159053709819" y2="461.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="639.7011902065" cy="457.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="8" y="469" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="485.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemBERTa 5M-MTR</text>
+<line x1="210.82051282051282" y1="469" x2="210.82051282051282" y2="492" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="469" x2="239.9230769230769" y2="492" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="469" x2="298.12820512820514" y2="492" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="469" x2="356.33333333333337" y2="492" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 5M-MTR" data-split="Grouped-random" data-track="Linear" data-low="0.3022769299250354" data-mean="0.47879596810670755" data-high="0.6553150062883797" data-holm="0.2180870565819963">
+<title>ChemBERTa 5M-MTR, Grouped-random, Linear. Mean RMSE reduction 0.479. Pointwise 95% CI [0.302, 0.655]. Holm-adjusted p = 0.2181.</title>
+<line x1="275.1112118425554" y1="480.5" x2="316.208464834596" y2="480.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="275.1112118425554" y1="477.0" x2="275.1112118425554" y2="484.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="316.208464834596" y1="477.0" x2="316.208464834596" y2="484.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="295.6598383385757" cy="480.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="469" x2="393.1538461538462" y2="492" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="469" x2="422.2564102564103" y2="492" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="469" x2="480.4615384615385" y2="492" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="469" x2="538.6666666666667" y2="492" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 5M-MTR" data-split="Grouped-random" data-track="Main-flexible" data-low="0.2058995065666959" data-mean="0.4036361446240437" data-high="0.6013727826813915" data-holm="0.535353216623123">
+<title>ChemBERTa 5M-MTR, Grouped-random, Main-flexible. Mean RMSE reduction 0.404. Pointwise 95% CI [0.206, 0.601]. Holm-adjusted p = 0.5354.</title>
+<line x1="446.22522461058463" y1="480.5" x2="492.2623700865005" y2="480.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="446.22522461058463" y1="477.0" x2="446.22522461058463" y2="484.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="492.2623700865005" y1="477.0" x2="492.2623700865005" y2="484.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="469.24379734854256" cy="480.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="469" x2="575.4871794871796" y2="492" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="469" x2="604.5897435897436" y2="492" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="469" x2="662.7948717948718" y2="492" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="469" x2="721.0000000000001" y2="492" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 5M-MTR" data-split="Grouped-random" data-track="SVR" data-low="0.22766869605786366" data-mean="0.3756012706083517" data-high="0.5235338451588397" data-holm="0.2583451865420449">
+<title>ChemBERTa 5M-MTR, Grouped-random, SVR. Mean RMSE reduction 0.376. Pointwise 95% CI [0.228, 0.524]. Holm-adjusted p = 0.2583.</title>
+<line x1="631.0927148744283" y1="480.5" x2="665.5344527441316" y2="480.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="631.0927148744283" y1="477.0" x2="631.0927148744283" y2="484.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="665.5344527441316" y1="477.0" x2="665.5344527441316" y2="484.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="648.31358380928" cy="480.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<text x="11" y="508.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemBERTa 10M-MTR</text>
+<line x1="210.82051282051282" y1="492" x2="210.82051282051282" y2="515" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="492" x2="239.9230769230769" y2="515" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="492" x2="298.12820512820514" y2="515" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="492" x2="356.33333333333337" y2="515" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 10M-MTR" data-split="Grouped-random" data-track="Linear" data-low="0.21400095709175895" data-mean="0.4594350009669731" data-high="0.7048690448421873" data-holm="0.684075271122198">
+<title>ChemBERTa 10M-MTR, Grouped-random, Linear. Mean RMSE reduction 0.459. Pointwise 95% CI [0.214, 0.705]. Holm-adjusted p = 0.6841.</title>
+<line x1="264.83498321016884" y1="503.5" x2="321.97706316880846" y2="503.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="264.83498321016884" y1="500.0" x2="264.83498321016884" y2="507.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="321.97706316880846" y1="500.0" x2="321.97706316880846" y2="507.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="293.4060231894887" cy="503.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="492" x2="393.1538461538462" y2="515" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="492" x2="422.2564102564103" y2="515" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="492" x2="480.4615384615385" y2="515" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="492" x2="538.6666666666667" y2="515" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 10M-MTR" data-split="Grouped-random" data-track="Main-flexible" data-low="0.25114462148584704" data-mean="0.4059115886411163" data-high="0.5606785557963856" data-holm="0.23624988190656693">
+<title>ChemBERTa 10M-MTR, Grouped-random, Main-flexible. Mean RMSE reduction 0.406. Pointwise 95% CI [0.251, 0.561]. Holm-adjusted p = 0.2362.</title>
+<line x1="451.49222003963456" y1="503.5" x2="487.5251447003998" y2="503.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="451.49222003963456" y1="500.0" x2="451.49222003963456" y2="507.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="487.5251447003998" y1="500.0" x2="487.5251447003998" y2="507.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="469.50868237001714" cy="503.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="492" x2="575.4871794871796" y2="515" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="492" x2="604.5897435897436" y2="515" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="492" x2="662.7948717948718" y2="515" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="492" x2="721.0000000000001" y2="515" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 10M-MTR" data-split="Grouped-random" data-track="SVR" data-low="0.2081549044637022" data-mean="0.38267485853177724" data-high="0.5571948125998523" data-holm="0.4232646032059342">
+<title>ChemBERTa 10M-MTR, Grouped-random, SVR. Mean RMSE reduction 0.383. Pointwise 95% CI [0.208, 0.557]. Holm-adjusted p = 0.4233.</title>
+<line x1="628.8211093914157" y1="503.5" x2="669.4529345949572" y2="503.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="628.8211093914157" y1="500.0" x2="628.8211093914157" y2="507.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="669.4529345949572" y1="500.0" x2="669.4529345949572" y2="507.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="649.1370219931864" cy="503.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="8" y="515" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="531.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemBERTa 77M-MTR</text>
+<line x1="210.82051282051282" y1="515" x2="210.82051282051282" y2="538" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="515" x2="239.9230769230769" y2="538" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="515" x2="298.12820512820514" y2="538" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="515" x2="356.33333333333337" y2="538" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 77M-MTR" data-split="Grouped-random" data-track="Linear" data-low="0.22255448662410476" data-mean="0.4377693756949649" data-high="0.652984264765825" data-holm="0.5373972555628593">
+<title>ChemBERTa 77M-MTR, Grouped-random, Linear. Mean RMSE reduction 0.438. Pointwise 95% CI [0.223, 0.653]. Holm-adjusted p = 0.5374.</title>
+<line x1="265.83070177624194" y1="526.5" x2="315.9371426163294" y2="526.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="265.83070177624194" y1="523.0" x2="265.83070177624194" y2="530.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="315.9371426163294" y1="523.0" x2="315.9371426163294" y2="530.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="290.88392219628565" cy="526.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="515" x2="393.1538461538462" y2="538" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="515" x2="422.2564102564103" y2="538" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="515" x2="480.4615384615385" y2="538" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="515" x2="538.6666666666667" y2="538" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 77M-MTR" data-split="Grouped-random" data-track="Main-flexible" data-low="0.15975574529957606" data-mean="0.3799088934693198" data-high="0.6000620416390635" data-holm="0.8529889457008611">
+<title>ChemBERTa 77M-MTR, Grouped-random, Main-flexible. Mean RMSE reduction 0.380. Pointwise 95% CI [0.160, 0.600]. Holm-adjusted p = 0.8530.</title>
+<line x1="440.8536175297456" y1="526.5" x2="492.10978638567565" y2="526.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="440.8536175297456" y1="523.0" x2="440.8536175297456" y2="530.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="492.10978638567565" y1="523.0" x2="492.10978638567565" y2="530.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="466.4817019577106" cy="526.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="515" x2="575.4871794871796" y2="538" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="515" x2="604.5897435897436" y2="538" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="515" x2="662.7948717948718" y2="538" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="515" x2="721.0000000000001" y2="538" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 77M-MTR" data-split="Grouped-random" data-track="SVR" data-low="0.2031109066404897" data-mean="0.3607733423659713" data-high="0.5184357780914529" data-holm="0.3648363880917779">
+<title>ChemBERTa 77M-MTR, Grouped-random, SVR. Mean RMSE reduction 0.361. Pointwise 95% CI [0.203, 0.518]. Holm-adjusted p = 0.3648.</title>
+<line x1="628.2339363114827" y1="526.5" x2="664.9409854496205" y2="526.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="628.2339363114827" y1="523.0" x2="628.2339363114827" y2="530.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="664.9409854496205" y1="523.0" x2="664.9409854496205" y2="530.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="646.5874608805516" cy="526.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="8" y="555" width="724" height="32" rx="2" fill="#eaf1f4"/>
+<text x="16" y="577" text-anchor="start" font-size="17" font-weight="700" letter-spacing="-0.2" fill="#142f42">Scaffold</text>
+<text x="280.6666666666667" y="577" text-anchor="middle" font-size="14.5" font-weight="600" letter-spacing="0" fill="#142f42">Linear</text>
+<text x="463.00000000000006" y="577" text-anchor="middle" font-size="14.5" font-weight="600" letter-spacing="0" fill="#142f42">Main-flexible</text>
+<text x="645.3333333333334" y="577" text-anchor="middle" font-size="14.5" font-weight="600" letter-spacing="0" fill="#142f42">SVR</text>
+<text x="10" y="607" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.05" fill="#146674">PRIMARY</text>
+<text x="210.82051282051282" y="606" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">−0.25</text>
+<text x="239.9230769230769" y="606" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#142f42">0</text>
+<text x="298.12820512820514" y="606" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">0.5</text>
+<text x="356.33333333333337" y="606" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">1</text>
+<text x="393.1538461538462" y="606" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">−0.25</text>
+<text x="422.2564102564103" y="606" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#142f42">0</text>
+<text x="480.4615384615385" y="606" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">0.5</text>
+<text x="538.6666666666667" y="606" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">1</text>
+<text x="575.4871794871796" y="606" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">−0.25</text>
+<text x="604.5897435897436" y="606" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#142f42">0</text>
+<text x="662.7948717948718" y="606" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">0.5</text>
+<text x="721.0000000000001" y="606" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">1</text>
+<rect x="8" y="613" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="629.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemBERTa 100M-MLM</text>
+<line x1="210.82051282051282" y1="613" x2="210.82051282051282" y2="636" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="613" x2="239.9230769230769" y2="636" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="613" x2="298.12820512820514" y2="636" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="613" x2="356.33333333333337" y2="636" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 100M-MLM" data-split="Scaffold" data-track="Linear" data-low="-0.09991898049485673" data-mean="0.1770358714807805" data-high="0.4539907234564178" data-holm="1.0">
+<title>ChemBERTa 100M-MLM, Scaffold, Linear. Mean RMSE reduction 0.177. Pointwise 95% CI [-0.100, 0.454]. Holm-adjusted p = 1.0000.</title>
+<line x1="228.29148278341924" y1="624.5" x2="292.7722534485163" y2="624.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="228.29148278341924" y1="621.0" x2="228.29148278341924" y2="628.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="292.7722534485163" y1="621.0" x2="292.7722534485163" y2="628.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="260.53186811596777" cy="624.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="613" x2="393.1538461538462" y2="636" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="613" x2="422.2564102564103" y2="636" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="613" x2="480.4615384615385" y2="636" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="613" x2="538.6666666666667" y2="636" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 100M-MLM" data-split="Scaffold" data-track="Main-flexible" data-low="0.01626845426613141" data-mean="0.16348200833219073" data-high="0.31069556239825" data-holm="1.0">
+<title>ChemBERTa 100M-MLM, Scaffold, Main-flexible. Mean RMSE reduction 0.163. Pointwise 95% CI [0.016, 0.311]. Holm-adjusted p = 1.0000.</title>
+<line x1="424.1502251889292" y1="624.5" x2="458.4245603407194" y2="624.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="424.1502251889292" y1="621.0" x2="424.1502251889292" y2="628.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="458.4245603407194" y1="621.0" x2="458.4245603407194" y2="628.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="441.2873927648243" cy="624.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="613" x2="575.4871794871796" y2="636" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="613" x2="604.5897435897436" y2="636" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="613" x2="662.7948717948718" y2="636" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="613" x2="721.0000000000001" y2="636" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 100M-MLM" data-split="Scaffold" data-track="SVR" data-low="-0.11868155338836826" data-mean="0.08457084232036353" data-high="0.2878232380290953" data-holm="1.0">
+<title>ChemBERTa 100M-MLM, Scaffold, SVR. Mean RMSE reduction 0.085. Pointwise 95% CI [-0.119, 0.288]. Holm-adjusted p = 1.0000.</title>
+<line x1="590.7739935286362" y1="624.5" x2="638.0953205295409" y2="624.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="590.7739935286362" y1="621.0" x2="590.7739935286362" y2="628.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="638.0953205295409" y1="621.0" x2="638.0953205295409" y2="628.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="614.4346570290885" cy="624.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<text x="11" y="652.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">MoLFormer XL-both-10pct</text>
+<line x1="210.82051282051282" y1="636" x2="210.82051282051282" y2="659" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="636" x2="239.9230769230769" y2="659" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="636" x2="298.12820512820514" y2="659" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="636" x2="356.33333333333337" y2="659" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="MoLFormer XL-both-10pct" data-split="Scaffold" data-track="Linear" data-low="0.14320086319389563" data-mean="0.4525394760815228" data-high="0.7618780889691499" data-holm="1.0">
+<title>MoLFormer XL-both-10pct, Scaffold, Linear. Mean RMSE reduction 0.453. Pointwise 95% CI [0.143, 0.762]. Holm-adjusted p = 1.0000.</title>
+<line x1="256.5931261256484" y1="647.5" x2="328.61350061333184" y2="647.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="256.5931261256484" y1="644.0" x2="256.5931261256484" y2="651.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="328.61350061333184" y1="644.0" x2="328.61350061333184" y2="651.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="292.6033133694901" cy="647.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="636" x2="393.1538461538462" y2="659" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="636" x2="422.2564102564103" y2="659" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="636" x2="480.4615384615385" y2="659" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="636" x2="538.6666666666667" y2="659" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="MoLFormer XL-both-10pct" data-split="Scaffold" data-track="Main-flexible" data-low="0.003837125502485883" data-mean="0.34801469349952413" data-high="0.6921922614965623" data-holm="1.0">
+<title>MoLFormer XL-both-10pct, Scaffold, Main-flexible. Mean RMSE reduction 0.348. Pointwise 95% CI [0.004, 0.692]. Holm-adjusted p = 1.0000.</title>
+<line x1="422.703091020033" y1="647.5" x2="502.8346889024204" y2="647.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="422.703091020033" y1="644.0" x2="422.703091020033" y2="651.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="502.8346889024204" y1="644.0" x2="502.8346889024204" y2="651.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="462.7688899612267" cy="647.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="636" x2="575.4871794871796" y2="659" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="636" x2="604.5897435897436" y2="659" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="636" x2="662.7948717948718" y2="659" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="636" x2="721.0000000000001" y2="659" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="MoLFormer XL-both-10pct" data-split="Scaffold" data-track="SVR" data-low="0.22962181263139153" data-mean="0.4444049205476531" data-high="0.6591880284639147" data-holm="0.5142223899719263">
+<title>MoLFormer XL-both-10pct, Scaffold, SVR. Mean RMSE reduction 0.444. Pointwise 95% CI [0.230, 0.659]. Holm-adjusted p = 0.5142.</title>
+<line x1="631.3200776755518" y1="647.5" x2="681.3259910057993" y2="647.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="631.3200776755518" y1="644.0" x2="631.3200776755518" y2="651.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="681.3259910057993" y1="644.0" x2="681.3259910057993" y2="651.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="656.3230343406756" cy="647.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="8" y="659" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="675.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">MoLFormer c3-1.1B</text>
+<line x1="210.82051282051282" y1="659" x2="210.82051282051282" y2="682" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="659" x2="239.9230769230769" y2="682" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="659" x2="298.12820512820514" y2="682" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="659" x2="356.33333333333337" y2="682" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="MoLFormer c3-1.1B" data-split="Scaffold" data-track="Linear" data-low="0.15387347040678528" data-mean="0.4609401060890163" data-high="0.7680067417712473" data-holm="1.0">
+<title>MoLFormer c3-1.1B, Scaffold, Linear. Mean RMSE reduction 0.461. Pointwise 95% CI [0.154, 0.768]. Holm-adjusted p = 1.0000.</title>
+<line x1="257.8355270678668" y1="670.5" x2="329.3269386574734" y2="670.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="257.8355270678668" y1="667.0" x2="257.8355270678668" y2="674.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="329.3269386574734" y1="667.0" x2="329.3269386574734" y2="674.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="293.5812328626701" cy="670.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="659" x2="393.1538461538462" y2="682" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="659" x2="422.2564102564103" y2="682" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="659" x2="480.4615384615385" y2="682" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="659" x2="538.6666666666667" y2="682" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="MoLFormer c3-1.1B" data-split="Scaffold" data-track="Main-flexible" data-low="0.18649294746348113" data-mean="0.38128735589752705" data-high="0.576081764331573" data-holm="0.5952418405841807">
+<title>MoLFormer c3-1.1B, Scaffold, Main-flexible. Mean RMSE reduction 0.381. Pointwise 95% CI [0.186, 0.576]. Holm-adjusted p = 0.5952.</title>
+<line x1="443.9661020893386" y1="670.5" x2="489.3182361555216" y2="670.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="443.9661020893386" y1="667.0" x2="443.9661020893386" y2="674.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="489.3182361555216" y1="667.0" x2="489.3182361555216" y2="674.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="466.6421691224301" cy="670.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="659" x2="575.4871794871796" y2="682" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="659" x2="604.5897435897436" y2="682" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="659" x2="662.7948717948718" y2="682" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="659" x2="721.0000000000001" y2="682" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="MoLFormer c3-1.1B" data-split="Scaffold" data-track="SVR" data-low="0.19409409002301165" data-mean="0.44554818415308006" data-high="0.6970022782831484" data-holm="0.7852653400028822">
+<title>MoLFormer c3-1.1B, Scaffold, SVR. Mean RMSE reduction 0.446. Pointwise 95% CI [0.194, 0.697]. Holm-adjusted p = 0.7853.</title>
+<line x1="627.1842863770379" y1="670.5" x2="685.7279575232179" y2="670.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="627.1842863770379" y1="667.0" x2="627.1842863770379" y2="674.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="685.7279575232179" y1="667.0" x2="685.7279575232179" y2="674.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="656.4561219501279" cy="670.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<text x="11" y="698.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemFM 1B</text>
+<line x1="210.82051282051282" y1="682" x2="210.82051282051282" y2="705" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="682" x2="239.9230769230769" y2="705" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="682" x2="298.12820512820514" y2="705" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="682" x2="356.33333333333337" y2="705" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemFM 1B" data-split="Scaffold" data-track="Linear" data-low="-0.04276784370102643" data-mean="0.26886251952518475" data-high="0.580492882751396" data-holm="1.0">
+<title>ChemFM 1B, Scaffold, Linear. Mean RMSE reduction 0.269. Pointwise 95% CI [-0.043, 0.580]. Holm-adjusted p = 1.0000.</title>
+<line x1="234.94446127172665" y1="693.5" x2="307.49840224849584" y2="693.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="234.94446127172665" y1="690.0" x2="234.94446127172665" y2="697.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="307.49840224849584" y1="690.0" x2="307.49840224849584" y2="697.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="271.2214317601113" cy="693.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="682" x2="393.1538461538462" y2="705" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="682" x2="422.2564102564103" y2="705" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="682" x2="480.4615384615385" y2="705" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="682" x2="538.6666666666667" y2="705" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemFM 1B" data-split="Scaffold" data-track="Main-flexible" data-low="0.00579327797686921" data-mean="0.13353434246553042" data-high="0.2612754069541916" data-holm="1.0">
+<title>ChemFM 1B, Scaffold, Main-flexible. Mean RMSE reduction 0.134. Pointwise 95% CI [0.006, 0.261]. Holm-adjusted p = 1.0000.</title>
+<line x1="422.93080723115355" y1="693.5" x2="452.67154737364183" y2="693.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="422.93080723115355" y1="690.0" x2="422.93080723115355" y2="697.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="452.67154737364183" y1="690.0" x2="452.67154737364183" y2="697.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="437.80117730239766" cy="693.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="682" x2="575.4871794871796" y2="705" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="682" x2="604.5897435897436" y2="705" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="682" x2="662.7948717948718" y2="705" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="682" x2="721.0000000000001" y2="705" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemFM 1B" data-split="Scaffold" data-track="SVR" data-low="-0.02588731379175868" data-mean="0.19859549389659528" data-high="0.42307830158494925" data-holm="1.0">
+<title>ChemFM 1B, Scaffold, SVR. Mean RMSE reduction 0.199. Pointwise 95% CI [-0.026, 0.423]. Holm-adjusted p = 1.0000.</title>
+<line x1="601.5761947534722" y1="693.5" x2="653.8403971588634" y2="693.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="601.5761947534722" y1="690.0" x2="601.5761947534722" y2="697.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="653.8403971588634" y1="690.0" x2="653.8403971588634" y2="697.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="627.7082959561678" cy="693.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="8" y="705" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="721.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemFM 3B</text>
+<line x1="210.82051282051282" y1="705" x2="210.82051282051282" y2="728" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="705" x2="239.9230769230769" y2="728" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="705" x2="298.12820512820514" y2="728" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="705" x2="356.33333333333337" y2="728" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemFM 3B" data-split="Scaffold" data-track="Linear" data-low="0.11857564027694456" data-mean="0.3173610521456143" data-high="0.516146464014284" data-holm="1.0">
+<title>ChemFM 3B, Scaffold, Linear. Mean RMSE reduction 0.317. Pointwise 95% CI [0.119, 0.516]. Holm-adjusted p = 1.0000.</title>
+<line x1="253.72649761172636" y1="716.5" x2="300.0078191442269" y2="716.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="253.72649761172636" y1="713.0" x2="253.72649761172636" y2="720.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="300.0078191442269" y1="713.0" x2="300.0078191442269" y2="720.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="276.86715837797664" cy="716.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="705" x2="393.1538461538462" y2="728" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="705" x2="422.2564102564103" y2="728" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="705" x2="480.4615384615385" y2="728" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="705" x2="538.6666666666667" y2="728" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemFM 3B" data-split="Scaffold" data-track="Main-flexible" data-low="-0.13514969787266218" data-mean="0.15322674404046394" data-high="0.44160318595359005" data-holm="1.0">
+<title>ChemFM 3B, Scaffold, Main-flexible. Mean RMSE reduction 0.153. Pointwise 95% CI [-0.135, 0.442]. Holm-adjusted p = 1.0000.</title>
+<line x1="406.523599273285" y1="716.5" x2="473.66355036485385" y2="716.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="406.523599273285" y1="713.0" x2="406.523599273285" y2="720.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="473.66355036485385" y1="713.0" x2="473.66355036485385" y2="720.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="440.09357481906943" cy="716.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="705" x2="575.4871794871796" y2="728" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="705" x2="604.5897435897436" y2="728" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="705" x2="662.7948717948718" y2="728" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="705" x2="721.0000000000001" y2="728" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemFM 3B" data-split="Scaffold" data-track="SVR" data-low="0.04726160443897237" data-mean="0.2610564806959427" data-high="0.4748513569529131" data-holm="1.0">
+<title>ChemFM 3B, Scaffold, SVR. Mean RMSE reduction 0.261. Pointwise 95% CI [0.047, 0.475]. Holm-adjusted p = 1.0000.</title>
+<line x1="610.0914790808446" y1="716.5" x2="659.8673118093905" y2="716.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="610.0914790808446" y1="713.0" x2="610.0914790808446" y2="720.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="659.8673118093905" y1="713.0" x2="659.8673118093905" y2="720.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="634.9793954451175" cy="716.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<text x="11" y="744.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">Chemformer Base</text>
+<line x1="210.82051282051282" y1="728" x2="210.82051282051282" y2="751" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="728" x2="239.9230769230769" y2="751" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="728" x2="298.12820512820514" y2="751" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="728" x2="356.33333333333337" y2="751" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="Chemformer Base" data-split="Scaffold" data-track="Linear" data-low="0.41371180215038883" data-mean="0.6578613661848176" data-high="0.9020109302192464" data-holm="0.22191446974401682">
+<title>Chemformer Base, Scaffold, Linear. Mean RMSE reduction 0.658. Pointwise 95% CI [0.414, 0.902]. Holm-adjusted p = 0.2219.</title>
+<line x1="288.08337389135295" y1="739.5" x2="344.9264005947533" y2="739.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="288.08337389135295" y1="736.0" x2="288.08337389135295" y2="743.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="344.9264005947533" y1="736.0" x2="344.9264005947533" y2="743.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="316.50488724305313" cy="739.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="383.33333333333337" y="729.5" width="159.33333333333334" height="20" rx="2" fill="#d6f1ec"/>
+<line x1="393.1538461538462" y1="728" x2="393.1538461538462" y2="751" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="728" x2="422.2564102564103" y2="751" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="728" x2="480.4615384615385" y2="751" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="728" x2="538.6666666666667" y2="751" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="Chemformer Base" data-split="Scaffold" data-track="Main-flexible" data-low="0.5175975404831968" data-mean="0.5818031929268983" data-high="0.6460088453705998" data-holm="0.002104318819899645">
+<title>Chemformer Base, Scaffold, Main-flexible. Mean RMSE reduction 0.582. Pointwise 95% CI [0.518, 0.646]. Holm-adjusted p = 0.0021.</title>
+<line x1="482.5100726613773" y1="739.5" x2="497.4584655892955" y2="739.5" stroke="#006368" stroke-width="2"/>
+<line x1="482.5100726613773" y1="736.0" x2="482.5100726613773" y2="743.0" stroke="#006368" stroke-width="2"/>
+<line x1="497.4584655892955" y1="736.0" x2="497.4584655892955" y2="743.0" stroke="#006368" stroke-width="2"/>
+<polygon points="489.9842691253364,733.8 495.6842691253364,739.5 489.9842691253364,745.2 484.28426912533644,739.5" fill="#006368" stroke="#ffffff" stroke-width="0.65"/>
+</g>
+<line x1="575.4871794871796" y1="728" x2="575.4871794871796" y2="751" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="728" x2="604.5897435897436" y2="751" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="728" x2="662.7948717948718" y2="751" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="728" x2="721.0000000000001" y2="751" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="Chemformer Base" data-split="Scaffold" data-track="SVR" data-low="0.3927562695737392" data-mean="0.5885093377780259" data-high="0.7842624059823127" data-holm="0.15314451703329499">
+<title>Chemformer Base, Scaffold, SVR. Mean RMSE reduction 0.589. Pointwise 95% CI [0.393, 0.784]. Holm-adjusted p = 0.1531.</title>
+<line x1="650.3106016375584" y1="739.5" x2="695.8859313630693" y2="739.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="650.3106016375584" y1="736.0" x2="650.3106016375584" y2="743.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="695.8859313630693" y1="736.0" x2="695.8859313630693" y2="743.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="673.0982665003139" cy="739.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="8" y="751" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="767.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">Chemformer Large</text>
+<line x1="210.82051282051282" y1="751" x2="210.82051282051282" y2="774" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="751" x2="239.9230769230769" y2="774" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="751" x2="298.12820512820514" y2="774" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="751" x2="356.33333333333337" y2="774" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="Chemformer Large" data-split="Scaffold" data-track="Linear" data-low="0.39503027489002374" data-mean="0.6306783629418902" data-high="0.8663264509937566" data-holm="0.2245342906470664">
+<title>Chemformer Large, Scaffold, Linear. Mean RMSE reduction 0.631. Pointwise 95% CI [0.395, 0.866]. Holm-adjusted p = 0.2245.</title>
+<line x1="285.90865251283867" y1="762.5" x2="340.77236121824757" y2="762.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="285.90865251283867" y1="759.0" x2="285.90865251283867" y2="766.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="340.77236121824757" y1="759.0" x2="340.77236121824757" y2="766.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="313.34050686554315" cy="762.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="751" x2="393.1538461538462" y2="774" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="751" x2="422.2564102564103" y2="774" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="751" x2="480.4615384615385" y2="774" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="751" x2="538.6666666666667" y2="774" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="Chemformer Large" data-split="Scaffold" data-track="Main-flexible" data-low="0.407952482680088" data-mean="0.5885299546254016" data-high="0.7691074265707152" data-holm="0.11322392284562112">
+<title>Chemformer Large, Scaffold, Main-flexible. Mean RMSE reduction 0.589. Pointwise 95% CI [0.408, 0.769]. Holm-adjusted p = 0.1132.</title>
+<line x1="469.74626336840004" y1="762.5" x2="511.7884029905397" y2="762.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="469.74626336840004" y1="759.0" x2="469.74626336840004" y2="766.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="511.7884029905397" y1="759.0" x2="511.7884029905397" y2="766.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="490.76733317946986" cy="762.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="751" x2="575.4871794871796" y2="774" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="751" x2="604.5897435897436" y2="774" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="751" x2="662.7948717948718" y2="774" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="751" x2="721.0000000000001" y2="774" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="Chemformer Large" data-split="Scaffold" data-track="SVR" data-low="0.3856333686972827" data-mean="0.5820636281069371" data-high="0.7784938875165915" data-holm="0.15945668107090996">
+<title>Chemformer Large, Scaffold, SVR. Mean RMSE reduction 0.582. Pointwise 95% CI [0.386, 0.778]. Holm-adjusted p = 0.1595.</title>
+<line x1="649.4814229201453" y1="762.5" x2="695.2144166493674" y2="762.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="649.4814229201453" y1="759.0" x2="649.4814229201453" y2="766.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="695.2144166493674" y1="759.0" x2="695.2144166493674" y2="766.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="672.3479197847564" cy="762.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<text x="10" y="799" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.05" fill="#146674">SUPPLEMENTARY</text>
+<text x="210.82051282051282" y="798" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">−0.25</text>
+<text x="239.9230769230769" y="798" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#142f42">0</text>
+<text x="298.12820512820514" y="798" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">0.5</text>
+<text x="356.33333333333337" y="798" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">1</text>
+<text x="393.1538461538462" y="798" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">−0.25</text>
+<text x="422.2564102564103" y="798" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#142f42">0</text>
+<text x="480.4615384615385" y="798" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">0.5</text>
+<text x="538.6666666666667" y="798" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">1</text>
+<text x="575.4871794871796" y="798" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">−0.25</text>
+<text x="604.5897435897436" y="798" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#142f42">0</text>
+<text x="662.7948717948718" y="798" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">0.5</text>
+<text x="721.0000000000001" y="798" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">1</text>
+<rect x="8" y="805" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="821.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">CLAMP</text>
+<line x1="210.82051282051282" y1="805" x2="210.82051282051282" y2="828" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="805" x2="239.9230769230769" y2="828" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="805" x2="298.12820512820514" y2="828" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="805" x2="356.33333333333337" y2="828" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="CLAMP" data-split="Scaffold" data-track="Linear" data-low="0.16043778331075353" data-mean="0.4367484455188729" data-high="0.7130591077269922" data-holm="1.0">
+<title>CLAMP, Scaffold, Linear. Mean RMSE reduction 0.437. Pointwise 95% CI [0.160, 0.713]. Holm-adjusted p = 1.0000.</title>
+<line x1="258.5996804161749" y1="816.5" x2="322.9304704892447" y2="816.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="258.5996804161749" y1="813.0" x2="258.5996804161749" y2="820.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="322.9304704892447" y1="813.0" x2="322.9304704892447" y2="820.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="290.7650754527098" cy="816.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="805" x2="393.1538461538462" y2="828" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="805" x2="422.2564102564103" y2="828" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="805" x2="480.4615384615385" y2="828" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="805" x2="538.6666666666667" y2="828" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="CLAMP" data-split="Scaffold" data-track="Main-flexible" data-low="0.1936889366054082" data-mean="0.3092133251611533" data-high="0.4247377137168984" data-holm="0.2245342906470664">
+<title>CLAMP, Scaffold, Main-flexible. Mean RMSE reduction 0.309. Pointwise 95% CI [0.194, 0.425]. Holm-adjusted p = 0.2245.</title>
+<line x1="444.80378903047574" y1="816.5" x2="471.7002364173005" y2="816.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="444.80378903047574" y1="813.0" x2="444.80378903047574" y2="820.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="471.7002364173005" y1="813.0" x2="471.7002364173005" y2="820.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="458.25201272388813" cy="816.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="805" x2="575.4871794871796" y2="828" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="805" x2="604.5897435897436" y2="828" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="805" x2="662.7948717948718" y2="828" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="805" x2="721.0000000000001" y2="828" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="CLAMP" data-split="Scaffold" data-track="SVR" data-low="0.2235446213113562" data-mean="0.36819745716104185" data-high="0.5128502930107275" data-holm="0.2580379096278868">
+<title>CLAMP, Scaffold, SVR. Mean RMSE reduction 0.368. Pointwise 95% CI [0.224, 0.513]. Holm-adjusted p = 0.2580.</title>
+<line x1="630.6126302757323" y1="816.5" x2="664.2907776991976" y2="816.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="630.6126302757323" y1="813.0" x2="630.6126302757323" y2="820.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="664.2907776991976" y1="813.0" x2="664.2907776991976" y2="820.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="647.451703987465" cy="816.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<text x="11" y="844.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemBERTa 5M-MLM</text>
+<line x1="210.82051282051282" y1="828" x2="210.82051282051282" y2="851" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="828" x2="239.9230769230769" y2="851" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="828" x2="298.12820512820514" y2="851" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="828" x2="356.33333333333337" y2="851" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 5M-MLM" data-split="Scaffold" data-track="Linear" data-low="0.15520274802404338" data-mean="0.3729066366347326" data-high="0.5906105252454219" data-holm="0.866477976175116">
+<title>ChemBERTa 5M-MLM, Scaffold, Linear. Mean RMSE reduction 0.373. Pointwise 95% CI [0.155, 0.591]. Holm-adjusted p = 0.8665.</title>
+<line x1="257.9902686161322" y1="839.5" x2="308.6761996054927" y2="839.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="257.9902686161322" y1="836.0" x2="257.9902686161322" y2="843.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="308.6761996054927" y1="836.0" x2="308.6761996054927" y2="843.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="283.33323411081244" cy="839.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="828" x2="393.1538461538462" y2="851" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="828" x2="422.2564102564103" y2="851" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="828" x2="480.4615384615385" y2="851" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="828" x2="538.6666666666667" y2="851" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 5M-MLM" data-split="Scaffold" data-track="Main-flexible" data-low="0.3018919856516714" data-mean="0.4760054736698451" data-high="0.6501189616880187" data-holm="0.2133034723342454">
+<title>ChemBERTa 5M-MLM, Scaffold, Main-flexible. Mean RMSE reduction 0.476. Pointwise 95% CI [0.302, 0.650]. Holm-adjusted p = 0.2133.</title>
+<line x1="457.3997337143228" y1="839.5" x2="497.9369252836822" y2="839.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="457.3997337143228" y1="836.0" x2="457.3997337143228" y2="843.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="497.9369252836822" y1="836.0" x2="497.9369252836822" y2="843.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="477.66832949900254" cy="839.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="828" x2="575.4871794871796" y2="851" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="828" x2="604.5897435897436" y2="851" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="828" x2="662.7948717948718" y2="851" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="828" x2="721.0000000000001" y2="851" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 5M-MLM" data-split="Scaffold" data-track="SVR" data-low="0.23562647329869435" data-mean="0.3808804218242826" data-high="0.5261343703498709" data-holm="0.23624988190656693">
+<title>ChemBERTa 5M-MLM, Scaffold, SVR. Mean RMSE reduction 0.381. Pointwise 95% CI [0.236, 0.526]. Holm-adjusted p = 0.2362.</title>
+<line x1="632.0190817634891" y1="839.5" x2="665.837180548421" y2="839.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="632.0190817634891" y1="836.0" x2="632.0190817634891" y2="843.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="665.837180548421" y1="836.0" x2="665.837180548421" y2="843.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="648.928131155955" cy="839.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="8" y="851" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="867.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemBERTa 10M-MLM</text>
+<line x1="210.82051282051282" y1="851" x2="210.82051282051282" y2="874" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="851" x2="239.9230769230769" y2="874" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="851" x2="298.12820512820514" y2="874" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="851" x2="356.33333333333337" y2="874" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 10M-MLM" data-split="Scaffold" data-track="Linear" data-low="0.1873165047218967" data-mean="0.4143938230164942" data-high="0.6414711413110916" data-holm="0.7289645909149404">
+<title>ChemBERTa 10M-MLM, Scaffold, Linear. Mean RMSE reduction 0.414. Pointwise 95% CI [0.187, 0.641]. Holm-adjusted p = 0.7290.</title>
+<line x1="261.7286392676259" y1="862.5" x2="314.5968969628809" y2="862.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="261.7286392676259" y1="859.0" x2="261.7286392676259" y2="866.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="314.5968969628809" y1="859.0" x2="314.5968969628809" y2="866.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="288.1627681152534" cy="862.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="383.33333333333337" y="852.5" width="159.33333333333334" height="20" rx="2" fill="#d6f1ec"/>
+<line x1="393.1538461538462" y1="851" x2="393.1538461538462" y2="874" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="851" x2="422.2564102564103" y2="874" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="851" x2="480.4615384615385" y2="874" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="851" x2="538.6666666666667" y2="874" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 10M-MLM" data-split="Scaffold" data-track="Main-flexible" data-low="0.38813769014017313" data-mean="0.4575373949094784" data-high="0.5269370996787838" data-holm="0.007388323482255723">
+<title>ChemBERTa 10M-MLM, Scaffold, Main-flexible. Mean RMSE reduction 0.458. Pointwise 95% CI [0.388, 0.527]. Holm-adjusted p = 0.0074.</title>
+<line x1="467.4396182881125" y1="862.5" x2="483.5972931420944" y2="862.5" stroke="#006368" stroke-width="2"/>
+<line x1="467.4396182881125" y1="859.0" x2="467.4396182881125" y2="866.0" stroke="#006368" stroke-width="2"/>
+<line x1="483.5972931420944" y1="859.0" x2="483.5972931420944" y2="866.0" stroke="#006368" stroke-width="2"/>
+<polygon points="475.5184557151034,856.8 481.2184557151034,862.5 475.5184557151034,868.2 469.8184557151034,862.5" fill="#006368" stroke="#ffffff" stroke-width="0.65"/>
+</g>
+<line x1="575.4871794871796" y1="851" x2="575.4871794871796" y2="874" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="851" x2="604.5897435897436" y2="874" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="851" x2="662.7948717948718" y2="874" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="851" x2="721.0000000000001" y2="874" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 10M-MLM" data-split="Scaffold" data-track="SVR" data-low="0.31245284463257494" data-mean="0.46952808162434206" data-high="0.6266033186161092" data-holm="0.15538379283768539">
+<title>ChemBERTa 10M-MLM, Scaffold, SVR. Mean RMSE reduction 0.470. Pointwise 95% CI [0.312, 0.627]. Holm-adjusted p = 0.1554.</title>
+<line x1="640.9624593495357" y1="862.5" x2="677.5327965773625" y2="862.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="640.9624593495357" y1="859.0" x2="640.9624593495357" y2="866.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="677.5327965773625" y1="859.0" x2="677.5327965773625" y2="866.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="659.2476279634491" cy="862.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<text x="11" y="890.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemBERTa 77M-MLM</text>
+<line x1="210.82051282051282" y1="874" x2="210.82051282051282" y2="897" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="874" x2="239.9230769230769" y2="897" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="874" x2="298.12820512820514" y2="897" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="874" x2="356.33333333333337" y2="897" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 77M-MLM" data-split="Scaffold" data-track="Linear" data-low="0.23482357055964684" data-mean="0.45299108943854893" data-high="0.671158608317451" data-holm="0.5122040384003461">
+<title>ChemBERTa 77M-MLM, Scaffold, Linear. Mean RMSE reduction 0.453. Pointwise 95% CI [0.235, 0.671]. Holm-adjusted p = 0.5122.</title>
+<line x1="267.25894898309735" y1="885.5" x2="318.05282260926225" y2="885.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="267.25894898309735" y1="882.0" x2="267.25894898309735" y2="889.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="318.05282260926225" y1="882.0" x2="318.05282260926225" y2="889.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="292.6558857961798" cy="885.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="874" x2="393.1538461538462" y2="897" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="874" x2="422.2564102564103" y2="897" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="874" x2="480.4615384615385" y2="897" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="874" x2="538.6666666666667" y2="897" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 77M-MLM" data-split="Scaffold" data-track="Main-flexible" data-low="0.34136458926692076" data-mean="0.4633793591151395" data-high="0.5853941289633582" data-holm="0.06360770057069612">
+<title>ChemBERTa 77M-MLM, Scaffold, Main-flexible. Mean RMSE reduction 0.463. Pointwise 95% CI [0.341, 0.585]. Holm-adjusted p = 0.0636.</title>
+<line x1="461.9947496223544" y1="885.5" x2="490.40229091009354" y2="885.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="461.9947496223544" y1="882.0" x2="461.9947496223544" y2="889.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="490.40229091009354" y1="882.0" x2="490.40229091009354" y2="889.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="476.19852026622397" cy="885.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="874" x2="575.4871794871796" y2="897" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="874" x2="604.5897435897436" y2="897" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="874" x2="662.7948717948718" y2="897" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="874" x2="721.0000000000001" y2="897" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 77M-MLM" data-split="Scaffold" data-track="SVR" data-low="0.24615399997450818" data-mean="0.41956676065534565" data-high="0.5929795213361831" data-holm="0.3068396103866299">
+<title>ChemBERTa 77M-MLM, Scaffold, SVR. Mean RMSE reduction 0.420. Pointwise 95% CI [0.246, 0.593]. Holm-adjusted p = 0.3068.</title>
+<line x1="633.2445938431864" y1="885.5" x2="673.6186417145199" y2="885.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="633.2445938431864" y1="882.0" x2="633.2445938431864" y2="889.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="673.6186417145199" y1="882.0" x2="673.6186417145199" y2="889.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="653.4316177788531" cy="885.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="8" y="897" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="913.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemBERTa 5M-MTR</text>
+<line x1="210.82051282051282" y1="897" x2="210.82051282051282" y2="920" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="897" x2="239.9230769230769" y2="920" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="897" x2="298.12820512820514" y2="920" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="897" x2="356.33333333333337" y2="920" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 5M-MTR" data-split="Scaffold" data-track="Linear" data-low="0.3162274377488038" data-mean="0.5450282263030138" data-high="0.7738290148572239" data-holm="0.3170170857006082">
+<title>ChemBERTa 5M-MTR, Scaffold, Linear. Mean RMSE reduction 0.545. Pointwise 95% CI [0.316, 0.774]. Holm-adjusted p = 0.3170.</title>
+<line x1="276.7351940353736" y1="908.5" x2="330.0047109603025" y2="908.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="276.7351940353736" y1="905.0" x2="276.7351940353736" y2="912.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="330.0047109603025" y1="905.0" x2="330.0047109603025" y2="912.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="303.369952497838" cy="908.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="897" x2="393.1538461538462" y2="920" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="897" x2="422.2564102564103" y2="920" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="897" x2="480.4615384615385" y2="920" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="897" x2="538.6666666666667" y2="920" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 5M-MTR" data-split="Scaffold" data-track="Main-flexible" data-low="0.32213199616674704" data-mean="0.4906991579120323" data-high="0.6592663196573175" data-holm="0.16935762089985568">
+<title>ChemBERTa 5M-MTR, Scaffold, Main-flexible. Mean RMSE reduction 0.491. Pointwise 95% CI [0.322, 0.659]. Holm-adjusted p = 0.1694.</title>
+<line x1="459.7558785281291" y1="908.5" x2="499.00177157036467" y2="908.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="459.7558785281291" y1="905.0" x2="459.7558785281291" y2="912.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="499.00177157036467" y1="905.0" x2="499.00177157036467" y2="912.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="479.37882504924687" cy="908.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="897" x2="575.4871794871796" y2="920" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="897" x2="604.5897435897436" y2="920" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="897" x2="662.7948717948718" y2="920" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="897" x2="721.0000000000001" y2="920" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 5M-MTR" data-split="Scaffold" data-track="SVR" data-low="0.269930394005821" data-mean="0.46380326061800703" data-high="0.6576761272301931" data-holm="0.31473251556762816">
+<title>ChemBERTa 5M-MTR, Scaffold, SVR. Mean RMSE reduction 0.464. Pointwise 95% CI [0.270, 0.658]. Holm-adjusted p = 0.3147.</title>
+<line x1="636.0124099688828" y1="908.5" x2="681.1499901955149" y2="908.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="636.0124099688828" y1="905.0" x2="636.0124099688828" y2="912.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="681.1499901955149" y1="905.0" x2="681.1499901955149" y2="912.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="658.5812000821988" cy="908.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<text x="11" y="936.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemBERTa 10M-MTR</text>
+<line x1="210.82051282051282" y1="920" x2="210.82051282051282" y2="943" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="920" x2="239.9230769230769" y2="943" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="920" x2="298.12820512820514" y2="943" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="920" x2="356.33333333333337" y2="943" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 10M-MTR" data-split="Scaffold" data-track="Linear" data-low="0.35573768636535696" data-mean="0.5674042003902519" data-high="0.7790707144151467" data-holm="0.2245342906470664">
+<title>ChemBERTa 10M-MTR, Scaffold, Linear. Mean RMSE reduction 0.567. Pointwise 95% CI [0.356, 0.779]. Holm-adjusted p = 0.2245.</title>
+<line x1="281.3345922076595" y1="931.5" x2="330.6148985498658" y2="931.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="281.3345922076595" y1="928.0" x2="281.3345922076595" y2="935.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="330.6148985498658" y1="928.0" x2="330.6148985498658" y2="935.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="305.97474537876263" cy="931.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="920" x2="393.1538461538462" y2="943" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="920" x2="422.2564102564103" y2="943" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="920" x2="480.4615384615385" y2="943" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="920" x2="538.6666666666667" y2="943" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 10M-MTR" data-split="Scaffold" data-track="Main-flexible" data-low="0.3928995927889354" data-mean="0.5244377882653215" data-high="0.6559759837417076" data-holm="0.05302591966572443">
+<title>ChemBERTa 10M-MTR, Scaffold, Main-flexible. Mean RMSE reduction 0.524. Pointwise 95% CI [0.393, 0.656]. Holm-adjusted p = 0.0530.</title>
+<line x1="467.9939525964556" y1="931.5" x2="498.6187427227527" y2="931.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="467.9939525964556" y1="928.0" x2="467.9939525964556" y2="935.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="498.6187427227527" y1="928.0" x2="498.6187427227527" y2="935.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="483.3063476596041" cy="931.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="920" x2="575.4871794871796" y2="943" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="920" x2="604.5897435897436" y2="943" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="920" x2="662.7948717948718" y2="943" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="920" x2="721.0000000000001" y2="943" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 10M-MTR" data-split="Scaffold" data-track="SVR" data-low="0.2259359055530407" data-mean="0.4697242660441976" data-high="0.7135126265353545" data-holm="0.6240568051655907">
+<title>ChemBERTa 10M-MTR, Scaffold, SVR. Mean RMSE reduction 0.470. Pointwise 95% CI [0.226, 0.714]. Holm-adjusted p = 0.6241.</title>
+<line x1="630.8910002874566" y1="931.5" x2="687.6499313966798" y2="931.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="630.8910002874566" y1="928.0" x2="630.8910002874566" y2="935.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="687.6499313966798" y1="928.0" x2="687.6499313966798" y2="935.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="659.2704658420682" cy="931.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="8" y="943" width="724" height="23" rx="0" fill="#f5f8fa"/>
+<text x="11" y="959.3" text-anchor="start" font-size="13.5" font-weight="500" letter-spacing="-0.18" fill="#142f42">ChemBERTa 77M-MTR</text>
+<line x1="210.82051282051282" y1="943" x2="210.82051282051282" y2="966" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="239.9230769230769" y1="943" x2="239.9230769230769" y2="966" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="298.12820512820514" y1="943" x2="298.12820512820514" y2="966" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="356.33333333333337" y1="943" x2="356.33333333333337" y2="966" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 77M-MTR" data-split="Scaffold" data-track="Linear" data-low="-1.283017757379269" data-mean="0.04347052178072806" data-high="1.369958800940725" data-holm="1.0">
+<title>ChemBERTa 77M-MTR, Scaffold, Linear. Mean RMSE reduction 0.043. Pointwise 95% CI [-1.283, 1.370]. Holm-adjusted p = 1.0000.</title>
+<line x1="205.0" y1="954.5" x2="356.33333333333337" y2="954.5" stroke="#687f92" stroke-width="1.45"/>
+<path d="M210.0 951.0 L205.0 954.5 L210.0 958.0" stroke="#687f92" stroke-width="1.45" fill="none"/>
+<path d="M351.33333333333337 951.0 L356.33333333333337 954.5 L351.33333333333337 958.0" stroke="#687f92" stroke-width="1.45" fill="none"/>
+<circle cx="244.9834915098591" cy="954.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="393.1538461538462" y1="943" x2="393.1538461538462" y2="966" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="422.2564102564103" y1="943" x2="422.2564102564103" y2="966" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="480.4615384615385" y1="943" x2="480.4615384615385" y2="966" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="538.6666666666667" y1="943" x2="538.6666666666667" y2="966" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 77M-MTR" data-split="Scaffold" data-track="Main-flexible" data-low="-0.99983875231347" data-mean="0.05964839228324452" data-high="1.119135536879959" data-holm="1.0">
+<title>ChemBERTa 77M-MTR, Scaffold, Main-flexible. Mean RMSE reduction 0.060. Pointwise 95% CI [-1.000, 1.119]. Holm-adjusted p = 1.0000.</title>
+<line x1="387.33333333333337" y1="954.5" x2="538.6666666666667" y2="954.5" stroke="#687f92" stroke-width="1.45"/>
+<path d="M392.33333333333337 951.0 L387.33333333333337 954.5 L392.33333333333337 958.0" stroke="#687f92" stroke-width="1.45" fill="none"/>
+<path d="M533.6666666666667 951.0 L538.6666666666667 954.5 L533.6666666666667 958.0" stroke="#687f92" stroke-width="1.45" fill="none"/>
+<circle cx="429.20009489656235" cy="954.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<line x1="575.4871794871796" y1="943" x2="575.4871794871796" y2="966" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="604.5897435897436" y1="943" x2="604.5897435897436" y2="966" stroke="#7792a1" stroke-width="1.25"/>
+<line x1="662.7948717948718" y1="943" x2="662.7948717948718" y2="966" stroke="#d3e1e6" stroke-width="1"/>
+<line x1="721.0000000000001" y1="943" x2="721.0000000000001" y2="966" stroke="#d3e1e6" stroke-width="1"/>
+<g data-model="ChemBERTa 77M-MTR" data-split="Scaffold" data-track="SVR" data-low="-0.23563062580108984" data-mean="0.3128329006043796" data-high="0.8612964270098491" data-holm="1.0">
+<title>ChemBERTa 77M-MTR, Scaffold, SVR. Mean RMSE reduction 0.313. Pointwise 95% CI [-0.236, 0.861]. Holm-adjusted p = 1.0000.</title>
+<line x1="577.1599220221296" y1="954.5" x2="704.8534815031979" y2="954.5" stroke="#687f92" stroke-width="1.45"/>
+<line x1="577.1599220221296" y1="951.0" x2="577.1599220221296" y2="958.0" stroke="#687f92" stroke-width="1.45"/>
+<line x1="704.8534815031979" y1="951.0" x2="704.8534815031979" y2="958.0" stroke="#687f92" stroke-width="1.45"/>
+<circle cx="641.0067017626637" cy="954.5" r="3.3" fill="#ffffff" stroke="#4b6379" stroke-width="1.65"/>
+</g>
+<rect x="8" y="975" width="724" height="1" rx="0" fill="#cedde3"/>
+<text x="8" y="996" text-anchor="start" font-size="13.5" font-weight="400" letter-spacing="0" fill="#455d6d">Arrows mark two intervals beyond the axis for ChemBERTa 77M-MTR under scaffold splitting.</text>
+<text x="8" y="1017" text-anchor="start" font-size="13.5" font-weight="600" letter-spacing="0" fill="#455d6d">Linear  [−1.283, 1.370]</text>
+<text x="182" y="1017" text-anchor="start" font-size="13.5" font-weight="600" letter-spacing="0" fill="#455d6d">Main-flexible  [−1.000, 1.119]</text>
+<rect x="164" y="1005" width="1" height="14" rx="0" fill="#cedde3"/>
+<text x="8" y="1045" text-anchor="start" font-size="13.7" font-weight="500" letter-spacing="0" fill="#142f42">73 of 84 intervals lie above zero. The intervals are approximate and unadjusted for multiple testing.</text>
+<text x="8" y="1066" text-anchor="start" font-size="13.7" font-weight="600" letter-spacing="0" fill="#142f42">Seven comparisons remain significant after Holm correction.</text>
+</g>
+</svg>

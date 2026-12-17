@@ -1,0 +1,478 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1383" viewBox="0 0 360 1383" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Figure 1. Mean test RMSE on ESOL</title>
+<desc id="chart-desc">Mean test errors for the 15 original representations over five repetitions. Darker cells indicate lower error. The Chemformer checkpoints have the lowest primary error in all six conditions. ChemBERTa 10M-MTR leads the supplementary group in five conditions and 5M-MTR leads in one. Diamonds identify column minima within each group using unrounded means.</desc>
+<defs><linearGradient id="rmse"><stop offset="0.0" stop-color="#122f53"/><stop offset="0.125" stop-color="#125476"/><stop offset="0.25" stop-color="#217889"/><stop offset="0.375" stop-color="#549fa6"/><stop offset="0.5" stop-color="#83bcbb"/><stop offset="0.625" stop-color="#a8d1cc"/><stop offset="0.75" stop-color="#c4e0da"/><stop offset="0.875" stop-color="#dcedeb"/><stop offset="1.0" stop-color="#f1f6f5"/></linearGradient></defs>
+<rect width="360" height="1383" fill="#ffffff"/>
+<g font-family="Inter, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="5" y="19" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.65" fill="#146674">FIGURE 1</text>
+<rect x="84" y="14" width="271" height="1" rx="0" fill="#cedde3"/>
+<text x="5" y="53" text-anchor="start" font-size="23" font-weight="700" letter-spacing="-0.6" fill="#142f42">Mean test RMSE on ESOL</text>
+<text x="5" y="77" text-anchor="start" font-size="13" font-weight="400" letter-spacing="0" fill="#455d6d">Five repetitions per condition. Lower is better.</text>
+<rect x="18" y="94" width="324" height="10" rx="2" fill="url(#rmse)"/>
+<text x="18.0" y="121" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.6</text>
+<text x="99.0" y="121" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.8</text>
+<text x="180.0" y="121" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.0</text>
+<text x="261.0" y="121" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.2</text>
+<text x="342.0" y="121" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.4</text>
+<text x="5" y="155" text-anchor="start" font-size="18.5" font-weight="700" letter-spacing="-0.3" fill="#142f42">Grouped-random split</text>
+<rect x="5" y="164" width="350" height="1.5" rx="0" fill="#87adb9"/>
+<text x="5" y="191" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.05" fill="#146674">PRIMARY</text>
+<text x="190.0" y="191" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">Linear</text>
+<text x="256.0" y="181" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">Main-</text>
+<text x="256.0" y="194" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">flexible</text>
+<text x="322.0" y="191" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">SVR</text>
+<text x="5" y="222.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">Morgan</text>
+<rect x="5" y="232.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="1.194797060893226" data-best="false"><title>Morgan, Grouped-random, Linear, mean RMSE 1.195</title>
+<rect x="158" y="204" width="64" height="28" rx="2" fill="#c3dfd9"/>
+<text x="190.0" y="222.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.195</text>
+</g>
+<g data-mean="1.0716924992580374" data-best="false"><title>Morgan, Grouped-random, Main-flexible, mean RMSE 1.072</title>
+<rect x="224" y="204" width="64" height="28" rx="2" fill="#9ecbc7"/>
+<text x="256.0" y="222.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.072</text>
+</g>
+<g data-mean="1.0698983839382414" data-best="false"><title>Morgan, Grouped-random, SVR, mean RMSE 1.070</title>
+<rect x="290" y="204" width="64" height="28" rx="2" fill="#9dcbc7"/>
+<text x="322.0" y="222.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.070</text>
+</g>
+<text x="5" y="249.78750000000002" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa</text>
+<text x="5" y="264.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">100M-MLM</text>
+<rect x="5" y="272.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.9964515520829215" data-best="false"><title>ChemBERTa 100M-MLM, Grouped-random, Linear, mean RMSE 0.996</title>
+<rect x="158" y="234" width="64" height="38" rx="2" fill="#81bbba"/>
+<text x="190.0" y="257.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">0.996</text>
+</g>
+<g data-mean="0.9870316347831357" data-best="false"><title>ChemBERTa 100M-MLM, Grouped-random, Main-flexible, mean RMSE 0.987</title>
+<rect x="224" y="234" width="64" height="38" rx="2" fill="#7db8b8"/>
+<text x="256.0" y="257.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">0.987</text>
+</g>
+<g data-mean="0.9926414012242407" data-best="false"><title>ChemBERTa 100M-MLM, Grouped-random, SVR, mean RMSE 0.993</title>
+<rect x="290" y="234" width="64" height="38" rx="2" fill="#80bab9"/>
+<text x="322.0" y="257.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">0.993</text>
+</g>
+<text x="5" y="289.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">MoLFormer</text>
+<text x="5" y="304.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">XL-both-10pct</text>
+<rect x="5" y="312.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.795004346110018" data-best="false"><title>MoLFormer XL-both-10pct, Grouped-random, Linear, mean RMSE 0.795</title>
+<rect x="158" y="274" width="64" height="38" rx="2" fill="#207688"/>
+<text x="190.0" y="297.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.795</text>
+</g>
+<g data-mean="0.7401384719160916" data-best="false"><title>MoLFormer XL-both-10pct, Grouped-random, Main-flexible, mean RMSE 0.740</title>
+<rect x="224" y="274" width="64" height="38" rx="2" fill="#18627e"/>
+<text x="256.0" y="297.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.740</text>
+</g>
+<g data-mean="0.7247380659991667" data-best="false"><title>MoLFormer XL-both-10pct, Grouped-random, SVR, mean RMSE 0.725</title>
+<rect x="290" y="274" width="64" height="38" rx="2" fill="#165d7b"/>
+<text x="322.0" y="297.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.725</text>
+</g>
+<text x="5" y="332.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">MoLFormer c3-1.1B</text>
+<rect x="5" y="342.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.7888333823395997" data-best="false"><title>MoLFormer c3-1.1B, Grouped-random, Linear, mean RMSE 0.789</title>
+<rect x="158" y="314" width="64" height="28" rx="2" fill="#1f7487"/>
+<text x="190.0" y="332.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.789</text>
+</g>
+<g data-mean="0.7253369166369198" data-best="false"><title>MoLFormer c3-1.1B, Grouped-random, Main-flexible, mean RMSE 0.725</title>
+<rect x="224" y="314" width="64" height="28" rx="2" fill="#165d7b"/>
+<text x="256.0" y="332.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.725</text>
+</g>
+<g data-mean="0.741862342443162" data-best="false"><title>MoLFormer c3-1.1B, Grouped-random, SVR, mean RMSE 0.742</title>
+<rect x="290" y="314" width="64" height="28" rx="2" fill="#18637e"/>
+<text x="322.0" y="332.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.742</text>
+</g>
+<text x="5" y="362.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemFM 1B</text>
+<rect x="5" y="372.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.9517441426016914" data-best="false"><title>ChemFM 1B, Grouped-random, Linear, mean RMSE 0.952</title>
+<rect x="158" y="344" width="64" height="28" rx="2" fill="#6caeb1"/>
+<text x="190.0" y="362.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">0.952</text>
+</g>
+<g data-mean="0.9510026576169487" data-best="false"><title>ChemFM 1B, Grouped-random, Main-flexible, mean RMSE 0.951</title>
+<rect x="224" y="344" width="64" height="28" rx="2" fill="#6caeb1"/>
+<text x="256.0" y="362.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">0.951</text>
+</g>
+<g data-mean="0.9286405441213477" data-best="false"><title>ChemFM 1B, Grouped-random, SVR, mean RMSE 0.929</title>
+<rect x="290" y="344" width="64" height="28" rx="2" fill="#61a7ac"/>
+<text x="322.0" y="362.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">0.929</text>
+</g>
+<text x="5" y="392.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemFM 3B</text>
+<rect x="5" y="402.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.9722409528465487" data-best="false"><title>ChemFM 3B, Grouped-random, Linear, mean RMSE 0.972</title>
+<rect x="158" y="374" width="64" height="28" rx="2" fill="#76b4b5"/>
+<text x="190.0" y="392.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">0.972</text>
+</g>
+<g data-mean="0.949460566812813" data-best="false"><title>ChemFM 3B, Grouped-random, Main-flexible, mean RMSE 0.949</title>
+<rect x="224" y="374" width="64" height="28" rx="2" fill="#6badb0"/>
+<text x="256.0" y="392.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">0.949</text>
+</g>
+<g data-mean="0.9198894742005056" data-best="false"><title>ChemFM 3B, Grouped-random, SVR, mean RMSE 0.920</title>
+<rect x="290" y="374" width="64" height="28" rx="2" fill="#5da5aa"/>
+<text x="322.0" y="392.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">0.920</text>
+</g>
+<text x="5" y="422.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">Chemformer Base</text>
+<rect x="5" y="432.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.6593545402310999" data-best="false"><title>Chemformer Base, Grouped-random, Linear, mean RMSE 0.659</title>
+<rect x="158" y="404" width="64" height="28" rx="2" fill="#124568"/>
+<text x="190.0" y="422.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.659</text>
+</g>
+<g data-mean="0.6195253205880706" data-best="false"><title>Chemformer Base, Grouped-random, Main-flexible, mean RMSE 0.620</title>
+<rect x="224" y="404" width="64" height="28" rx="2" fill="#12365a"/>
+<text x="256.0" y="422.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.620</text>
+</g>
+<g data-mean="0.6404286424808603" data-best="true"><title>Chemformer Base, Grouped-random, SVR, mean RMSE 0.640</title>
+<rect x="290" y="404" width="64" height="28" rx="2" fill="#123e61"/>
+<path fill="#ffffff" d="M297 414.8l3.2 3.2 -3.2 3.2 -3.2 -3.2 Z"/>
+<text x="322.0" y="422.55" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#ffffff">0.640</text>
+</g>
+<text x="5" y="452.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">Chemformer Large</text>
+<g data-mean="0.6510432694109193" data-best="true"><title>Chemformer Large, Grouped-random, Linear, mean RMSE 0.651</title>
+<rect x="158" y="434" width="64" height="28" rx="2" fill="#124265"/>
+<path fill="#ffffff" d="M165 444.8l3.2 3.2 -3.2 3.2 -3.2 -3.2 Z"/>
+<text x="190.0" y="452.55" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#ffffff">0.651</text>
+</g>
+<g data-mean="0.610621154265306" data-best="true"><title>Chemformer Large, Grouped-random, Main-flexible, mean RMSE 0.611</title>
+<rect x="224" y="434" width="64" height="28" rx="2" fill="#123357"/>
+<path fill="#ffffff" d="M231 444.8l3.2 3.2 -3.2 3.2 -3.2 -3.2 Z"/>
+<text x="256.0" y="452.55" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#ffffff">0.611</text>
+</g>
+<g data-mean="0.6512636140946433" data-best="false"><title>Chemformer Large, Grouped-random, SVR, mean RMSE 0.651</title>
+<rect x="290" y="434" width="64" height="28" rx="2" fill="#124265"/>
+<text x="322.0" y="452.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.651</text>
+</g>
+<text x="5" y="494" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.05" fill="#146674">SUPPLEMENTARY</text>
+<text x="190.0" y="494" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">Linear</text>
+<text x="256.0" y="484" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">Main-</text>
+<text x="256.0" y="497" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">flexible</text>
+<text x="322.0" y="494" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">SVR</text>
+<text x="5" y="525.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">CLAMP</text>
+<rect x="5" y="535.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.8045651875871543" data-best="false"><title>CLAMP, Grouped-random, Linear, mean RMSE 0.805</title>
+<rect x="158" y="507" width="64" height="28" rx="2" fill="#237a8a"/>
+<text x="190.0" y="525.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.805</text>
+</g>
+<g data-mean="0.7523802532537691" data-best="false"><title>CLAMP, Grouped-random, Main-flexible, mean RMSE 0.752</title>
+<rect x="224" y="507" width="64" height="28" rx="2" fill="#1a6780"/>
+<text x="256.0" y="525.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.752</text>
+</g>
+<g data-mean="0.8027233160761859" data-best="false"><title>CLAMP, Grouped-random, SVR, mean RMSE 0.803</title>
+<rect x="290" y="507" width="64" height="28" rx="2" fill="#22798a"/>
+<text x="322.0" y="525.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.803</text>
+</g>
+<text x="5" y="555.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 5M-MLM</text>
+<rect x="5" y="565.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.8289083571322415" data-best="false"><title>ChemBERTa 5M-MLM, Grouped-random, Linear, mean RMSE 0.829</title>
+<rect x="158" y="537" width="64" height="28" rx="2" fill="#308391"/>
+<text x="190.0" y="555.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#010b10">0.829</text>
+</g>
+<g data-mean="0.7221751245903202" data-best="false"><title>ChemBERTa 5M-MLM, Grouped-random, Main-flexible, mean RMSE 0.722</title>
+<rect x="224" y="537" width="64" height="28" rx="2" fill="#155c7a"/>
+<text x="256.0" y="555.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.722</text>
+</g>
+<g data-mean="0.7574632615484053" data-best="false"><title>ChemBERTa 5M-MLM, Grouped-random, SVR, mean RMSE 0.757</title>
+<rect x="290" y="537" width="64" height="28" rx="2" fill="#1b6981"/>
+<text x="322.0" y="555.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.757</text>
+</g>
+<text x="5" y="585.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 10M-MLM</text>
+<rect x="5" y="595.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.8641421904987124" data-best="false"><title>ChemBERTa 10M-MLM, Grouped-random, Linear, mean RMSE 0.864</title>
+<rect x="158" y="567" width="64" height="28" rx="2" fill="#42919c"/>
+<text x="190.0" y="585.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#071925">0.864</text>
+</g>
+<g data-mean="0.7468715228299304" data-best="false"><title>ChemBERTa 10M-MLM, Grouped-random, Main-flexible, mean RMSE 0.747</title>
+<rect x="224" y="567" width="64" height="28" rx="2" fill="#19657f"/>
+<text x="256.0" y="585.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.747</text>
+</g>
+<g data-mean="0.7596195108221855" data-best="false"><title>ChemBERTa 10M-MLM, Grouped-random, SVR, mean RMSE 0.760</title>
+<rect x="290" y="567" width="64" height="28" rx="2" fill="#1b6981"/>
+<text x="322.0" y="585.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.760</text>
+</g>
+<text x="5" y="615.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 77M-MLM</text>
+<rect x="5" y="625.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.8911400514607493" data-best="false"><title>ChemBERTa 77M-MLM, Grouped-random, Linear, mean RMSE 0.891</title>
+<rect x="158" y="597" width="64" height="28" rx="2" fill="#4f9ca3"/>
+<text x="190.0" y="615.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#071925">0.891</text>
+</g>
+<g data-mean="0.7638970045193351" data-best="false"><title>ChemBERTa 77M-MLM, Grouped-random, Main-flexible, mean RMSE 0.764</title>
+<rect x="224" y="597" width="64" height="28" rx="2" fill="#1c6b82"/>
+<text x="256.0" y="615.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.764</text>
+</g>
+<g data-mean="0.7682802301819643" data-best="false"><title>ChemBERTa 77M-MLM, Grouped-random, SVR, mean RMSE 0.768</title>
+<rect x="290" y="597" width="64" height="28" rx="2" fill="#1c6d83"/>
+<text x="322.0" y="615.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.768</text>
+</g>
+<text x="5" y="645.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 5M-MTR</text>
+<rect x="5" y="655.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.7160010927865185" data-best="true"><title>ChemBERTa 5M-MTR, Grouped-random, Linear, mean RMSE 0.716</title>
+<rect x="158" y="627" width="64" height="28" rx="2" fill="#145a79"/>
+<path fill="#ffffff" d="M165 637.8l3.2 3.2 -3.2 3.2 -3.2 -3.2 Z"/>
+<text x="190.0" y="645.55" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#ffffff">0.716</text>
+</g>
+<g data-mean="0.6680563546339938" data-best="false"><title>ChemBERTa 5M-MTR, Grouped-random, Main-flexible, mean RMSE 0.668</title>
+<rect x="224" y="627" width="64" height="28" rx="2" fill="#12486b"/>
+<text x="256.0" y="645.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.668</text>
+</g>
+<g data-mean="0.6942971133298896" data-best="false"><title>ChemBERTa 5M-MTR, Grouped-random, SVR, mean RMSE 0.694</title>
+<rect x="290" y="627" width="64" height="28" rx="2" fill="#125274"/>
+<text x="322.0" y="645.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.694</text>
+</g>
+<text x="5" y="675.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 10M-MTR</text>
+<rect x="5" y="685.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.7353620599262528" data-best="false"><title>ChemBERTa 10M-MTR, Grouped-random, Linear, mean RMSE 0.735</title>
+<rect x="158" y="657" width="64" height="28" rx="2" fill="#17617d"/>
+<text x="190.0" y="675.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.735</text>
+</g>
+<g data-mean="0.6657809106169212" data-best="true"><title>ChemBERTa 10M-MTR, Grouped-random, Main-flexible, mean RMSE 0.666</title>
+<rect x="224" y="657" width="64" height="28" rx="2" fill="#12476a"/>
+<path fill="#ffffff" d="M231 667.8l3.2 3.2 -3.2 3.2 -3.2 -3.2 Z"/>
+<text x="256.0" y="675.55" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#ffffff">0.666</text>
+</g>
+<g data-mean="0.6872235254064641" data-best="true"><title>ChemBERTa 10M-MTR, Grouped-random, SVR, mean RMSE 0.687</title>
+<rect x="290" y="657" width="64" height="28" rx="2" fill="#124f72"/>
+<path fill="#ffffff" d="M297 667.8l3.2 3.2 -3.2 3.2 -3.2 -3.2 Z"/>
+<text x="322.0" y="675.55" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#ffffff">0.687</text>
+</g>
+<text x="5" y="705.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 77M-MTR</text>
+<g data-mean="0.757027685198261" data-best="false"><title>ChemBERTa 77M-MTR, Grouped-random, Linear, mean RMSE 0.757</title>
+<rect x="158" y="687" width="64" height="28" rx="2" fill="#1b6981"/>
+<text x="190.0" y="705.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.757</text>
+</g>
+<g data-mean="0.6917836057887178" data-best="false"><title>ChemBERTa 77M-MTR, Grouped-random, Main-flexible, mean RMSE 0.692</title>
+<rect x="224" y="687" width="64" height="28" rx="2" fill="#125173"/>
+<text x="256.0" y="705.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.692</text>
+</g>
+<g data-mean="0.7091250415722701" data-best="false"><title>ChemBERTa 77M-MTR, Grouped-random, SVR, mean RMSE 0.709</title>
+<rect x="290" y="687" width="64" height="28" rx="2" fill="#135778"/>
+<text x="322.0" y="705.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.709</text>
+</g>
+<text x="5" y="755" text-anchor="start" font-size="18.5" font-weight="700" letter-spacing="-0.3" fill="#142f42">Scaffold split</text>
+<rect x="5" y="764" width="350" height="1.5" rx="0" fill="#87adb9"/>
+<text x="5" y="791" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.05" fill="#146674">PRIMARY</text>
+<text x="190.0" y="791" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">Linear</text>
+<text x="256.0" y="781" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">Main-</text>
+<text x="256.0" y="794" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">flexible</text>
+<text x="322.0" y="791" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">SVR</text>
+<text x="5" y="822.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">Morgan</text>
+<rect x="5" y="832.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="1.3508053068885628" data-best="false"><title>Morgan, Scaffold, Linear, mean RMSE 1.351</title>
+<rect x="158" y="804" width="64" height="28" rx="2" fill="#e7f2f0"/>
+<text x="190.0" y="822.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.351</text>
+</g>
+<g data-mean="1.27565013372591" data-best="false"><title>Morgan, Scaffold, Main-flexible, mean RMSE 1.276</title>
+<rect x="224" y="804" width="64" height="28" rx="2" fill="#d6eae7"/>
+<text x="256.0" y="822.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.276</text>
+</g>
+<g data-mean="1.264771203311387" data-best="false"><title>Morgan, Scaffold, SVR, mean RMSE 1.265</title>
+<rect x="290" y="804" width="64" height="28" rx="2" fill="#d4e8e5"/>
+<text x="322.0" y="822.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.265</text>
+</g>
+<text x="5" y="849.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa</text>
+<text x="5" y="864.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">100M-MLM</text>
+<rect x="5" y="872.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="1.1737694354077823" data-best="false"><title>ChemBERTa 100M-MLM, Scaffold, Linear, mean RMSE 1.174</title>
+<rect x="158" y="834" width="64" height="38" rx="2" fill="#bddcd6"/>
+<text x="190.0" y="857.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.174</text>
+</g>
+<g data-mean="1.1121681253937195" data-best="false"><title>ChemBERTa 100M-MLM, Scaffold, Main-flexible, mean RMSE 1.112</title>
+<rect x="224" y="834" width="64" height="38" rx="2" fill="#abd3ce"/>
+<text x="256.0" y="857.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.112</text>
+</g>
+<g data-mean="1.1802003609910234" data-best="false"><title>ChemBERTa 100M-MLM, Scaffold, SVR, mean RMSE 1.180</title>
+<rect x="290" y="834" width="64" height="38" rx="2" fill="#beddd7"/>
+<text x="322.0" y="857.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.180</text>
+</g>
+<text x="5" y="889.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">MoLFormer</text>
+<text x="5" y="904.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">XL-both-10pct</text>
+<rect x="5" y="912.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.8982658308070398" data-best="false"><title>MoLFormer XL-both-10pct, Scaffold, Linear, mean RMSE 0.898</title>
+<rect x="158" y="874" width="64" height="38" rx="2" fill="#539ea5"/>
+<text x="190.0" y="897.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#071925">0.898</text>
+</g>
+<g data-mean="0.927635440226386" data-best="false"><title>MoLFormer XL-both-10pct, Scaffold, Main-flexible, mean RMSE 0.928</title>
+<rect x="224" y="874" width="64" height="38" rx="2" fill="#61a7ac"/>
+<text x="256.0" y="897.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">0.928</text>
+</g>
+<g data-mean="0.8203662827637339" data-best="false"><title>MoLFormer XL-both-10pct, Scaffold, SVR, mean RMSE 0.820</title>
+<rect x="290" y="874" width="64" height="38" rx="2" fill="#2b808f"/>
+<text x="322.0" y="897.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.820</text>
+</g>
+<text x="5" y="932.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">MoLFormer c3-1.1B</text>
+<rect x="5" y="942.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.8898652007995463" data-best="false"><title>MoLFormer c3-1.1B, Scaffold, Linear, mean RMSE 0.890</title>
+<rect x="158" y="914" width="64" height="28" rx="2" fill="#4f9ba3"/>
+<text x="190.0" y="932.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#071925">0.890</text>
+</g>
+<g data-mean="0.894362777828383" data-best="false"><title>MoLFormer c3-1.1B, Scaffold, Main-flexible, mean RMSE 0.894</title>
+<rect x="224" y="914" width="64" height="28" rx="2" fill="#519da4"/>
+<text x="256.0" y="932.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#071925">0.894</text>
+</g>
+<g data-mean="0.819223019158307" data-best="false"><title>MoLFormer c3-1.1B, Scaffold, SVR, mean RMSE 0.819</title>
+<rect x="290" y="914" width="64" height="28" rx="2" fill="#2b7f8f"/>
+<text x="322.0" y="932.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.819</text>
+</g>
+<text x="5" y="962.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemFM 1B</text>
+<rect x="5" y="972.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="1.081942787363378" data-best="false"><title>ChemFM 1B, Scaffold, Linear, mean RMSE 1.082</title>
+<rect x="158" y="944" width="64" height="28" rx="2" fill="#a1cdc9"/>
+<text x="190.0" y="962.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.082</text>
+</g>
+<g data-mean="1.1421157912603797" data-best="false"><title>ChemFM 1B, Scaffold, Main-flexible, mean RMSE 1.142</title>
+<rect x="224" y="944" width="64" height="28" rx="2" fill="#b4d7d2"/>
+<text x="256.0" y="962.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.142</text>
+</g>
+<g data-mean="1.0661757094147917" data-best="false"><title>ChemFM 1B, Scaffold, SVR, mean RMSE 1.066</title>
+<rect x="290" y="944" width="64" height="28" rx="2" fill="#9bcac6"/>
+<text x="322.0" y="962.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.066</text>
+</g>
+<text x="5" y="992.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemFM 3B</text>
+<rect x="5" y="1002.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="1.0334442547429485" data-best="false"><title>ChemFM 3B, Scaffold, Linear, mean RMSE 1.033</title>
+<rect x="158" y="974" width="64" height="28" rx="2" fill="#8fc3c1"/>
+<text x="190.0" y="992.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.033</text>
+</g>
+<g data-mean="1.122423389685446" data-best="false"><title>ChemFM 3B, Scaffold, Main-flexible, mean RMSE 1.122</title>
+<rect x="224" y="974" width="64" height="28" rx="2" fill="#aed4cf"/>
+<text x="256.0" y="992.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.122</text>
+</g>
+<g data-mean="1.0037147226154444" data-best="false"><title>ChemFM 3B, Scaffold, SVR, mean RMSE 1.004</title>
+<rect x="290" y="974" width="64" height="28" rx="2" fill="#84bdbc"/>
+<text x="322.0" y="992.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.004</text>
+</g>
+<text x="5" y="1022.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">Chemformer Base</text>
+<rect x="5" y="1032.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.6929439407037451" data-best="true"><title>Chemformer Base, Scaffold, Linear, mean RMSE 0.693</title>
+<rect x="158" y="1004" width="64" height="28" rx="2" fill="#125174"/>
+<path fill="#ffffff" d="M165 1014.8l3.2 3.2 -3.2 3.2 -3.2 -3.2 Z"/>
+<text x="190.0" y="1022.55" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#ffffff">0.693</text>
+</g>
+<g data-mean="0.6938469407990118" data-best="false"><title>Chemformer Base, Scaffold, Main-flexible, mean RMSE 0.694</title>
+<rect x="224" y="1004" width="64" height="28" rx="2" fill="#125274"/>
+<text x="256.0" y="1022.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.694</text>
+</g>
+<g data-mean="0.6762618655333611" data-best="true"><title>Chemformer Base, Scaffold, SVR, mean RMSE 0.676</title>
+<rect x="290" y="1004" width="64" height="28" rx="2" fill="#124b6e"/>
+<path fill="#ffffff" d="M297 1014.8l3.2 3.2 -3.2 3.2 -3.2 -3.2 Z"/>
+<text x="322.0" y="1022.55" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#ffffff">0.676</text>
+</g>
+<text x="5" y="1052.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">Chemformer Large</text>
+<g data-mean="0.7201269439466725" data-best="false"><title>Chemformer Large, Scaffold, Linear, mean RMSE 0.720</title>
+<rect x="158" y="1034" width="64" height="28" rx="2" fill="#155b7a"/>
+<text x="190.0" y="1052.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.720</text>
+</g>
+<g data-mean="0.6871201791005086" data-best="true"><title>Chemformer Large, Scaffold, Main-flexible, mean RMSE 0.687</title>
+<rect x="224" y="1034" width="64" height="28" rx="2" fill="#124f71"/>
+<path fill="#ffffff" d="M231 1044.8l3.2 3.2 -3.2 3.2 -3.2 -3.2 Z"/>
+<text x="256.0" y="1052.55" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#ffffff">0.687</text>
+</g>
+<g data-mean="0.6827075752044499" data-best="false"><title>Chemformer Large, Scaffold, SVR, mean RMSE 0.683</title>
+<rect x="290" y="1034" width="64" height="28" rx="2" fill="#124e70"/>
+<text x="322.0" y="1052.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.683</text>
+</g>
+<text x="5" y="1094" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.05" fill="#146674">SUPPLEMENTARY</text>
+<text x="190.0" y="1094" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">Linear</text>
+<text x="256.0" y="1084" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">Main-</text>
+<text x="256.0" y="1097" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">flexible</text>
+<text x="322.0" y="1094" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0" fill="#455d6d">SVR</text>
+<text x="5" y="1125.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">CLAMP</text>
+<rect x="5" y="1135.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.9140568613696899" data-best="false"><title>CLAMP, Scaffold, Linear, mean RMSE 0.914</title>
+<rect x="158" y="1107" width="64" height="28" rx="2" fill="#5ba3a9"/>
+<text x="190.0" y="1125.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">0.914</text>
+</g>
+<g data-mean="0.9664368085647568" data-best="false"><title>CLAMP, Scaffold, Main-flexible, mean RMSE 0.966</title>
+<rect x="224" y="1107" width="64" height="28" rx="2" fill="#73b2b4"/>
+<text x="256.0" y="1125.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">0.966</text>
+</g>
+<g data-mean="0.8965737461503451" data-best="false"><title>CLAMP, Scaffold, SVR, mean RMSE 0.897</title>
+<rect x="290" y="1107" width="64" height="28" rx="2" fill="#529ea5"/>
+<text x="322.0" y="1125.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#071925">0.897</text>
+</g>
+<text x="5" y="1155.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 5M-MLM</text>
+<rect x="5" y="1165.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.97789867025383" data-best="false"><title>ChemBERTa 5M-MLM, Scaffold, Linear, mean RMSE 0.978</title>
+<rect x="158" y="1137" width="64" height="28" rx="2" fill="#79b6b6"/>
+<text x="190.0" y="1155.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">0.978</text>
+</g>
+<g data-mean="0.7996446600560649" data-best="false"><title>ChemBERTa 5M-MLM, Scaffold, Main-flexible, mean RMSE 0.800</title>
+<rect x="224" y="1137" width="64" height="28" rx="2" fill="#217889"/>
+<text x="256.0" y="1155.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.800</text>
+</g>
+<g data-mean="0.8838907814871044" data-best="false"><title>ChemBERTa 5M-MLM, Scaffold, SVR, mean RMSE 0.884</title>
+<rect x="290" y="1137" width="64" height="28" rx="2" fill="#4c99a1"/>
+<text x="322.0" y="1155.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#071925">0.884</text>
+</g>
+<text x="5" y="1185.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 10M-MLM</text>
+<rect x="5" y="1195.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.9364114838720686" data-best="false"><title>ChemBERTa 10M-MLM, Scaffold, Linear, mean RMSE 0.936</title>
+<rect x="158" y="1167" width="64" height="28" rx="2" fill="#65aaae"/>
+<text x="190.0" y="1185.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">0.936</text>
+</g>
+<g data-mean="0.8181127388164317" data-best="false"><title>ChemBERTa 10M-MLM, Scaffold, Main-flexible, mean RMSE 0.818</title>
+<rect x="224" y="1167" width="64" height="28" rx="2" fill="#2a7f8e"/>
+<text x="256.0" y="1185.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.818</text>
+</g>
+<g data-mean="0.7952431216870449" data-best="false"><title>ChemBERTa 10M-MLM, Scaffold, SVR, mean RMSE 0.795</title>
+<rect x="290" y="1167" width="64" height="28" rx="2" fill="#207688"/>
+<text x="322.0" y="1185.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.795</text>
+</g>
+<text x="5" y="1215.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 77M-MLM</text>
+<rect x="5" y="1225.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.8978142174500138" data-best="false"><title>ChemBERTa 77M-MLM, Scaffold, Linear, mean RMSE 0.898</title>
+<rect x="158" y="1197" width="64" height="28" rx="2" fill="#539ea5"/>
+<text x="190.0" y="1215.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#071925">0.898</text>
+</g>
+<g data-mean="0.8122707746107706" data-best="false"><title>ChemBERTa 77M-MLM, Scaffold, Main-flexible, mean RMSE 0.812</title>
+<rect x="224" y="1197" width="64" height="28" rx="2" fill="#277d8d"/>
+<text x="256.0" y="1215.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.812</text>
+</g>
+<g data-mean="0.8452044426560413" data-best="false"><title>ChemBERTa 77M-MLM, Scaffold, SVR, mean RMSE 0.845</title>
+<rect x="290" y="1197" width="64" height="28" rx="2" fill="#388a96"/>
+<text x="322.0" y="1215.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#010b10">0.845</text>
+</g>
+<text x="5" y="1245.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 5M-MTR</text>
+<rect x="5" y="1255.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.8057770805855489" data-best="false"><title>ChemBERTa 5M-MTR, Scaffold, Linear, mean RMSE 0.806</title>
+<rect x="158" y="1227" width="64" height="28" rx="2" fill="#247a8b"/>
+<text x="190.0" y="1245.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.806</text>
+</g>
+<g data-mean="0.7849509758138777" data-best="false"><title>ChemBERTa 5M-MTR, Scaffold, Main-flexible, mean RMSE 0.785</title>
+<rect x="224" y="1227" width="64" height="28" rx="2" fill="#1f7386"/>
+<text x="256.0" y="1245.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.785</text>
+</g>
+<g data-mean="0.8009679426933799" data-best="false"><title>ChemBERTa 5M-MTR, Scaffold, SVR, mean RMSE 0.801</title>
+<rect x="290" y="1227" width="64" height="28" rx="2" fill="#217889"/>
+<text x="322.0" y="1245.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#ffffff">0.801</text>
+</g>
+<text x="5" y="1275.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 10M-MTR</text>
+<rect x="5" y="1285.5" width="142" height="1" rx="0" fill="#e5ecee"/>
+<g data-mean="0.7834011064983109" data-best="true"><title>ChemBERTa 10M-MTR, Scaffold, Linear, mean RMSE 0.783</title>
+<rect x="158" y="1257" width="64" height="28" rx="2" fill="#1f7286"/>
+<path fill="#ffffff" d="M165 1267.8l3.2 3.2 -3.2 3.2 -3.2 -3.2 Z"/>
+<text x="190.0" y="1275.55" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#ffffff">0.783</text>
+</g>
+<g data-mean="0.7512123454605886" data-best="true"><title>ChemBERTa 10M-MTR, Scaffold, Main-flexible, mean RMSE 0.751</title>
+<rect x="224" y="1257" width="64" height="28" rx="2" fill="#1a6680"/>
+<path fill="#ffffff" d="M231 1267.8l3.2 3.2 -3.2 3.2 -3.2 -3.2 Z"/>
+<text x="256.0" y="1275.55" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#ffffff">0.751</text>
+</g>
+<g data-mean="0.7950469372671893" data-best="true"><title>ChemBERTa 10M-MTR, Scaffold, SVR, mean RMSE 0.795</title>
+<rect x="290" y="1257" width="64" height="28" rx="2" fill="#207688"/>
+<path fill="#ffffff" d="M297 1267.8l3.2 3.2 -3.2 3.2 -3.2 -3.2 Z"/>
+<text x="322.0" y="1275.55" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#ffffff">0.795</text>
+</g>
+<text x="5" y="1305.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 77M-MTR</text>
+<g data-mean="1.3073347851078347" data-best="false"><title>ChemBERTa 77M-MTR, Scaffold, Linear, mean RMSE 1.307</title>
+<rect x="158" y="1287" width="64" height="28" rx="2" fill="#deeeec"/>
+<text x="190.0" y="1305.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.307</text>
+</g>
+<g data-mean="1.2160017414426656" data-best="false"><title>ChemBERTa 77M-MTR, Scaffold, Main-flexible, mean RMSE 1.216</title>
+<rect x="224" y="1287" width="64" height="28" rx="2" fill="#c8e2dd"/>
+<text x="256.0" y="1305.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">1.216</text>
+</g>
+<g data-mean="0.9519383027070073" data-best="false"><title>ChemBERTa 77M-MTR, Scaffold, SVR, mean RMSE 0.952</title>
+<rect x="290" y="1287" width="64" height="28" rx="2" fill="#6caeb1"/>
+<text x="322.0" y="1305.55" text-anchor="middle" font-size="13" font-weight="500" letter-spacing="0" fill="#142f42">0.952</text>
+</g>
+<rect x="5" y="1329" width="350" height="1" rx="0" fill="#cedde3"/>
+<path fill="#146674" d="M10 1344.2l3.8 3.8 -3.8 3.8 -3.8 -3.8 Z"/>
+<text x="23" y="1352" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">Lowest mean in each column within a group,</text>
+<text x="23" y="1369" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">based on unrounded scores.</text>
+</g>
+</svg>

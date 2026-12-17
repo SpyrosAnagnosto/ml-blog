@@ -1,0 +1,386 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="728" viewBox="0 0 740 728" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Figure 7. CheMeleon versus Morgan fingerprints on ESOL</title>
+<desc id="chart-desc">Test RMSE for five paired repetitions and their means under grouped-random and scaffold splitting. Teal circles show CheMeleon, and open squares show Morgan fingerprints. CheMeleon has lower RMSE in all 30 matched pairs. The largest relative reduction in mean RMSE is 45.0% on the scaffold linear track. The lowest mean RMSE is 0.637 for CheMeleon under grouped-random splitting with main-flexible prediction.</desc>
+<rect width="740" height="728" fill="#ffffff"/>
+<g font-family="Inter, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="8" y="19" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.65" fill="#146674">FIGURE 7</text>
+<rect x="87" y="14" width="645" height="1" rx="0" fill="#cedde3"/>
+<text x="8" y="53" text-anchor="start" font-size="27" font-weight="700" letter-spacing="-0.55" fill="#142f42">CheMeleon versus Morgan fingerprints</text>
+<text x="8" y="80" text-anchor="start" font-size="14.5" font-weight="400" letter-spacing="0" fill="#455d6d">ESOL  ·  Test RMSE. Lower is better.</text>
+<circle cx="443" cy="75" r="5" fill="#00696e"/>
+<text x="456" y="80" text-anchor="start" font-size="14" font-weight="600" letter-spacing="0" fill="#00696e">CheMeleon</text>
+<rect x="571.9" y="70.9" width="8.2" height="8.2" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="2.2"/>
+<text x="589" y="80" text-anchor="start" font-size="14" font-weight="600" letter-spacing="0" fill="#4a6078">Morgan fingerprints</text>
+<text x="183.0" y="120" text-anchor="middle" font-size="17.5" font-weight="700" letter-spacing="0" fill="#142f42">Grouped-random</text>
+<rect x="8.0" y="129" width="350.0" height="1.5" rx="0" fill="#87adb9"/>
+<text x="10.0" y="156" text-anchor="start" font-size="15.5" font-weight="700" letter-spacing="0" fill="#142f42">Linear</text>
+<text x="356.0" y="156" text-anchor="end" font-size="14.5" font-weight="700" letter-spacing="0" fill="#00696e">33.1% lower</text>
+<text x="10.0" y="178" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">Rep.</text>
+<text x="103.81818181818181" y="178" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.6</text>
+<line x1="103.81818181818181" y1="184" x2="103.81818181818181" y2="268" stroke="#d7e5e9" stroke-width="1"/>
+<text x="151.45454545454547" y="178" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.8</text>
+<line x1="151.45454545454547" y1="184" x2="151.45454545454547" y2="268" stroke="#d7e5e9" stroke-width="1"/>
+<text x="199.0909090909091" y="178" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.0</text>
+<line x1="199.0909090909091" y1="184" x2="199.0909090909091" y2="268" stroke="#d7e5e9" stroke-width="1"/>
+<text x="246.7272727272727" y="178" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.2</text>
+<line x1="246.7272727272727" y1="184" x2="246.7272727272727" y2="268" stroke="#d7e5e9" stroke-width="1"/>
+<text x="294.3636363636363" y="178" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.4</text>
+<line x1="294.3636363636363" y1="184" x2="294.3636363636363" y2="268" stroke="#d7e5e9" stroke-width="1"/>
+<text x="342.0" y="178" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.6</text>
+<line x1="342.0" y1="184" x2="342.0" y2="268" stroke="#d7e5e9" stroke-width="1"/>
+<text x="22.0" y="197" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">1</text>
+<g data-split="Grouped-random" data-track="Linear" data-rep="1" data-chemeleon="0.6812474370707099" data-morgan="1.3528034065766623">
+<title>Grouped-random · Linear · Repetition 1. CheMeleon RMSE 0.681, Morgan RMSE 1.353.</title>
+<line x1="123.16984410229635" y1="193" x2="283.12226593007773" y2="193" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="123.16984410229635" cy="193" r="3.65" fill="#00696e"/>
+<rect x="280.22226593007775" y="190.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="22.0" y="213" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">2</text>
+<g data-split="Grouped-random" data-track="Linear" data-rep="2" data-chemeleon="0.7996864419348109" data-morgan="1.103814397685271">
+<title>Grouped-random · Linear · Repetition 2. CheMeleon RMSE 0.800, Morgan RMSE 1.104.</title>
+<line x1="151.37986162447314" y1="209" x2="223.81761108503727" y2="209" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="151.37986162447314" cy="209" r="3.65" fill="#00696e"/>
+<rect x="220.91761108503727" y="206.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="22.0" y="229" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">3</text>
+<g data-split="Grouped-random" data-track="Linear" data-rep="3" data-chemeleon="1.0129235455739094" data-morgan="1.2223299823752778">
+<title>Grouped-random · Linear · Repetition 3. CheMeleon RMSE 1.013, Morgan RMSE 1.222.</title>
+<line x1="202.16906267305842" y1="225" x2="252.04586852938434" y2="225" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="202.16906267305842" cy="225" r="3.65" fill="#00696e"/>
+<rect x="249.14586852938433" y="222.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="22.0" y="245" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">4</text>
+<g data-split="Grouped-random" data-track="Linear" data-rep="4" data-chemeleon="0.7430350435803202" data-morgan="1.0467362332033927">
+<title>Grouped-random · Linear · Repetition 4. CheMeleon RMSE 0.743, Morgan RMSE 1.047.</title>
+<line x1="137.88652856185809" y1="241" x2="210.2226300902626" y2="241" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="137.88652856185809" cy="241" r="3.65" fill="#00696e"/>
+<rect x="207.3226300902626" y="238.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="22.0" y="261" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">5</text>
+<g data-split="Grouped-random" data-track="Linear" data-rep="5" data-chemeleon="0.7573485478183838" data-morgan="1.248301284625526">
+<title>Grouped-random · Linear · Repetition 5. CheMeleon RMSE 0.757, Morgan RMSE 1.248.</title>
+<line x1="141.29574502583324" y1="257" x2="258.231760519898" y2="257" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="141.29574502583324" cy="257" r="3.65" fill="#00696e"/>
+<rect x="255.33176051989798" y="254.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<rect x="8.0" y="268" width="350.0" height="30" rx="2" fill="#edf5f5"/>
+<text x="13.0" y="287.5" text-anchor="start" font-size="13" font-weight="600" letter-spacing="0" fill="#142f42">Mean</text>
+<g data-split="Grouped-random" data-track="Linear" data-rep="0" data-chemeleon="0.7988482031956269" data-morgan="1.194797060893226">
+<title>Grouped-random · Linear · Mean. CheMeleon RMSE 0.799, Morgan RMSE 1.195.</title>
+<line x1="151.18020839750386" y1="283" x2="245.48802723093198" y2="283" stroke="#73969d" stroke-width="2.4"/>
+<circle cx="151.18020839750386" cy="283" r="5.25" fill="#00696e"/>
+<rect x="241.288027230932" y="278.8" width="8.4" height="8.4" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="2.2"/>
+<text x="141.18020839750386" y="287.9" text-anchor="end" font-size="13.5" font-weight="700" letter-spacing="0" fill="#00696e">0.799</text>
+<text x="255.48802723093198" y="287.9" text-anchor="start" font-size="13.5" font-weight="700" letter-spacing="0" fill="#4a6078">1.195</text>
+</g>
+<line x1="8.0" y1="311" x2="358.0" y2="311" stroke="#cedde3" stroke-width="1"/>
+<text x="10.0" y="331" text-anchor="start" font-size="15.5" font-weight="700" letter-spacing="0" fill="#142f42">Main-flexible</text>
+<text x="356.0" y="331" text-anchor="end" font-size="14.5" font-weight="700" letter-spacing="0" fill="#00696e">40.5% lower</text>
+<text x="10.0" y="353" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">Rep.</text>
+<text x="103.81818181818181" y="353" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.6</text>
+<line x1="103.81818181818181" y1="359" x2="103.81818181818181" y2="443" stroke="#d7e5e9" stroke-width="1"/>
+<text x="151.45454545454547" y="353" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.8</text>
+<line x1="151.45454545454547" y1="359" x2="151.45454545454547" y2="443" stroke="#d7e5e9" stroke-width="1"/>
+<text x="199.0909090909091" y="353" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.0</text>
+<line x1="199.0909090909091" y1="359" x2="199.0909090909091" y2="443" stroke="#d7e5e9" stroke-width="1"/>
+<text x="246.7272727272727" y="353" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.2</text>
+<line x1="246.7272727272727" y1="359" x2="246.7272727272727" y2="443" stroke="#d7e5e9" stroke-width="1"/>
+<text x="294.3636363636363" y="353" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.4</text>
+<line x1="294.3636363636363" y1="359" x2="294.3636363636363" y2="443" stroke="#d7e5e9" stroke-width="1"/>
+<text x="342.0" y="353" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.6</text>
+<line x1="342.0" y1="359" x2="342.0" y2="443" stroke="#d7e5e9" stroke-width="1"/>
+<text x="22.0" y="372" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">1</text>
+<g data-split="Grouped-random" data-track="Main-flexible" data-rep="1" data-chemeleon="0.6812474370707099" data-morgan="1.1036516676598858">
+<title>Grouped-random · Main-flexible · Repetition 1. CheMeleon RMSE 0.681, Morgan RMSE 1.104.</title>
+<line x1="123.16984410229635" y1="368" x2="223.77885175171824" y2="368" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="123.16984410229635" cy="368" r="3.65" fill="#00696e"/>
+<rect x="220.87885175171823" y="365.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="22.0" y="388" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">2</text>
+<g data-split="Grouped-random" data-track="Main-flexible" data-rep="2" data-chemeleon="0.6441932537438343" data-morgan="1.0309032201138786">
+<title>Grouped-random · Main-flexible · Repetition 2. CheMeleon RMSE 0.644, Morgan RMSE 1.031.</title>
+<line x1="114.3442113462587" y1="384" x2="206.45149424530564" y2="384" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="114.3442113462587" cy="384" r="3.65" fill="#00696e"/>
+<rect x="203.55149424530563" y="381.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="22.0" y="404" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">3</text>
+<g data-split="Grouped-random" data-track="Main-flexible" data-rep="3" data-chemeleon="0.5698526071805609" data-morgan="1.0669945254981754">
+<title>Grouped-random · Main-flexible · Repetition 3. CheMeleon RMSE 0.570, Morgan RMSE 1.067.</title>
+<line x1="96.63762098300631" y1="400" x2="215.04778698229268" y2="400" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="96.63762098300631" cy="400" r="3.65" fill="#00696e"/>
+<rect x="212.14778698229267" y="397.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="22.0" y="420" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">4</text>
+<g data-split="Grouped-random" data-track="Main-flexible" data-rep="4" data-chemeleon="0.6735124094553964" data-morgan="0.9543677507676682">
+<title>Grouped-random · Main-flexible · Repetition 4. CheMeleon RMSE 0.674, Morgan RMSE 0.954.</title>
+<line x1="121.3275011611944" y1="416" x2="188.22213700102643" y2="416" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="121.3275011611944" cy="416" r="3.65" fill="#00696e"/>
+<rect x="185.32213700102642" y="413.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="22.0" y="436" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">5</text>
+<g data-split="Grouped-random" data-track="Main-flexible" data-rep="5" data-chemeleon="0.6175030914588114" data-morgan="1.2025453322505797">
+<title>Grouped-random · Main-flexible · Repetition 5. CheMeleon RMSE 0.618, Morgan RMSE 1.203.</title>
+<line x1="107.98709996564418" y1="432" x2="247.33352459059262" y2="432" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="107.98709996564418" cy="432" r="3.65" fill="#00696e"/>
+<rect x="244.4335245905926" y="429.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<rect x="8.0" y="443" width="350.0" height="30" rx="2" fill="#edf5f5"/>
+<text x="13.0" y="462.5" text-anchor="start" font-size="13" font-weight="600" letter-spacing="0" fill="#142f42">Mean</text>
+<g data-split="Grouped-random" data-track="Main-flexible" data-rep="0" data-chemeleon="0.6372617597818626" data-morgan="1.0716924992580374">
+<title>Grouped-random · Main-flexible · Mean. CheMeleon RMSE 0.637, Morgan RMSE 1.072.</title>
+<line x1="112.69325551168001" y1="458" x2="216.16675891418708" y2="458" stroke="#73969d" stroke-width="2.4"/>
+<circle cx="112.69325551168001" cy="458" r="5.25" fill="#00696e"/>
+<rect x="211.9667589141871" y="453.8" width="8.4" height="8.4" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="2.2"/>
+<text x="102.69325551168001" y="462.9" text-anchor="end" font-size="13.5" font-weight="700" letter-spacing="0" fill="#00696e">0.637</text>
+<text x="226.16675891418708" y="462.9" text-anchor="start" font-size="13.5" font-weight="700" letter-spacing="0" fill="#4a6078">1.072</text>
+</g>
+<line x1="8.0" y1="486" x2="358.0" y2="486" stroke="#cedde3" stroke-width="1"/>
+<text x="10.0" y="506" text-anchor="start" font-size="15.5" font-weight="700" letter-spacing="0" fill="#142f42">SVR</text>
+<text x="356.0" y="506" text-anchor="end" font-size="14.5" font-weight="700" letter-spacing="0" fill="#00696e">34.4% lower</text>
+<text x="10.0" y="528" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">Rep.</text>
+<text x="103.81818181818181" y="528" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.6</text>
+<line x1="103.81818181818181" y1="534" x2="103.81818181818181" y2="618" stroke="#d7e5e9" stroke-width="1"/>
+<text x="151.45454545454547" y="528" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.8</text>
+<line x1="151.45454545454547" y1="534" x2="151.45454545454547" y2="618" stroke="#d7e5e9" stroke-width="1"/>
+<text x="199.0909090909091" y="528" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.0</text>
+<line x1="199.0909090909091" y1="534" x2="199.0909090909091" y2="618" stroke="#d7e5e9" stroke-width="1"/>
+<text x="246.7272727272727" y="528" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.2</text>
+<line x1="246.7272727272727" y1="534" x2="246.7272727272727" y2="618" stroke="#d7e5e9" stroke-width="1"/>
+<text x="294.3636363636363" y="528" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.4</text>
+<line x1="294.3636363636363" y1="534" x2="294.3636363636363" y2="618" stroke="#d7e5e9" stroke-width="1"/>
+<text x="342.0" y="528" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.6</text>
+<line x1="342.0" y1="534" x2="342.0" y2="618" stroke="#d7e5e9" stroke-width="1"/>
+<text x="22.0" y="547" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">1</text>
+<g data-split="Grouped-random" data-track="SVR" data-rep="1" data-chemeleon="0.7140833862666852" data-morgan="1.1582600228391011">
+<title>Grouped-random · SVR · Repetition 1. CheMeleon RMSE 0.714, Morgan RMSE 1.158.</title>
+<line x1="130.99077018351957" y1="543" x2="236.78556907622226" y2="543" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="130.99077018351957" cy="543" r="3.65" fill="#00696e"/>
+<rect x="233.88556907622225" y="540.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="22.0" y="563" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">2</text>
+<g data-split="Grouped-random" data-track="SVR" data-rep="2" data-chemeleon="0.8253600595502961" data-morgan="1.0666499578374902">
+<title>Grouped-random · SVR · Repetition 2. CheMeleon RMSE 0.825, Morgan RMSE 1.067.</title>
+<line x1="157.49485054743417" y1="559" x2="214.965717230384" y2="559" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="157.49485054743417" cy="559" r="3.65" fill="#00696e"/>
+<rect x="212.065717230384" y="556.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="22.0" y="579" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">3</text>
+<g data-split="Grouped-random" data-track="SVR" data-rep="3" data-chemeleon="0.6237222512251122" data-morgan="1.0500753420923774">
+<title>Grouped-random · SVR · Repetition 3. CheMeleon RMSE 0.624, Morgan RMSE 1.050.</title>
+<line x1="109.4683907463449" y1="575" x2="211.01794511654805" y2="575" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="109.4683907463449" cy="575" r="3.65" fill="#00696e"/>
+<rect x="208.11794511654804" y="572.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="22.0" y="595" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">4</text>
+<g data-split="Grouped-random" data-track="SVR" data-rep="4" data-chemeleon="0.670310062243865" data-morgan="0.9316077477604875">
+<title>Grouped-random · SVR · Repetition 4. CheMeleon RMSE 0.670, Morgan RMSE 0.932.</title>
+<line x1="120.5647602799024" y1="591" x2="182.80111810295244" y2="591" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="120.5647602799024" cy="591" r="3.65" fill="#00696e"/>
+<rect x="179.90111810295244" y="588.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="22.0" y="611" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">5</text>
+<g data-split="Grouped-random" data-track="SVR" data-rep="5" data-chemeleon="0.6734033477268568" data-morgan="1.1428988491617507">
+<title>Grouped-random · SVR · Repetition 5. CheMeleon RMSE 0.673, Morgan RMSE 1.143.</title>
+<line x1="121.3015246403968" y1="607" x2="233.12681680034424" y2="607" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="121.3015246403968" cy="607" r="3.65" fill="#00696e"/>
+<rect x="230.22681680034424" y="604.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<rect x="8.0" y="618" width="350.0" height="30" rx="2" fill="#edf5f5"/>
+<text x="13.0" y="637.5" text-anchor="start" font-size="13" font-weight="600" letter-spacing="0" fill="#142f42">Mean</text>
+<g data-split="Grouped-random" data-track="SVR" data-rep="0" data-chemeleon="0.701375821402563" data-morgan="1.0698983839382414">
+<title>Grouped-random · SVR · Mean. CheMeleon RMSE 0.701, Morgan RMSE 1.070.</title>
+<line x1="127.96405927951956" y1="633" x2="215.73943326529022" y2="633" stroke="#73969d" stroke-width="2.4"/>
+<circle cx="127.96405927951956" cy="633" r="5.25" fill="#00696e"/>
+<rect x="211.53943326529023" y="628.8" width="8.4" height="8.4" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="2.2"/>
+<text x="117.96405927951956" y="637.9" text-anchor="end" font-size="13.5" font-weight="700" letter-spacing="0" fill="#00696e">0.701</text>
+<text x="225.73943326529022" y="637.9" text-anchor="start" font-size="13.5" font-weight="700" letter-spacing="0" fill="#4a6078">1.070</text>
+</g>
+<text x="557.0" y="120" text-anchor="middle" font-size="17.5" font-weight="700" letter-spacing="0" fill="#142f42">Scaffold</text>
+<rect x="382.0" y="129" width="350.0" height="1.5" rx="0" fill="#87adb9"/>
+<text x="384.0" y="156" text-anchor="start" font-size="15.5" font-weight="700" letter-spacing="0" fill="#142f42">Linear</text>
+<text x="730.0" y="156" text-anchor="end" font-size="14.5" font-weight="700" letter-spacing="0" fill="#00696e">45.0% lower</text>
+<text x="384.0" y="178" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">Rep.</text>
+<text x="477.8181818181818" y="178" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.6</text>
+<line x1="477.8181818181818" y1="184" x2="477.8181818181818" y2="268" stroke="#d7e5e9" stroke-width="1"/>
+<text x="525.4545454545455" y="178" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.8</text>
+<line x1="525.4545454545455" y1="184" x2="525.4545454545455" y2="268" stroke="#d7e5e9" stroke-width="1"/>
+<text x="573.0909090909091" y="178" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.0</text>
+<line x1="573.0909090909091" y1="184" x2="573.0909090909091" y2="268" stroke="#d7e5e9" stroke-width="1"/>
+<text x="620.7272727272727" y="178" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.2</text>
+<line x1="620.7272727272727" y1="184" x2="620.7272727272727" y2="268" stroke="#d7e5e9" stroke-width="1"/>
+<text x="668.3636363636363" y="178" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.4</text>
+<line x1="668.3636363636363" y1="184" x2="668.3636363636363" y2="268" stroke="#d7e5e9" stroke-width="1"/>
+<text x="716.0" y="178" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.6</text>
+<line x1="716.0" y1="184" x2="716.0" y2="268" stroke="#d7e5e9" stroke-width="1"/>
+<text x="396.0" y="197" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">1</text>
+<g data-split="Scaffold" data-track="Linear" data-rep="1" data-chemeleon="0.6190886332903119" data-morgan="1.4798149215693592">
+<title>Scaffold · Linear · Repetition 1. CheMeleon RMSE 0.619, Morgan RMSE 1.480.</title>
+<line x1="482.3647472018743" y1="193" x2="687.3740995010655" y2="193" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="482.3647472018743" cy="193" r="3.65" fill="#00696e"/>
+<rect x="684.4740995010656" y="190.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="396.0" y="213" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">2</text>
+<g data-split="Scaffold" data-track="Linear" data-rep="2" data-chemeleon="0.8627954916857766" data-morgan="1.5043539121553753">
+<title>Scaffold · Linear · Repetition 2. CheMeleon RMSE 0.863, Morgan RMSE 1.504.</title>
+<line x1="540.411289837885" y1="209" x2="693.2188408951894" y2="209" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="540.411289837885" cy="209" r="3.65" fill="#00696e"/>
+<rect x="690.3188408951894" y="206.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="396.0" y="229" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">3</text>
+<g data-split="Scaffold" data-track="Linear" data-rep="3" data-chemeleon="0.7679767273385348" data-morgan="1.1960483581643833">
+<title>Scaffold · Linear · Repetition 3. CheMeleon RMSE 0.768, Morgan RMSE 1.196.</title>
+<line x1="517.8271841479055" y1="225" x2="619.7860634900621" y2="225" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="517.8271841479055" cy="225" r="3.65" fill="#00696e"/>
+<rect x="616.8860634900622" y="222.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="396.0" y="245" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">4</text>
+<g data-split="Scaffold" data-track="Linear" data-rep="4" data-chemeleon="0.7351588262594158" data-morgan="1.1864624001433783">
+<title>Scaffold · Linear · Repetition 4. CheMeleon RMSE 0.735, Morgan RMSE 1.186.</title>
+<line x1="510.01055679996995" y1="241" x2="617.5028625796047" y2="241" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="510.01055679996995" cy="241" r="3.65" fill="#00696e"/>
+<rect x="614.6028625796047" y="238.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="396.0" y="261" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">5</text>
+<g data-split="Scaffold" data-track="Linear" data-rep="5" data-chemeleon="0.7328290768414807" data-morgan="1.3873469424103175">
+<title>Scaffold · Linear · Repetition 5. CheMeleon RMSE 0.733, Morgan RMSE 1.387.</title>
+<line x1="509.4556528476981" y1="257" x2="665.3499081013665" y2="257" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="509.4556528476981" cy="257" r="3.65" fill="#00696e"/>
+<rect x="662.4499081013665" y="254.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<rect x="382.0" y="268" width="350.0" height="30" rx="2" fill="#edf5f5"/>
+<text x="387.0" y="287.5" text-anchor="start" font-size="13" font-weight="600" letter-spacing="0" fill="#142f42">Mean</text>
+<g data-split="Scaffold" data-track="Linear" data-rep="0" data-chemeleon="0.743569751083104" data-morgan="1.3508053068885628">
+<title>Scaffold · Linear · Mean. CheMeleon RMSE 0.744, Morgan RMSE 1.351.</title>
+<line x1="512.0138861670666" y1="283" x2="656.6463549134577" y2="283" stroke="#73969d" stroke-width="2.4"/>
+<circle cx="512.0138861670666" cy="283" r="5.25" fill="#00696e"/>
+<rect x="652.4463549134576" y="278.8" width="8.4" height="8.4" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="2.2"/>
+<text x="502.01388616706663" y="287.9" text-anchor="end" font-size="13.5" font-weight="700" letter-spacing="0" fill="#00696e">0.744</text>
+<text x="666.6463549134577" y="287.9" text-anchor="start" font-size="13.5" font-weight="700" letter-spacing="0" fill="#4a6078">1.351</text>
+</g>
+<line x1="382.0" y1="311" x2="732.0" y2="311" stroke="#cedde3" stroke-width="1"/>
+<text x="384.0" y="331" text-anchor="start" font-size="15.5" font-weight="700" letter-spacing="0" fill="#142f42">Main-flexible</text>
+<text x="730.0" y="331" text-anchor="end" font-size="14.5" font-weight="700" letter-spacing="0" fill="#00696e">43.2% lower</text>
+<text x="384.0" y="353" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">Rep.</text>
+<text x="477.8181818181818" y="353" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.6</text>
+<line x1="477.8181818181818" y1="359" x2="477.8181818181818" y2="443" stroke="#d7e5e9" stroke-width="1"/>
+<text x="525.4545454545455" y="353" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.8</text>
+<line x1="525.4545454545455" y1="359" x2="525.4545454545455" y2="443" stroke="#d7e5e9" stroke-width="1"/>
+<text x="573.0909090909091" y="353" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.0</text>
+<line x1="573.0909090909091" y1="359" x2="573.0909090909091" y2="443" stroke="#d7e5e9" stroke-width="1"/>
+<text x="620.7272727272727" y="353" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.2</text>
+<line x1="620.7272727272727" y1="359" x2="620.7272727272727" y2="443" stroke="#d7e5e9" stroke-width="1"/>
+<text x="668.3636363636363" y="353" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.4</text>
+<line x1="668.3636363636363" y1="359" x2="668.3636363636363" y2="443" stroke="#d7e5e9" stroke-width="1"/>
+<text x="716.0" y="353" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.6</text>
+<line x1="716.0" y1="359" x2="716.0" y2="443" stroke="#d7e5e9" stroke-width="1"/>
+<text x="396.0" y="372" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">1</text>
+<g data-split="Scaffold" data-track="Main-flexible" data-rep="1" data-chemeleon="0.6190886332903119" data-morgan="1.2420365061844845">
+<title>Scaffold · Main-flexible · Repetition 1. CheMeleon RMSE 0.619, Morgan RMSE 1.242.</title>
+<line x1="482.3647472018743" y1="368" x2="630.7396042003045" y2="368" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="482.3647472018743" cy="368" r="3.65" fill="#00696e"/>
+<rect x="627.8396042003045" y="365.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="396.0" y="388" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">2</text>
+<g data-split="Scaffold" data-track="Main-flexible" data-rep="2" data-chemeleon="0.8640685758105705" data-morgan="1.3535422553774197">
+<title>Scaffold · Main-flexible · Repetition 2. CheMeleon RMSE 0.864, Morgan RMSE 1.354.</title>
+<line x1="540.7145153294268" y1="384" x2="657.2982462808036" y2="384" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="540.7145153294268" cy="384" r="3.65" fill="#00696e"/>
+<rect x="654.3982462808036" y="381.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="396.0" y="404" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">3</text>
+<g data-split="Scaffold" data-track="Main-flexible" data-rep="3" data-chemeleon="0.728689932988533" data-morgan="1.2594463615180524">
+<title>Scaffold · Main-flexible · Repetition 3. CheMeleon RMSE 0.729, Morgan RMSE 1.259.</title>
+<line x1="508.46978403908696" y1="400" x2="634.8863151979361" y2="400" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="508.46978403908696" cy="400" r="3.65" fill="#00696e"/>
+<rect x="631.9863151979362" y="397.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="396.0" y="420" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">4</text>
+<g data-split="Scaffold" data-track="Main-flexible" data-rep="4" data-chemeleon="0.6802316856553957" data-morgan="1.1870440778291538">
+<title>Scaffold · Main-flexible · Repetition 4. CheMeleon RMSE 0.680, Morgan RMSE 1.187.</title>
+<line x1="496.92791058337605" y1="416" x2="617.6414076283984" y2="416" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="496.92791058337605" cy="416" r="3.65" fill="#00696e"/>
+<rect x="614.7414076283984" y="413.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="396.0" y="436" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">5</text>
+<g data-split="Scaffold" data-track="Main-flexible" data-rep="5" data-chemeleon="0.7328290768414807" data-morgan="1.3361814677204402">
+<title>Scaffold · Main-flexible · Repetition 5. CheMeleon RMSE 0.733, Morgan RMSE 1.336.</title>
+<line x1="509.4556528476981" y1="432" x2="653.1632223115957" y2="432" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="509.4556528476981" cy="432" r="3.65" fill="#00696e"/>
+<rect x="650.2632223115958" y="429.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<rect x="382.0" y="443" width="350.0" height="30" rx="2" fill="#edf5f5"/>
+<text x="387.0" y="462.5" text-anchor="start" font-size="13" font-weight="600" letter-spacing="0" fill="#142f42">Mean</text>
+<g data-split="Scaffold" data-track="Main-flexible" data-rep="0" data-chemeleon="0.7249815809172584" data-morgan="1.27565013372591">
+<title>Scaffold · Main-flexible · Mean. CheMeleon RMSE 0.725, Morgan RMSE 1.276.</title>
+<line x1="507.58652200029246" y1="458" x2="638.7457591238076" y2="458" stroke="#73969d" stroke-width="2.4"/>
+<circle cx="507.58652200029246" cy="458" r="5.25" fill="#00696e"/>
+<rect x="634.5457591238076" y="453.8" width="8.4" height="8.4" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="2.2"/>
+<text x="497.58652200029246" y="462.9" text-anchor="end" font-size="13.5" font-weight="700" letter-spacing="0" fill="#00696e">0.725</text>
+<text x="648.7457591238076" y="462.9" text-anchor="start" font-size="13.5" font-weight="700" letter-spacing="0" fill="#4a6078">1.276</text>
+</g>
+<line x1="382.0" y1="486" x2="732.0" y2="486" stroke="#cedde3" stroke-width="1"/>
+<text x="384.0" y="506" text-anchor="start" font-size="15.5" font-weight="700" letter-spacing="0" fill="#142f42">SVR</text>
+<text x="730.0" y="506" text-anchor="end" font-size="14.5" font-weight="700" letter-spacing="0" fill="#00696e">40.9% lower</text>
+<text x="384.0" y="528" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">Rep.</text>
+<text x="477.8181818181818" y="528" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.6</text>
+<line x1="477.8181818181818" y1="534" x2="477.8181818181818" y2="618" stroke="#d7e5e9" stroke-width="1"/>
+<text x="525.4545454545455" y="528" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.8</text>
+<line x1="525.4545454545455" y1="534" x2="525.4545454545455" y2="618" stroke="#d7e5e9" stroke-width="1"/>
+<text x="573.0909090909091" y="528" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.0</text>
+<line x1="573.0909090909091" y1="534" x2="573.0909090909091" y2="618" stroke="#d7e5e9" stroke-width="1"/>
+<text x="620.7272727272727" y="528" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.2</text>
+<line x1="620.7272727272727" y1="534" x2="620.7272727272727" y2="618" stroke="#d7e5e9" stroke-width="1"/>
+<text x="668.3636363636363" y="528" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.4</text>
+<line x1="668.3636363636363" y1="534" x2="668.3636363636363" y2="618" stroke="#d7e5e9" stroke-width="1"/>
+<text x="716.0" y="528" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.6</text>
+<line x1="716.0" y1="534" x2="716.0" y2="618" stroke="#d7e5e9" stroke-width="1"/>
+<text x="396.0" y="547" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">1</text>
+<g data-split="Scaffold" data-track="SVR" data-rep="1" data-chemeleon="0.6941592378255685" data-morgan="1.3197994096992434">
+<title>Scaffold · SVR · Repetition 1. CheMeleon RMSE 0.694, Morgan RMSE 1.320.</title>
+<line x1="500.24520028208997" y1="543" x2="649.261313946547" y2="543" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="500.24520028208997" cy="543" r="3.65" fill="#00696e"/>
+<rect x="646.361313946547" y="540.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="396.0" y="563" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">2</text>
+<g data-split="Scaffold" data-track="SVR" data-rep="2" data-chemeleon="0.8030552806255081" data-morgan="1.2861386348641077">
+<title>Scaffold · SVR · Repetition 2. CheMeleon RMSE 0.803, Morgan RMSE 1.286.</title>
+<line x1="526.1822577489846" y1="559" x2="641.2439293949056" y2="559" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="526.1822577489846" cy="559" r="3.65" fill="#00696e"/>
+<rect x="638.3439293949057" y="556.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="396.0" y="579" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">3</text>
+<g data-split="Scaffold" data-track="SVR" data-rep="3" data-chemeleon="0.706764758585632" data-morgan="1.186017308704988">
+<title>Scaffold · SVR · Repetition 3. CheMeleon RMSE 0.707, Morgan RMSE 1.186.</title>
+<line x1="503.24760613585056" y1="575" x2="617.3968498915517" y2="575" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="503.24760613585056" cy="575" r="3.65" fill="#00696e"/>
+<rect x="614.4968498915517" y="572.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="396.0" y="595" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">4</text>
+<g data-split="Scaffold" data-track="SVR" data-rep="4" data-chemeleon="0.8052885112649526" data-morgan="1.124687126169368">
+<title>Scaffold · SVR · Repetition 4. CheMeleon RMSE 0.805, Morgan RMSE 1.125.</title>
+<line x1="526.7141726831069" y1="591" x2="602.7891155057949" y2="591" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="526.7141726831069" cy="591" r="3.65" fill="#00696e"/>
+<rect x="599.889115505795" y="588.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<text x="396.0" y="611" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#455d6d">5</text>
+<g data-split="Scaffold" data-track="SVR" data-rep="5" data-chemeleon="0.7265267465285196" data-morgan="1.4072135371192278">
+<title>Scaffold · SVR · Repetition 5. CheMeleon RMSE 0.727, Morgan RMSE 1.407.</title>
+<line x1="507.9545523549747" y1="607" x2="670.081769750216" y2="607" stroke="#a7bec4" stroke-width="1.65"/>
+<circle cx="507.9545523549747" cy="607" r="3.65" fill="#00696e"/>
+<rect x="667.1817697502161" y="604.1" width="5.8" height="5.8" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="1.65"/>
+</g>
+<rect x="382.0" y="618" width="350.0" height="30" rx="2" fill="#edf5f5"/>
+<text x="387.0" y="637.5" text-anchor="start" font-size="13" font-weight="600" letter-spacing="0" fill="#142f42">Mean</text>
+<g data-split="Scaffold" data-track="SVR" data-rep="0" data-chemeleon="0.7471589069660362" data-morgan="1.264771203311387">
+<title>Scaffold · SVR · Mean. CheMeleon RMSE 0.747, Morgan RMSE 1.265.</title>
+<line x1="512.8687578410013" y1="633" x2="636.1545956978031" y2="633" stroke="#73969d" stroke-width="2.4"/>
+<circle cx="512.8687578410013" cy="633" r="5.25" fill="#00696e"/>
+<rect x="631.954595697803" y="628.8" width="8.4" height="8.4" rx="0.8" fill="#ffffff" stroke="#4a6078" stroke-width="2.2"/>
+<text x="502.8687578410013" y="637.9" text-anchor="end" font-size="13.5" font-weight="700" letter-spacing="0" fill="#00696e">0.747</text>
+<text x="646.1545956978031" y="637.9" text-anchor="start" font-size="13.5" font-weight="700" letter-spacing="0" fill="#4a6078">1.265</text>
+</g>
+<rect x="8" y="665" width="724" height="1" rx="0" fill="#cedde3"/>
+<text x="8" y="690" text-anchor="start" font-size="15.5" font-weight="700" letter-spacing="0" fill="#142f42">CheMeleon had lower test RMSE in all 30 matched pairs.</text>
+<text x="8" y="714" text-anchor="start" font-size="13.5" font-weight="400" letter-spacing="0" fill="#455d6d">Each thin line connects matched scores. Percentages show the reduction in mean RMSE versus Morgan.</text>
+</g>
+</svg>

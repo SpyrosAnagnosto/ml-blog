@@ -1,0 +1,552 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1593" viewBox="0 0 360 1593" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Figure 3. Test RMSE by prediction track on ESOL</title>
+<desc id="chart-desc">For each original representation, markers show five-repetition mean test RMSE in three tracks. Circles show linear prediction, squares show main-flexible prediction and triangles show SVR. Further left means lower error. Main-flexible has the lowest mean RMSE for 11 of 15 representations on grouped-random splits. SVR has the lowest for 10 of 15 on scaffold splits.</desc>
+<rect width="360" height="1593" fill="#ffffff"/>
+<g font-family="Inter, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="5" y="19" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.65" fill="#146674">FIGURE 3</text>
+<rect x="84" y="14" width="271" height="1" rx="0" fill="#cedde3"/>
+<text x="5" y="52" text-anchor="start" font-size="22" font-weight="700" letter-spacing="-0.55" fill="#142f42">Test RMSE by prediction track</text>
+<text x="5" y="76" text-anchor="start" font-size="13" font-weight="400" letter-spacing="0" fill="#455d6d">ESOL  ·  Mean over five repetitions. Lower is better.</text>
+<text x="5" y="116" text-anchor="start" font-size="18.5" font-weight="700" letter-spacing="-0.3" fill="#142f42">Grouped-random split</text>
+<rect x="5" y="126" width="350" height="1.5" rx="0" fill="#87adb9"/>
+<circle cx="11" cy="145.5" r="4.4" fill="#677b8b"/>
+<text x="23" y="150" text-anchor="start" font-size="13" font-weight="600" letter-spacing="0" fill="#142f42">Linear</text>
+<rect x="102.27" y="140.77" width="9.46" height="9.46" rx="1" fill="#006e86"/>
+<text x="119" y="150" text-anchor="start" font-size="13" font-weight="600" letter-spacing="0" fill="#142f42">Main-flexible</text>
+<path fill="#904268" d="M264 139.45 L270.05 149.9165 H257.95 Z"/>
+<text x="276" y="150" text-anchor="start" font-size="13" font-weight="600" letter-spacing="0" fill="#142f42">SVR</text>
+<text x="5" y="179" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.05" fill="#146674">PRIMARY</text>
+<text x="156.0" y="179" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.6</text>
+<text x="222.5" y="179" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.0</text>
+<text x="289.0" y="179" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.4</text>
+<text x="330" y="179" text-anchor="middle" font-size="11.7" font-weight="600" letter-spacing="0" fill="#455d6d">Lowest</text>
+<rect x="155.5" y="190" width="1" height="304" rx="0" fill="#d7e3e9"/>
+<rect x="188.75" y="190" width="1" height="304" rx="0" fill="#eaf0f3"/>
+<rect x="222.0" y="190" width="1" height="304" rx="0" fill="#d7e3e9"/>
+<rect x="255.25" y="190" width="1" height="304" rx="0" fill="#eaf0f3"/>
+<rect x="288.5" y="190" width="1" height="304" rx="0" fill="#d7e3e9"/>
+<text x="5" y="212.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">Morgan</text>
+<polyline points="254.885,199.0 234.4189,208.5 234.1206,218.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="1.194797060893226" data-track="Linear" data-model="Morgan" data-split="Grouped-random" data-x="254.885"><title>Morgan, Grouped-random, Linear. Mean test RMSE 1.195</title>
+<circle cx="254.885" cy="199.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="1.0716924992580374" data-track="Main-flexible" data-model="Morgan" data-split="Grouped-random" data-x="234.4189"><title>Morgan, Grouped-random, Main-flexible. Mean test RMSE 1.072</title>
+<rect x="230.7209" y="204.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="1.0698983839382414" data-track="SVR" data-model="Morgan" data-split="Grouped-random" data-x="234.1206"><title>Morgan, Grouped-random, SVR. Mean test RMSE 1.070</title>
+<path fill="#904268" d="M234.1206 213.27 L238.8506 221.4529 H229.3906 Z"/>
+</g>
+<g data-winner="SVR" data-model="Morgan" data-split="Grouped-random"><title>Morgan, Grouped-random. Lowest mean RMSE with SVR</title>
+<path fill="#904268" d="M308 203.33 L313.17 212.2741 H302.83 Z"/>
+<text x="336" y="213.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#904268">1.070</text>
+</g>
+<rect x="5" y="226.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="244.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa</text>
+<text x="5" y="259.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">100M-MLM</text>
+<polyline points="221.9101,238.0 220.344,247.5 221.2766,257.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.9964515520829215" data-track="Linear" data-model="ChemBERTa 100M-MLM" data-split="Grouped-random" data-x="221.9101"><title>ChemBERTa 100M-MLM, Grouped-random, Linear. Mean test RMSE 0.996</title>
+<circle cx="221.9101" cy="238.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.9870316347831357" data-track="Main-flexible" data-model="ChemBERTa 100M-MLM" data-split="Grouped-random" data-x="220.344"><title>ChemBERTa 100M-MLM, Grouped-random, Main-flexible. Mean test RMSE 0.987</title>
+<rect x="216.646" y="243.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.9926414012242407" data-track="SVR" data-model="ChemBERTa 100M-MLM" data-split="Grouped-random" data-x="221.2766"><title>ChemBERTa 100M-MLM, Grouped-random, SVR. Mean test RMSE 0.993</title>
+<path fill="#904268" d="M221.2766 252.27 L226.0066 260.4529 H216.5466 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="ChemBERTa 100M-MLM" data-split="Grouped-random"><title>ChemBERTa 100M-MLM, Grouped-random. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="243.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="252.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">0.987</text>
+</g>
+<rect x="5" y="267.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="285.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">MoLFormer</text>
+<text x="5" y="300.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">XL-both-10pct</text>
+<polyline points="188.4195,279.0 179.298,288.5 176.7377,298.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.795004346110018" data-track="Linear" data-model="MoLFormer XL-both-10pct" data-split="Grouped-random" data-x="188.4195"><title>MoLFormer XL-both-10pct, Grouped-random, Linear. Mean test RMSE 0.795</title>
+<circle cx="188.4195" cy="279.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.7401384719160916" data-track="Main-flexible" data-model="MoLFormer XL-both-10pct" data-split="Grouped-random" data-x="179.298"><title>MoLFormer XL-both-10pct, Grouped-random, Main-flexible. Mean test RMSE 0.740</title>
+<rect x="175.6" y="284.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.7247380659991667" data-track="SVR" data-model="MoLFormer XL-both-10pct" data-split="Grouped-random" data-x="176.7377"><title>MoLFormer XL-both-10pct, Grouped-random, SVR. Mean test RMSE 0.725</title>
+<path fill="#904268" d="M176.7377 293.27 L181.46769999999998 301.4529 H172.0077 Z"/>
+</g>
+<g data-winner="SVR" data-model="MoLFormer XL-both-10pct" data-split="Grouped-random"><title>MoLFormer XL-both-10pct, Grouped-random. Lowest mean RMSE with SVR</title>
+<path fill="#904268" d="M308 283.33 L313.17 292.2741 H302.83 Z"/>
+<text x="336" y="293.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#904268">0.725</text>
+</g>
+<rect x="5" y="308.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="331.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">MoLFormer c3-1.1B</text>
+<polyline points="187.3935,318.0 176.8373,327.5 179.5846,337.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.7888333823395997" data-track="Linear" data-model="MoLFormer c3-1.1B" data-split="Grouped-random" data-x="187.3935"><title>MoLFormer c3-1.1B, Grouped-random, Linear. Mean test RMSE 0.789</title>
+<circle cx="187.3935" cy="318.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.7253369166369198" data-track="Main-flexible" data-model="MoLFormer c3-1.1B" data-split="Grouped-random" data-x="176.8373"><title>MoLFormer c3-1.1B, Grouped-random, Main-flexible. Mean test RMSE 0.725</title>
+<rect x="173.1393" y="323.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.741862342443162" data-track="SVR" data-model="MoLFormer c3-1.1B" data-split="Grouped-random" data-x="179.5846"><title>MoLFormer c3-1.1B, Grouped-random, SVR. Mean test RMSE 0.742</title>
+<path fill="#904268" d="M179.5846 332.27 L184.31459999999998 340.4529 H174.8546 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="MoLFormer c3-1.1B" data-split="Grouped-random"><title>MoLFormer c3-1.1B, Grouped-random. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="323.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="332.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">0.725</text>
+</g>
+<rect x="5" y="345.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="368.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemFM 1B</text>
+<polyline points="214.4775,355.0 214.3542,364.5 210.6365,374.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.9517441426016914" data-track="Linear" data-model="ChemFM 1B" data-split="Grouped-random" data-x="214.4775"><title>ChemFM 1B, Grouped-random, Linear. Mean test RMSE 0.952</title>
+<circle cx="214.4775" cy="355.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.9510026576169487" data-track="Main-flexible" data-model="ChemFM 1B" data-split="Grouped-random" data-x="214.3542"><title>ChemFM 1B, Grouped-random, Main-flexible. Mean test RMSE 0.951</title>
+<rect x="210.65619999999998" y="360.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.9286405441213477" data-track="SVR" data-model="ChemFM 1B" data-split="Grouped-random" data-x="210.6365"><title>ChemFM 1B, Grouped-random, SVR. Mean test RMSE 0.929</title>
+<path fill="#904268" d="M210.6365 369.27 L215.3665 377.4529 H205.90650000000002 Z"/>
+</g>
+<g data-winner="SVR" data-model="ChemFM 1B" data-split="Grouped-random"><title>ChemFM 1B, Grouped-random. Lowest mean RMSE with SVR</title>
+<path fill="#904268" d="M308 359.33 L313.17 368.2741 H302.83 Z"/>
+<text x="336" y="369.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#904268">0.929</text>
+</g>
+<rect x="5" y="382.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="405.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemFM 3B</text>
+<polyline points="217.8851,392.0 214.0978,401.5 209.1816,411.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.9722409528465487" data-track="Linear" data-model="ChemFM 3B" data-split="Grouped-random" data-x="217.8851"><title>ChemFM 3B, Grouped-random, Linear. Mean test RMSE 0.972</title>
+<circle cx="217.8851" cy="392.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.949460566812813" data-track="Main-flexible" data-model="ChemFM 3B" data-split="Grouped-random" data-x="214.0978"><title>ChemFM 3B, Grouped-random, Main-flexible. Mean test RMSE 0.949</title>
+<rect x="210.3998" y="397.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.9198894742005056" data-track="SVR" data-model="ChemFM 3B" data-split="Grouped-random" data-x="209.1816"><title>ChemFM 3B, Grouped-random, SVR. Mean test RMSE 0.920</title>
+<path fill="#904268" d="M209.1816 406.27 L213.9116 414.4529 H204.4516 Z"/>
+</g>
+<g data-winner="SVR" data-model="ChemFM 3B" data-split="Grouped-random"><title>ChemFM 3B, Grouped-random. Lowest mean RMSE with SVR</title>
+<path fill="#904268" d="M308 396.33 L313.17 405.2741 H302.83 Z"/>
+<text x="336" y="406.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#904268">0.920</text>
+</g>
+<rect x="5" y="419.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="442.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">Chemformer Base</text>
+<polyline points="165.8677,429.0 159.2461,438.5 162.7213,448.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.6593545402310999" data-track="Linear" data-model="Chemformer Base" data-split="Grouped-random" data-x="165.8677"><title>Chemformer Base, Grouped-random, Linear. Mean test RMSE 0.659</title>
+<circle cx="165.8677" cy="429.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.6195253205880706" data-track="Main-flexible" data-model="Chemformer Base" data-split="Grouped-random" data-x="159.2461"><title>Chemformer Base, Grouped-random, Main-flexible. Mean test RMSE 0.620</title>
+<rect x="155.5481" y="434.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.6404286424808603" data-track="SVR" data-model="Chemformer Base" data-split="Grouped-random" data-x="162.7213"><title>Chemformer Base, Grouped-random, SVR. Mean test RMSE 0.640</title>
+<path fill="#904268" d="M162.7213 443.27 L167.4513 451.4529 H157.99130000000002 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="Chemformer Base" data-split="Grouped-random"><title>Chemformer Base, Grouped-random. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="434.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="443.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">0.620</text>
+</g>
+<rect x="5" y="456.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="479.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">Chemformer Large</text>
+<polyline points="164.4859,466.0 157.7658,475.5 164.5226,485.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.6510432694109193" data-track="Linear" data-model="Chemformer Large" data-split="Grouped-random" data-x="164.4859"><title>Chemformer Large, Grouped-random, Linear. Mean test RMSE 0.651</title>
+<circle cx="164.4859" cy="466.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.610621154265306" data-track="Main-flexible" data-model="Chemformer Large" data-split="Grouped-random" data-x="157.7658"><title>Chemformer Large, Grouped-random, Main-flexible. Mean test RMSE 0.611</title>
+<rect x="154.0678" y="471.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.6512636140946433" data-track="SVR" data-model="Chemformer Large" data-split="Grouped-random" data-x="164.5226"><title>Chemformer Large, Grouped-random, SVR. Mean test RMSE 0.651</title>
+<path fill="#904268" d="M164.5226 480.27 L169.2526 488.4529 H159.79260000000002 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="Chemformer Large" data-split="Grouped-random"><title>Chemformer Large, Grouped-random. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="471.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="480.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">0.611</text>
+</g>
+<rect x="5" y="504" width="350" height="1" rx="0" fill="#cedde3"/>
+<text x="5" y="529" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.05" fill="#146674">SUPPLEMENTARY</text>
+<text x="156.0" y="529" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.6</text>
+<text x="222.5" y="529" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.0</text>
+<text x="289.0" y="529" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.4</text>
+<text x="330" y="529" text-anchor="middle" font-size="11.7" font-weight="600" letter-spacing="0" fill="#455d6d">Lowest</text>
+<rect x="155.5" y="540" width="1" height="259" rx="0" fill="#d7e3e9"/>
+<rect x="188.75" y="540" width="1" height="259" rx="0" fill="#eaf0f3"/>
+<rect x="222.0" y="540" width="1" height="259" rx="0" fill="#d7e3e9"/>
+<rect x="255.25" y="540" width="1" height="259" rx="0" fill="#eaf0f3"/>
+<rect x="288.5" y="540" width="1" height="259" rx="0" fill="#d7e3e9"/>
+<text x="5" y="562.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">CLAMP</text>
+<polyline points="190.009,549.0 181.3332,558.5 189.7028,568.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.8045651875871543" data-track="Linear" data-model="CLAMP" data-split="Grouped-random" data-x="190.009"><title>CLAMP, Grouped-random, Linear. Mean test RMSE 0.805</title>
+<circle cx="190.009" cy="549.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.7523802532537691" data-track="Main-flexible" data-model="CLAMP" data-split="Grouped-random" data-x="181.3332"><title>CLAMP, Grouped-random, Main-flexible. Mean test RMSE 0.752</title>
+<rect x="177.6352" y="554.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.8027233160761859" data-track="SVR" data-model="CLAMP" data-split="Grouped-random" data-x="189.7028"><title>CLAMP, Grouped-random, SVR. Mean test RMSE 0.803</title>
+<path fill="#904268" d="M189.7028 563.27 L194.4328 571.4529 H184.9728 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="CLAMP" data-split="Grouped-random"><title>CLAMP, Grouped-random. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="554.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="563.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">0.752</text>
+</g>
+<rect x="5" y="576.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="599.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 5M-MLM</text>
+<polyline points="194.056,586.0 176.3116,595.5 182.1783,605.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.8289083571322415" data-track="Linear" data-model="ChemBERTa 5M-MLM" data-split="Grouped-random" data-x="194.056"><title>ChemBERTa 5M-MLM, Grouped-random, Linear. Mean test RMSE 0.829</title>
+<circle cx="194.056" cy="586.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.7221751245903202" data-track="Main-flexible" data-model="ChemBERTa 5M-MLM" data-split="Grouped-random" data-x="176.3116"><title>ChemBERTa 5M-MLM, Grouped-random, Main-flexible. Mean test RMSE 0.722</title>
+<rect x="172.6136" y="591.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.7574632615484053" data-track="SVR" data-model="ChemBERTa 5M-MLM" data-split="Grouped-random" data-x="182.1783"><title>ChemBERTa 5M-MLM, Grouped-random, SVR. Mean test RMSE 0.757</title>
+<path fill="#904268" d="M182.1783 600.27 L186.9083 608.4529 H177.44830000000002 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="ChemBERTa 5M-MLM" data-split="Grouped-random"><title>ChemBERTa 5M-MLM, Grouped-random. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="591.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="600.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">0.722</text>
+</g>
+<rect x="5" y="613.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="636.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 10M-MLM</text>
+<polyline points="199.9136,623.0 180.4174,632.5 182.5367,642.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.8641421904987124" data-track="Linear" data-model="ChemBERTa 10M-MLM" data-split="Grouped-random" data-x="199.9136"><title>ChemBERTa 10M-MLM, Grouped-random, Linear. Mean test RMSE 0.864</title>
+<circle cx="199.9136" cy="623.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.7468715228299304" data-track="Main-flexible" data-model="ChemBERTa 10M-MLM" data-split="Grouped-random" data-x="180.4174"><title>ChemBERTa 10M-MLM, Grouped-random, Main-flexible. Mean test RMSE 0.747</title>
+<rect x="176.71939999999998" y="628.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.7596195108221855" data-track="SVR" data-model="ChemBERTa 10M-MLM" data-split="Grouped-random" data-x="182.5367"><title>ChemBERTa 10M-MLM, Grouped-random, SVR. Mean test RMSE 0.760</title>
+<path fill="#904268" d="M182.5367 637.27 L187.2667 645.4529 H177.8067 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="ChemBERTa 10M-MLM" data-split="Grouped-random"><title>ChemBERTa 10M-MLM, Grouped-random. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="628.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="637.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">0.747</text>
+</g>
+<rect x="5" y="650.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="673.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 77M-MLM</text>
+<polyline points="204.402,660.0 183.2479,669.5 183.9766,679.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.8911400514607493" data-track="Linear" data-model="ChemBERTa 77M-MLM" data-split="Grouped-random" data-x="204.402"><title>ChemBERTa 77M-MLM, Grouped-random, Linear. Mean test RMSE 0.891</title>
+<circle cx="204.402" cy="660.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.7638970045193351" data-track="Main-flexible" data-model="ChemBERTa 77M-MLM" data-split="Grouped-random" data-x="183.2479"><title>ChemBERTa 77M-MLM, Grouped-random, Main-flexible. Mean test RMSE 0.764</title>
+<rect x="179.54989999999998" y="665.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.7682802301819643" data-track="SVR" data-model="ChemBERTa 77M-MLM" data-split="Grouped-random" data-x="183.9766"><title>ChemBERTa 77M-MLM, Grouped-random, SVR. Mean test RMSE 0.768</title>
+<path fill="#904268" d="M183.9766 674.27 L188.70659999999998 682.4529 H179.2466 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="ChemBERTa 77M-MLM" data-split="Grouped-random"><title>ChemBERTa 77M-MLM, Grouped-random. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="665.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="674.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">0.764</text>
+</g>
+<rect x="5" y="687.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="710.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 5M-MTR</text>
+<polyline points="175.2852,697.0 167.3144,706.5 171.6769,716.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.7160010927865185" data-track="Linear" data-model="ChemBERTa 5M-MTR" data-split="Grouped-random" data-x="175.2852"><title>ChemBERTa 5M-MTR, Grouped-random, Linear. Mean test RMSE 0.716</title>
+<circle cx="175.2852" cy="697.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.6680563546339938" data-track="Main-flexible" data-model="ChemBERTa 5M-MTR" data-split="Grouped-random" data-x="167.3144"><title>ChemBERTa 5M-MTR, Grouped-random, Main-flexible. Mean test RMSE 0.668</title>
+<rect x="163.6164" y="702.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.6942971133298896" data-track="SVR" data-model="ChemBERTa 5M-MTR" data-split="Grouped-random" data-x="171.6769"><title>ChemBERTa 5M-MTR, Grouped-random, SVR. Mean test RMSE 0.694</title>
+<path fill="#904268" d="M171.6769 711.27 L176.40689999999998 719.4529 H166.9469 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="ChemBERTa 5M-MTR" data-split="Grouped-random"><title>ChemBERTa 5M-MTR, Grouped-random. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="702.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="711.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">0.668</text>
+</g>
+<rect x="5" y="724.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="747.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 10M-MTR</text>
+<polyline points="178.5039,734.0 166.9361,743.5 170.5009,753.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.7353620599262528" data-track="Linear" data-model="ChemBERTa 10M-MTR" data-split="Grouped-random" data-x="178.5039"><title>ChemBERTa 10M-MTR, Grouped-random, Linear. Mean test RMSE 0.735</title>
+<circle cx="178.5039" cy="734.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.6657809106169212" data-track="Main-flexible" data-model="ChemBERTa 10M-MTR" data-split="Grouped-random" data-x="166.9361"><title>ChemBERTa 10M-MTR, Grouped-random, Main-flexible. Mean test RMSE 0.666</title>
+<rect x="163.2381" y="739.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.6872235254064641" data-track="SVR" data-model="ChemBERTa 10M-MTR" data-split="Grouped-random" data-x="170.5009"><title>ChemBERTa 10M-MTR, Grouped-random, SVR. Mean test RMSE 0.687</title>
+<path fill="#904268" d="M170.5009 748.27 L175.2309 756.4529 H165.7709 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="ChemBERTa 10M-MTR" data-split="Grouped-random"><title>ChemBERTa 10M-MTR, Grouped-random. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="739.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="748.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">0.666</text>
+</g>
+<rect x="5" y="761.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="784.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 77M-MTR</text>
+<polyline points="182.1059,771.0 171.259,780.5 174.142,790.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.757027685198261" data-track="Linear" data-model="ChemBERTa 77M-MTR" data-split="Grouped-random" data-x="182.1059"><title>ChemBERTa 77M-MTR, Grouped-random, Linear. Mean test RMSE 0.757</title>
+<circle cx="182.1059" cy="771.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.6917836057887178" data-track="Main-flexible" data-model="ChemBERTa 77M-MTR" data-split="Grouped-random" data-x="171.259"><title>ChemBERTa 77M-MTR, Grouped-random, Main-flexible. Mean test RMSE 0.692</title>
+<rect x="167.56099999999998" y="776.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.7091250415722701" data-track="SVR" data-model="ChemBERTa 77M-MTR" data-split="Grouped-random" data-x="174.142"><title>ChemBERTa 77M-MTR, Grouped-random, SVR. Mean test RMSE 0.709</title>
+<path fill="#904268" d="M174.142 785.27 L178.87199999999999 793.4529 H169.412 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="ChemBERTa 77M-MTR" data-split="Grouped-random"><title>ChemBERTa 77M-MTR, Grouped-random. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="776.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="785.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">0.692</text>
+</g>
+<text x="5" y="842" text-anchor="start" font-size="18.5" font-weight="700" letter-spacing="-0.3" fill="#142f42">Scaffold split</text>
+<rect x="5" y="852" width="350" height="1.5" rx="0" fill="#87adb9"/>
+<circle cx="11" cy="871.5" r="4.4" fill="#677b8b"/>
+<text x="23" y="876" text-anchor="start" font-size="13" font-weight="600" letter-spacing="0" fill="#142f42">Linear</text>
+<rect x="102.27" y="866.77" width="9.46" height="9.46" rx="1" fill="#006e86"/>
+<text x="119" y="876" text-anchor="start" font-size="13" font-weight="600" letter-spacing="0" fill="#142f42">Main-flexible</text>
+<path fill="#904268" d="M264 865.45 L270.05 875.9165 H257.95 Z"/>
+<text x="276" y="876" text-anchor="start" font-size="13" font-weight="600" letter-spacing="0" fill="#142f42">SVR</text>
+<text x="5" y="905" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.05" fill="#146674">PRIMARY</text>
+<text x="156.0" y="905" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.6</text>
+<text x="222.5" y="905" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.0</text>
+<text x="289.0" y="905" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.4</text>
+<text x="330" y="905" text-anchor="middle" font-size="11.7" font-weight="600" letter-spacing="0" fill="#455d6d">Lowest</text>
+<rect x="155.5" y="916" width="1" height="304" rx="0" fill="#d7e3e9"/>
+<rect x="188.75" y="916" width="1" height="304" rx="0" fill="#eaf0f3"/>
+<rect x="222.0" y="916" width="1" height="304" rx="0" fill="#d7e3e9"/>
+<rect x="255.25" y="916" width="1" height="304" rx="0" fill="#eaf0f3"/>
+<rect x="288.5" y="916" width="1" height="304" rx="0" fill="#d7e3e9"/>
+<text x="5" y="938.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">Morgan</text>
+<polyline points="280.8214,925.0 268.3268,934.5 266.5182,944.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="1.3508053068885628" data-track="Linear" data-model="Morgan" data-split="Scaffold" data-x="280.8214"><title>Morgan, Scaffold, Linear. Mean test RMSE 1.351</title>
+<circle cx="280.8214" cy="925.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="1.27565013372591" data-track="Main-flexible" data-model="Morgan" data-split="Scaffold" data-x="268.3268"><title>Morgan, Scaffold, Main-flexible. Mean test RMSE 1.276</title>
+<rect x="264.6288" y="930.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="1.264771203311387" data-track="SVR" data-model="Morgan" data-split="Scaffold" data-x="266.5182"><title>Morgan, Scaffold, SVR. Mean test RMSE 1.265</title>
+<path fill="#904268" d="M266.5182 939.27 L271.2482 947.4529 H261.78819999999996 Z"/>
+</g>
+<g data-winner="SVR" data-model="Morgan" data-split="Scaffold"><title>Morgan, Scaffold. Lowest mean RMSE with SVR</title>
+<path fill="#904268" d="M308 929.33 L313.17 938.2741 H302.83 Z"/>
+<text x="336" y="939.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#904268">1.265</text>
+</g>
+<rect x="5" y="952.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="970.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa</text>
+<text x="5" y="985.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">100M-MLM</text>
+<polyline points="251.3892,964.0 241.148,973.5 252.4583,983.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="1.1737694354077823" data-track="Linear" data-model="ChemBERTa 100M-MLM" data-split="Scaffold" data-x="251.3892"><title>ChemBERTa 100M-MLM, Scaffold, Linear. Mean test RMSE 1.174</title>
+<circle cx="251.3892" cy="964.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="1.1121681253937195" data-track="Main-flexible" data-model="ChemBERTa 100M-MLM" data-split="Scaffold" data-x="241.148"><title>ChemBERTa 100M-MLM, Scaffold, Main-flexible. Mean test RMSE 1.112</title>
+<rect x="237.45" y="969.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="1.1802003609910234" data-track="SVR" data-model="ChemBERTa 100M-MLM" data-split="Scaffold" data-x="252.4583"><title>ChemBERTa 100M-MLM, Scaffold, SVR. Mean test RMSE 1.180</title>
+<path fill="#904268" d="M252.4583 978.27 L257.1883 986.4529 H247.72830000000002 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="ChemBERTa 100M-MLM" data-split="Scaffold"><title>ChemBERTa 100M-MLM, Scaffold. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="969.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="978.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">1.112</text>
+</g>
+<rect x="5" y="993.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="1011.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">MoLFormer</text>
+<text x="5" y="1026.2875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">XL-both-10pct</text>
+<polyline points="205.5867,1005.0 210.4694,1014.5 192.6359,1024.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.8982658308070398" data-track="Linear" data-model="MoLFormer XL-both-10pct" data-split="Scaffold" data-x="205.5867"><title>MoLFormer XL-both-10pct, Scaffold, Linear. Mean test RMSE 0.898</title>
+<circle cx="205.5867" cy="1005.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.927635440226386" data-track="Main-flexible" data-model="MoLFormer XL-both-10pct" data-split="Scaffold" data-x="210.4694"><title>MoLFormer XL-both-10pct, Scaffold, Main-flexible. Mean test RMSE 0.928</title>
+<rect x="206.7714" y="1010.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.8203662827637339" data-track="SVR" data-model="MoLFormer XL-both-10pct" data-split="Scaffold" data-x="192.6359"><title>MoLFormer XL-both-10pct, Scaffold, SVR. Mean test RMSE 0.820</title>
+<path fill="#904268" d="M192.6359 1019.27 L197.36589999999998 1027.4529 H187.9059 Z"/>
+</g>
+<g data-winner="SVR" data-model="MoLFormer XL-both-10pct" data-split="Scaffold"><title>MoLFormer XL-both-10pct, Scaffold. Lowest mean RMSE with SVR</title>
+<path fill="#904268" d="M308 1009.33 L313.17 1018.2741 H302.83 Z"/>
+<text x="336" y="1019.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#904268">0.820</text>
+</g>
+<rect x="5" y="1034.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="1057.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">MoLFormer c3-1.1B</text>
+<polyline points="204.1901,1044.0 204.9378,1053.5 192.4458,1063.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.8898652007995463" data-track="Linear" data-model="MoLFormer c3-1.1B" data-split="Scaffold" data-x="204.1901"><title>MoLFormer c3-1.1B, Scaffold, Linear. Mean test RMSE 0.890</title>
+<circle cx="204.1901" cy="1044.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.894362777828383" data-track="Main-flexible" data-model="MoLFormer c3-1.1B" data-split="Scaffold" data-x="204.9378"><title>MoLFormer c3-1.1B, Scaffold, Main-flexible. Mean test RMSE 0.894</title>
+<rect x="201.2398" y="1049.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.819223019158307" data-track="SVR" data-model="MoLFormer c3-1.1B" data-split="Scaffold" data-x="192.4458"><title>MoLFormer c3-1.1B, Scaffold, SVR. Mean test RMSE 0.819</title>
+<path fill="#904268" d="M192.4458 1058.27 L197.17579999999998 1066.4529 H187.7158 Z"/>
+</g>
+<g data-winner="SVR" data-model="MoLFormer c3-1.1B" data-split="Scaffold"><title>MoLFormer c3-1.1B, Scaffold. Lowest mean RMSE with SVR</title>
+<path fill="#904268" d="M308 1048.33 L313.17 1057.2741 H302.83 Z"/>
+<text x="336" y="1058.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#904268">0.819</text>
+</g>
+<rect x="5" y="1071.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="1094.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemFM 1B</text>
+<polyline points="236.123,1081.0 246.1268,1090.5 233.5017,1100.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="1.081942787363378" data-track="Linear" data-model="ChemFM 1B" data-split="Scaffold" data-x="236.123"><title>ChemFM 1B, Scaffold, Linear. Mean test RMSE 1.082</title>
+<circle cx="236.123" cy="1081.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="1.1421157912603797" data-track="Main-flexible" data-model="ChemFM 1B" data-split="Scaffold" data-x="246.1268"><title>ChemFM 1B, Scaffold, Main-flexible. Mean test RMSE 1.142</title>
+<rect x="242.4288" y="1086.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="1.0661757094147917" data-track="SVR" data-model="ChemFM 1B" data-split="Scaffold" data-x="233.5017"><title>ChemFM 1B, Scaffold, SVR. Mean test RMSE 1.066</title>
+<path fill="#904268" d="M233.5017 1095.27 L238.2317 1103.4529 H228.7717 Z"/>
+</g>
+<g data-winner="SVR" data-model="ChemFM 1B" data-split="Scaffold"><title>ChemFM 1B, Scaffold. Lowest mean RMSE with SVR</title>
+<path fill="#904268" d="M308 1085.33 L313.17 1094.2741 H302.83 Z"/>
+<text x="336" y="1095.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#904268">1.066</text>
+</g>
+<rect x="5" y="1108.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="1131.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemFM 3B</text>
+<polyline points="228.0601,1118.0 242.8529,1127.5 223.1176,1137.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="1.0334442547429485" data-track="Linear" data-model="ChemFM 3B" data-split="Scaffold" data-x="228.0601"><title>ChemFM 3B, Scaffold, Linear. Mean test RMSE 1.033</title>
+<circle cx="228.0601" cy="1118.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="1.122423389685446" data-track="Main-flexible" data-model="ChemFM 3B" data-split="Scaffold" data-x="242.8529"><title>ChemFM 3B, Scaffold, Main-flexible. Mean test RMSE 1.122</title>
+<rect x="239.1549" y="1123.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="1.0037147226154444" data-track="SVR" data-model="ChemFM 3B" data-split="Scaffold" data-x="223.1176"><title>ChemFM 3B, Scaffold, SVR. Mean test RMSE 1.004</title>
+<path fill="#904268" d="M223.1176 1132.27 L227.8476 1140.4529 H218.38760000000002 Z"/>
+</g>
+<g data-winner="SVR" data-model="ChemFM 3B" data-split="Scaffold"><title>ChemFM 3B, Scaffold. Lowest mean RMSE with SVR</title>
+<path fill="#904268" d="M308 1122.33 L313.17 1131.2741 H302.83 Z"/>
+<text x="336" y="1132.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#904268">1.004</text>
+</g>
+<rect x="5" y="1145.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="1168.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">Chemformer Base</text>
+<polyline points="171.4519,1155.0 171.6021,1164.5 168.6785,1174.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.6929439407037451" data-track="Linear" data-model="Chemformer Base" data-split="Scaffold" data-x="171.4519"><title>Chemformer Base, Scaffold, Linear. Mean test RMSE 0.693</title>
+<circle cx="171.4519" cy="1155.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.6938469407990118" data-track="Main-flexible" data-model="Chemformer Base" data-split="Scaffold" data-x="171.6021"><title>Chemformer Base, Scaffold, Main-flexible. Mean test RMSE 0.694</title>
+<rect x="167.9041" y="1160.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.6762618655333611" data-track="SVR" data-model="Chemformer Base" data-split="Scaffold" data-x="168.6785"><title>Chemformer Base, Scaffold, SVR. Mean test RMSE 0.676</title>
+<path fill="#904268" d="M168.6785 1169.27 L173.4085 1177.4529 H163.94850000000002 Z"/>
+</g>
+<g data-winner="SVR" data-model="Chemformer Base" data-split="Scaffold"><title>Chemformer Base, Scaffold. Lowest mean RMSE with SVR</title>
+<path fill="#904268" d="M308 1159.33 L313.17 1168.2741 H302.83 Z"/>
+<text x="336" y="1169.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#904268">0.676</text>
+</g>
+<rect x="5" y="1182.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="1205.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">Chemformer Large</text>
+<polyline points="175.9711,1192.0 170.4837,1201.5 169.7501,1211.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.7201269439466725" data-track="Linear" data-model="Chemformer Large" data-split="Scaffold" data-x="175.9711"><title>Chemformer Large, Scaffold, Linear. Mean test RMSE 0.720</title>
+<circle cx="175.9711" cy="1192.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.6871201791005086" data-track="Main-flexible" data-model="Chemformer Large" data-split="Scaffold" data-x="170.4837"><title>Chemformer Large, Scaffold, Main-flexible. Mean test RMSE 0.687</title>
+<rect x="166.7857" y="1197.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.6827075752044499" data-track="SVR" data-model="Chemformer Large" data-split="Scaffold" data-x="169.7501"><title>Chemformer Large, Scaffold, SVR. Mean test RMSE 0.683</title>
+<path fill="#904268" d="M169.7501 1206.27 L174.4801 1214.4529 H165.0201 Z"/>
+</g>
+<g data-winner="SVR" data-model="Chemformer Large" data-split="Scaffold"><title>Chemformer Large, Scaffold. Lowest mean RMSE with SVR</title>
+<path fill="#904268" d="M308 1196.33 L313.17 1205.2741 H302.83 Z"/>
+<text x="336" y="1206.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#904268">0.683</text>
+</g>
+<rect x="5" y="1230" width="350" height="1" rx="0" fill="#cedde3"/>
+<text x="5" y="1255" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.05" fill="#146674">SUPPLEMENTARY</text>
+<text x="156.0" y="1255" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0.6</text>
+<text x="222.5" y="1255" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.0</text>
+<text x="289.0" y="1255" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">1.4</text>
+<text x="330" y="1255" text-anchor="middle" font-size="11.7" font-weight="600" letter-spacing="0" fill="#455d6d">Lowest</text>
+<rect x="155.5" y="1266" width="1" height="259" rx="0" fill="#d7e3e9"/>
+<rect x="188.75" y="1266" width="1" height="259" rx="0" fill="#eaf0f3"/>
+<rect x="222.0" y="1266" width="1" height="259" rx="0" fill="#d7e3e9"/>
+<rect x="255.25" y="1266" width="1" height="259" rx="0" fill="#eaf0f3"/>
+<rect x="288.5" y="1266" width="1" height="259" rx="0" fill="#d7e3e9"/>
+<text x="5" y="1288.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">CLAMP</text>
+<polyline points="208.212,1275.0 216.9201,1284.5 205.3054,1294.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.9140568613696899" data-track="Linear" data-model="CLAMP" data-split="Scaffold" data-x="208.212"><title>CLAMP, Scaffold, Linear. Mean test RMSE 0.914</title>
+<circle cx="208.212" cy="1275.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.9664368085647568" data-track="Main-flexible" data-model="CLAMP" data-split="Scaffold" data-x="216.9201"><title>CLAMP, Scaffold, Main-flexible. Mean test RMSE 0.966</title>
+<rect x="213.22209999999998" y="1280.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.8965737461503451" data-track="SVR" data-model="CLAMP" data-split="Scaffold" data-x="205.3054"><title>CLAMP, Scaffold, SVR. Mean test RMSE 0.897</title>
+<path fill="#904268" d="M205.3054 1289.27 L210.03539999999998 1297.4529 H200.5754 Z"/>
+</g>
+<g data-winner="SVR" data-model="CLAMP" data-split="Scaffold"><title>CLAMP, Scaffold. Lowest mean RMSE with SVR</title>
+<path fill="#904268" d="M308 1279.33 L313.17 1288.2741 H302.83 Z"/>
+<text x="336" y="1289.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#904268">0.897</text>
+</g>
+<rect x="5" y="1302.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="1325.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 5M-MLM</text>
+<polyline points="218.8257,1312.0 189.1909,1321.5 203.1968,1331.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.97789867025383" data-track="Linear" data-model="ChemBERTa 5M-MLM" data-split="Scaffold" data-x="218.8257"><title>ChemBERTa 5M-MLM, Scaffold, Linear. Mean test RMSE 0.978</title>
+<circle cx="218.8257" cy="1312.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.7996446600560649" data-track="Main-flexible" data-model="ChemBERTa 5M-MLM" data-split="Scaffold" data-x="189.1909"><title>ChemBERTa 5M-MLM, Scaffold, Main-flexible. Mean test RMSE 0.800</title>
+<rect x="185.4929" y="1317.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.8838907814871044" data-track="SVR" data-model="ChemBERTa 5M-MLM" data-split="Scaffold" data-x="203.1968"><title>ChemBERTa 5M-MLM, Scaffold, SVR. Mean test RMSE 0.884</title>
+<path fill="#904268" d="M203.1968 1326.27 L207.9268 1334.4529 H198.4668 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="ChemBERTa 5M-MLM" data-split="Scaffold"><title>ChemBERTa 5M-MLM, Scaffold. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="1317.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="1326.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">0.800</text>
+</g>
+<rect x="5" y="1339.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="1362.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 10M-MLM</text>
+<polyline points="211.9284,1349.0 192.2612,1358.5 188.4592,1368.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.9364114838720686" data-track="Linear" data-model="ChemBERTa 10M-MLM" data-split="Scaffold" data-x="211.9284"><title>ChemBERTa 10M-MLM, Scaffold, Linear. Mean test RMSE 0.936</title>
+<circle cx="211.9284" cy="1349.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.8181127388164317" data-track="Main-flexible" data-model="ChemBERTa 10M-MLM" data-split="Scaffold" data-x="192.2612"><title>ChemBERTa 10M-MLM, Scaffold, Main-flexible. Mean test RMSE 0.818</title>
+<rect x="188.5632" y="1354.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.7952431216870449" data-track="SVR" data-model="ChemBERTa 10M-MLM" data-split="Scaffold" data-x="188.4592"><title>ChemBERTa 10M-MLM, Scaffold, SVR. Mean test RMSE 0.795</title>
+<path fill="#904268" d="M188.4592 1363.27 L193.1892 1371.4529 H183.72920000000002 Z"/>
+</g>
+<g data-winner="SVR" data-model="ChemBERTa 10M-MLM" data-split="Scaffold"><title>ChemBERTa 10M-MLM, Scaffold. Lowest mean RMSE with SVR</title>
+<path fill="#904268" d="M308 1353.33 L313.17 1362.2741 H302.83 Z"/>
+<text x="336" y="1363.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#904268">0.795</text>
+</g>
+<rect x="5" y="1376.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="1399.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 77M-MLM</text>
+<polyline points="205.5116,1386.0 191.29,1395.5 196.7652,1405.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.8978142174500138" data-track="Linear" data-model="ChemBERTa 77M-MLM" data-split="Scaffold" data-x="205.5116"><title>ChemBERTa 77M-MLM, Scaffold, Linear. Mean test RMSE 0.898</title>
+<circle cx="205.5116" cy="1386.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.8122707746107706" data-track="Main-flexible" data-model="ChemBERTa 77M-MLM" data-split="Scaffold" data-x="191.29"><title>ChemBERTa 77M-MLM, Scaffold, Main-flexible. Mean test RMSE 0.812</title>
+<rect x="187.59199999999998" y="1391.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.8452044426560413" data-track="SVR" data-model="ChemBERTa 77M-MLM" data-split="Scaffold" data-x="196.7652"><title>ChemBERTa 77M-MLM, Scaffold, SVR. Mean test RMSE 0.845</title>
+<path fill="#904268" d="M196.7652 1400.27 L201.49519999999998 1408.4529 H192.0352 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="ChemBERTa 77M-MLM" data-split="Scaffold"><title>ChemBERTa 77M-MLM, Scaffold. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="1391.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="1400.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">0.812</text>
+</g>
+<rect x="5" y="1413.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="1436.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 5M-MTR</text>
+<polyline points="190.2104,1423.0 186.7481,1432.5 189.4109,1442.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.8057770805855489" data-track="Linear" data-model="ChemBERTa 5M-MTR" data-split="Scaffold" data-x="190.2104"><title>ChemBERTa 5M-MTR, Scaffold, Linear. Mean test RMSE 0.806</title>
+<circle cx="190.2104" cy="1423.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.7849509758138777" data-track="Main-flexible" data-model="ChemBERTa 5M-MTR" data-split="Scaffold" data-x="186.7481"><title>ChemBERTa 5M-MTR, Scaffold, Main-flexible. Mean test RMSE 0.785</title>
+<rect x="183.0501" y="1428.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.8009679426933799" data-track="SVR" data-model="ChemBERTa 5M-MTR" data-split="Scaffold" data-x="189.4109"><title>ChemBERTa 5M-MTR, Scaffold, SVR. Mean test RMSE 0.801</title>
+<path fill="#904268" d="M189.4109 1437.27 L194.1409 1445.4529 H184.6809 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="ChemBERTa 5M-MTR" data-split="Scaffold"><title>ChemBERTa 5M-MTR, Scaffold. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="1428.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="1437.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">0.785</text>
+</g>
+<rect x="5" y="1450.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="1473.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 10M-MTR</text>
+<polyline points="186.4904,1460.0 181.1391,1469.5 188.4266,1479.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="0.7834011064983109" data-track="Linear" data-model="ChemBERTa 10M-MTR" data-split="Scaffold" data-x="186.4904"><title>ChemBERTa 10M-MTR, Scaffold, Linear. Mean test RMSE 0.783</title>
+<circle cx="186.4904" cy="1460.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="0.7512123454605886" data-track="Main-flexible" data-model="ChemBERTa 10M-MTR" data-split="Scaffold" data-x="181.1391"><title>ChemBERTa 10M-MTR, Scaffold, Main-flexible. Mean test RMSE 0.751</title>
+<rect x="177.4411" y="1465.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.7950469372671893" data-track="SVR" data-model="ChemBERTa 10M-MTR" data-split="Scaffold" data-x="188.4266"><title>ChemBERTa 10M-MTR, Scaffold, SVR. Mean test RMSE 0.795</title>
+<path fill="#904268" d="M188.4266 1474.27 L193.1566 1482.4529 H183.69660000000002 Z"/>
+</g>
+<g data-winner="Main-flexible" data-model="ChemBERTa 10M-MTR" data-split="Scaffold"><title>ChemBERTa 10M-MTR, Scaffold. Lowest mean RMSE with Main-flexible</title>
+<rect x="303.958" y="1465.458" width="8.084" height="8.084" rx="1" fill="#006e86"/>
+<text x="336" y="1474.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#006e86">0.751</text>
+</g>
+<rect x="5" y="1487.5" width="350" height="1" rx="0" fill="#e1e9ed"/>
+<text x="5" y="1510.7875" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#142f42">ChemBERTa 77M-MTR</text>
+<polyline points="273.5944,1497.0 258.4103,1506.5 214.5097,1516.0" fill="none" stroke="#bccdd5" stroke-width="1.5"/>
+<g data-rmse="1.3073347851078347" data-track="Linear" data-model="ChemBERTa 77M-MTR" data-split="Scaffold" data-x="273.5944"><title>ChemBERTa 77M-MTR, Scaffold, Linear. Mean test RMSE 1.307</title>
+<circle cx="273.5944" cy="1497.0" r="3.44" fill="#677b8b"/>
+</g>
+<g data-rmse="1.2160017414426656" data-track="Main-flexible" data-model="ChemBERTa 77M-MTR" data-split="Scaffold" data-x="258.4103"><title>ChemBERTa 77M-MTR, Scaffold, Main-flexible. Mean test RMSE 1.216</title>
+<rect x="254.7123" y="1502.802" width="7.396" height="7.396" rx="1" fill="#006e86"/>
+</g>
+<g data-rmse="0.9519383027070073" data-track="SVR" data-model="ChemBERTa 77M-MTR" data-split="Scaffold" data-x="214.5097"><title>ChemBERTa 77M-MTR, Scaffold, SVR. Mean test RMSE 0.952</title>
+<path fill="#904268" d="M214.5097 1511.27 L219.2397 1519.4529 H209.77970000000002 Z"/>
+</g>
+<g data-winner="SVR" data-model="ChemBERTa 77M-MTR" data-split="Scaffold"><title>ChemBERTa 77M-MTR, Scaffold. Lowest mean RMSE with SVR</title>
+<path fill="#904268" d="M308 1501.33 L313.17 1510.2741 H302.83 Z"/>
+<text x="336" y="1511.0" text-anchor="middle" font-size="12.8" font-weight="600" letter-spacing="0" fill="#904268">0.952</text>
+</g>
+<rect x="5" y="1541" width="350" height="1" rx="0" fill="#cedde3"/>
+<text x="5" y="1563" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">Further left means lower error. The last column</text>
+<text x="5" y="1580" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">shows the lowest mean RMSE for each row.</text>
+</g>
+</svg>

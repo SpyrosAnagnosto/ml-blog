@@ -1,0 +1,618 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1295" viewBox="0 0 360 1295" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Figure 2. RMSE reduction versus Morgan fingerprints on ESOL</title>
+<desc id="chart-desc">For each of 14 learned representations, three panels compare the percentage reduction in five-repetition mean test RMSE relative to Morgan on the same track and split. Each pair shows grouped-random above scaffold. All 84 reductions are positive. Chemformer Base has the largest reduction, 48.7 percent on the scaffold split with linear prediction.</desc>
+<rect width="360" height="1295" fill="#ffffff"/>
+<g font-family="Inter, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="5" y="19" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.65" fill="#146674">FIGURE 2</text>
+<rect x="84" y="14" width="271" height="1" rx="0" fill="#cedde3"/>
+<text x="5" y="52" text-anchor="start" font-size="22" font-weight="700" letter-spacing="-0.55" fill="#142f42">RMSE reduction versus Morgan</text>
+<text x="5" y="76" text-anchor="start" font-size="13" font-weight="400" letter-spacing="0" fill="#455d6d">ESOL  ·  Five repetitions per condition</text>
+<rect x="5" y="95" width="19" height="10" rx="1" fill="#126880"/>
+<text x="31" y="105" text-anchor="start" font-size="13" font-weight="600" letter-spacing="0" fill="#142f42">Grouped-random</text>
+<rect x="183" y="95" width="19" height="10" rx="1" fill="#c36428"/>
+<text x="209" y="105" text-anchor="start" font-size="13" font-weight="600" letter-spacing="0" fill="#142f42">Scaffold</text>
+<text x="5" y="140" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.05" fill="#146674">PRIMARY</text>
+<rect x="80" y="136" width="275" height="1" rx="0" fill="#cedde3"/>
+<text x="59" y="165" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="0" fill="#142f42">Linear</text>
+<rect x="6" y="174" width="110" height="1.5" rx="0" fill="#87adb9"/>
+<text x="178" y="165" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="0" fill="#142f42">Main-flexible</text>
+<rect x="125" y="174" width="110" height="1.5" rx="0" fill="#87adb9"/>
+<text x="297" y="165" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="0" fill="#142f42">SVR</text>
+<rect x="244" y="174" width="110" height="1.5" rx="0" fill="#87adb9"/>
+<text x="8.0" y="196" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0%</text>
+<text x="77.0" y="196" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">50%</text>
+<text x="127.0" y="196" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0%</text>
+<text x="196.0" y="196" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">50%</text>
+<text x="246.0" y="196" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0%</text>
+<text x="315.0" y="196" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">50%</text>
+<text x="7" y="220" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">ChemBERTa 100M-MLM</text>
+<rect x="7.5" y="228" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="42.0" y="228" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="76.5" y="228" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="16.60076972921427" data-split="Grouped-random" data-track="Linear" data-model="ChemBERTa 100M-MLM"><title>ChemBERTa 100M-MLM, Linear, Grouped-random. Mean test RMSE reduction 16.6%.</title>
+<rect x="8" y="230.0" width="22.9091" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="32.309062226315696" y="228.75" width="39.60234375" height="13" rx="0" fill="#ffffff"/>
+<text x="33.9090622263157" y="239.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">16.6%</text>
+</g>
+<g data-reduction="13.105950248934386" data-split="Scaffold" data-track="Linear" data-model="ChemBERTa 100M-MLM"><title>ChemBERTa 100M-MLM, Linear, Scaffold. Mean test RMSE reduction 13.1%.</title>
+<rect x="8" y="245.5" width="18.0862" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="27.48621134352945" y="244.25" width="36.24296875" height="13" rx="0" fill="#ffffff"/>
+<text x="29.086211343529452" y="255.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">13.1%</text>
+</g>
+<rect x="126.5" y="228" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="161.0" y="228" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="195.5" y="228" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="7.89973472180825" data-split="Grouped-random" data-track="Main-flexible" data-model="ChemBERTa 100M-MLM"><title>ChemBERTa 100M-MLM, Main-flexible, Grouped-random. Mean test RMSE reduction 7.9%.</title>
+<rect x="127" y="230.0" width="10.9016" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="139.3016339160954" y="228.75" width="32.746875" height="13" rx="0" fill="#ffffff"/>
+<text x="140.9016339160954" y="239.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">7.9%</text>
+</g>
+<g data-reduction="12.81558352168973" data-split="Scaffold" data-track="Main-flexible" data-model="ChemBERTa 100M-MLM"><title>ChemBERTa 100M-MLM, Main-flexible, Scaffold. Mean test RMSE reduction 12.8%.</title>
+<rect x="127" y="245.5" width="17.6855" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="146.08550525993184" y="244.25" width="39.85625" height="13" rx="0" fill="#ffffff"/>
+<text x="147.68550525993183" y="255.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">12.8%</text>
+</g>
+<rect x="245.5" y="228" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="280.0" y="228" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="314.5" y="228" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="7.220964520912876" data-split="Grouped-random" data-track="SVR" data-model="ChemBERTa 100M-MLM"><title>ChemBERTa 100M-MLM, SVR, Grouped-random. Mean test RMSE reduction 7.2%.</title>
+<rect x="246" y="230.0" width="9.9649" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="257.3649310388597" y="228.75" width="32.684375" height="13" rx="0" fill="#ffffff"/>
+<text x="258.96493103885973" y="239.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">7.2%</text>
+</g>
+<g data-reduction="6.686651474902546" data-split="Scaffold" data-track="SVR" data-model="ChemBERTa 100M-MLM"><title>ChemBERTa 100M-MLM, SVR, Scaffold. Mean test RMSE reduction 6.7%.</title>
+<rect x="246" y="245.5" width="9.2276" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="256.6275790353655" y="244.25" width="33.78984375" height="13" rx="0" fill="#ffffff"/>
+<text x="258.2275790353655" y="255.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">6.7%</text>
+</g>
+<text x="7" y="288" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">MoLFormer XL-both-10pct</text>
+<rect x="5" y="271" width="350" height="1" rx="0" fill="#e5ecee"/>
+<rect x="7.5" y="296" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="42.0" y="296" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="76.5" y="296" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="33.4611397925874" data-split="Grouped-random" data-track="Linear" data-model="MoLFormer XL-both-10pct"><title>MoLFormer XL-both-10pct, Linear, Grouped-random. Mean test RMSE reduction 33.5%.</title>
+<rect x="8" y="298.0" width="46.1764" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="55.57637291377062" y="296.75" width="42.19609375" height="13" rx="0" fill="#ffffff"/>
+<text x="57.17637291377062" y="307.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">33.5%</text>
+</g>
+<g data-reduction="33.50145826150918" data-split="Scaffold" data-track="Linear" data-model="MoLFormer XL-both-10pct"><title>MoLFormer XL-both-10pct, Linear, Scaffold. Mean test RMSE reduction 33.5%.</title>
+<rect x="8" y="313.5" width="46.232" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="55.632012400882665" y="312.25" width="42.19609375" height="13" rx="0" fill="#ffffff"/>
+<text x="57.23201240088267" y="323.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">33.5%</text>
+</g>
+<rect x="126.5" y="296" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="161.0" y="296" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="195.5" y="296" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="30.93742165513802" data-split="Grouped-random" data-track="Main-flexible" data-model="MoLFormer XL-both-10pct"><title>MoLFormer XL-both-10pct, Main-flexible, Grouped-random. Mean test RMSE reduction 30.9%.</title>
+<rect x="127" y="298.0" width="42.6936" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="171.0936418840905" y="296.75" width="42.7390625" height="13" rx="0" fill="#ffffff"/>
+<text x="172.69364188409048" y="307.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">30.9%</text>
+</g>
+<g data-reduction="27.2813590732002" data-split="Scaffold" data-track="Main-flexible" data-model="MoLFormer XL-both-10pct"><title>MoLFormer XL-both-10pct, Main-flexible, Scaffold. Mean test RMSE reduction 27.3%.</title>
+<rect x="127" y="313.5" width="37.6483" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="166.04827552101628" y="312.25" width="40.20390625" height="13" rx="0" fill="#ffffff"/>
+<text x="167.64827552101627" y="323.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">27.3%</text>
+</g>
+<rect x="245.5" y="296" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="280.0" y="296" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="314.5" y="296" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="32.261037414465214" data-split="Grouped-random" data-track="SVR" data-model="MoLFormer XL-both-10pct"><title>MoLFormer XL-both-10pct, SVR, Grouped-random. Mean test RMSE reduction 32.3%.</title>
+<rect x="246" y="298.0" width="44.5202" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="291.920231631962" y="296.75" width="42.46171875" height="13" rx="0" fill="#ffffff"/>
+<text x="293.520231631962" y="307.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">32.3%</text>
+</g>
+<g data-reduction="35.13717891300222" data-split="Scaffold" data-track="SVR" data-model="MoLFormer XL-both-10pct"><title>MoLFormer XL-both-10pct, SVR, Scaffold. Mean test RMSE reduction 35.1%.</title>
+<rect x="246" y="313.5" width="48.4893" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="295.88930689994305" y="312.25" width="38.5515625" height="13" rx="0" fill="#ffffff"/>
+<text x="297.4893068999431" y="323.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">35.1%</text>
+</g>
+<text x="7" y="356" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">MoLFormer c3-1.1B</text>
+<rect x="5" y="339" width="350" height="1" rx="0" fill="#e5ecee"/>
+<rect x="7.5" y="364" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="42.0" y="364" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="76.5" y="364" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="33.97762614599415" data-split="Grouped-random" data-track="Linear" data-model="MoLFormer c3-1.1B"><title>MoLFormer c3-1.1B, Linear, Grouped-random. Mean test RMSE reduction 34.0%.</title>
+<rect x="8" y="366.0" width="46.8891" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="56.289124081471925" y="364.75" width="42.7546875" height="13" rx="0" fill="#ffffff"/>
+<text x="57.88912408147193" y="375.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">34.0%</text>
+</g>
+<g data-reduction="34.123356174158296" data-split="Scaffold" data-track="Linear" data-model="MoLFormer c3-1.1B"><title>MoLFormer c3-1.1B, Linear, Scaffold. Mean test RMSE reduction 34.1%.</title>
+<rect x="8" y="381.5" width="47.0902" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="56.49023152033845" y="380.25" width="39.11015625" height="13" rx="0" fill="#ffffff"/>
+<text x="58.09023152033845" y="391.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">34.1%</text>
+</g>
+<rect x="126.5" y="364" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="161.0" y="364" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="195.5" y="364" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="32.31855992842251" data-split="Grouped-random" data-track="Main-flexible" data-model="MoLFormer c3-1.1B"><title>MoLFormer c3-1.1B, Main-flexible, Grouped-random. Mean test RMSE reduction 32.3%.</title>
+<rect x="127" y="366.0" width="44.5996" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="172.99961270122307" y="364.75" width="42.46171875" height="13" rx="0" fill="#ffffff"/>
+<text x="174.59961270122307" y="375.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">32.3%</text>
+</g>
+<g data-reduction="29.889649663098893" data-split="Scaffold" data-track="Main-flexible" data-model="MoLFormer c3-1.1B"><title>MoLFormer c3-1.1B, Main-flexible, Scaffold. Mean test RMSE reduction 29.9%.</title>
+<rect x="127" y="381.5" width="41.2477" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="169.64771653507648" y="380.25" width="42.4109375" height="13" rx="0" fill="#ffffff"/>
+<text x="171.24771653507648" y="391.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">29.9%</text>
+</g>
+<rect x="245.5" y="364" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="280.0" y="364" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="314.5" y="364" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="30.660485745159775" data-split="Grouped-random" data-track="SVR" data-model="MoLFormer c3-1.1B"><title>MoLFormer c3-1.1B, SVR, Grouped-random. Mean test RMSE reduction 30.7%.</title>
+<rect x="246" y="366.0" width="42.3115" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="289.7114703283205" y="364.75" width="41.8875" height="13" rx="0" fill="#ffffff"/>
+<text x="291.3114703283205" y="375.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">30.7%</text>
+</g>
+<g data-reduction="35.227571831692465" data-split="Scaffold" data-track="SVR" data-model="MoLFormer c3-1.1B"><title>MoLFormer c3-1.1B, SVR, Scaffold. Mean test RMSE reduction 35.2%.</title>
+<rect x="246" y="381.5" width="48.614" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="296.0140491277356" y="380.25" width="42.16484375" height="13" rx="0" fill="#ffffff"/>
+<text x="297.6140491277356" y="391.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">35.2%</text>
+</g>
+<text x="7" y="424" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">ChemFM 1B</text>
+<rect x="5" y="407" width="350" height="1" rx="0" fill="#e5ecee"/>
+<rect x="7.5" y="432" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="42.0" y="432" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="76.5" y="432" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="20.34261099619956" data-split="Grouped-random" data-track="Linear" data-model="ChemFM 1B"><title>ChemFM 1B, Linear, Grouped-random. Mean test RMSE reduction 20.3%.</title>
+<rect x="8" y="434.0" width="28.0728" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="37.47280317475539" y="432.75" width="42.36015625" height="13" rx="0" fill="#ffffff"/>
+<text x="39.07280317475539" y="443.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">20.3%</text>
+</g>
+<g data-reduction="19.903869059004602" data-split="Scaffold" data-track="Linear" data-model="ChemFM 1B"><title>ChemFM 1B, Linear, Scaffold. Mean test RMSE reduction 19.9%.</title>
+<rect x="8" y="449.5" width="27.4673" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="36.86733930142635" y="448.25" width="39.8953125" height="13" rx="0" fill="#ffffff"/>
+<text x="38.46733930142635" y="459.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">19.9%</text>
+</g>
+<rect x="126.5" y="432" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="161.0" y="432" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="195.5" y="432" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="11.261611117428343" data-split="Grouped-random" data-track="Main-flexible" data-model="ChemFM 1B"><title>ChemFM 1B, Main-flexible, Grouped-random. Mean test RMSE reduction 11.3%.</title>
+<rect x="127" y="434.0" width="15.541" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="143.94102334205112" y="432.75" width="37.29765625" height="13" rx="0" fill="#ffffff"/>
+<text x="145.54102334205112" y="443.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">11.3%</text>
+</g>
+<g data-reduction="10.467944065157132" data-split="Scaffold" data-track="Main-flexible" data-model="ChemFM 1B"><title>ChemFM 1B, Main-flexible, Scaffold. Mean test RMSE reduction 10.5%.</title>
+<rect x="127" y="449.5" width="14.4458" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="142.84576280991683" y="448.25" width="39.71953125" height="13" rx="0" fill="#ffffff"/>
+<text x="144.44576280991683" y="459.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">10.5%</text>
+</g>
+<rect x="245.5" y="432" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="280.0" y="432" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="314.5" y="432" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="13.202921131344343" data-split="Grouped-random" data-track="SVR" data-model="ChemFM 1B"><title>ChemFM 1B, SVR, Grouped-random. Mean test RMSE reduction 13.2%.</title>
+<rect x="246" y="434.0" width="18.22" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="265.62003116125516" y="432.75" width="39.85625" height="13" rx="0" fill="#ffffff"/>
+<text x="267.2200311612552" y="443.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">13.2%</text>
+</g>
+<g data-reduction="15.702088518195099" data-split="Scaffold" data-track="SVR" data-model="ChemFM 1B"><title>ChemFM 1B, SVR, Scaffold. Mean test RMSE reduction 15.7%.</title>
+<rect x="246" y="449.5" width="21.6689" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="269.06888215510924" y="448.25" width="38.72734375" height="13" rx="0" fill="#ffffff"/>
+<text x="270.66888215510926" y="459.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">15.7%</text>
+</g>
+<text x="7" y="492" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">ChemFM 3B</text>
+<rect x="5" y="475" width="350" height="1" rx="0" fill="#e5ecee"/>
+<rect x="7.5" y="500" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="42.0" y="500" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="76.5" y="500" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="18.627105416571343" data-split="Grouped-random" data-track="Linear" data-model="ChemFM 3B"><title>ChemFM 3B, Linear, Grouped-random. Mean test RMSE reduction 18.6%.</title>
+<rect x="8" y="502.0" width="25.7054" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="35.105405474868455" y="500.75" width="39.7234375" height="13" rx="0" fill="#ffffff"/>
+<text x="36.705405474868456" y="511.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">18.6%</text>
+</g>
+<g data-reduction="23.494211232899424" data-split="Scaffold" data-track="Linear" data-model="ChemFM 3B"><title>ChemFM 3B, Linear, Scaffold. Mean test RMSE reduction 23.5%.</title>
+<rect x="8" y="517.5" width="32.422" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="41.82201150140121" y="516.25" width="42.06328125" height="13" rx="0" fill="#ffffff"/>
+<text x="43.42201150140121" y="527.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">23.5%</text>
+</g>
+<rect x="126.5" y="500" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="161.0" y="500" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="195.5" y="500" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="11.405504146931062" data-split="Grouped-random" data-track="Main-flexible" data-model="ChemFM 3B"><title>ChemFM 3B, Main-flexible, Grouped-random. Mean test RMSE reduction 11.4%.</title>
+<rect x="127" y="502.0" width="15.7396" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="144.13959572276488" y="500.75" width="37.98125" height="13" rx="0" fill="#ffffff"/>
+<text x="145.73959572276488" y="511.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">11.4%</text>
+</g>
+<g data-reduction="12.011658995630748" data-split="Scaffold" data-track="Main-flexible" data-model="ChemFM 3B"><title>ChemFM 3B, Main-flexible, Scaffold. Mean test RMSE reduction 12.0%.</title>
+<rect x="127" y="517.5" width="16.5761" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="144.97608941397044" y="516.25" width="40.028125" height="13" rx="0" fill="#ffffff"/>
+<text x="146.57608941397044" y="527.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">12.0%</text>
+</g>
+<rect x="245.5" y="500" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="280.0" y="500" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="314.5" y="500" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="14.020855811143537" data-split="Grouped-random" data-track="SVR" data-model="ChemFM 3B"><title>ChemFM 3B, SVR, Grouped-random. Mean test RMSE reduction 14.0%.</title>
+<rect x="246" y="502.0" width="19.3488" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="266.74878101937804" y="500.75" width="40.10625" height="13" rx="0" fill="#ffffff"/>
+<text x="268.34878101937807" y="511.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">14.0%</text>
+</g>
+<g data-reduction="20.640609148314912" data-split="Scaffold" data-track="SVR" data-model="ChemFM 3B"><title>ChemFM 3B, SVR, Scaffold. Mean test RMSE reduction 20.6%.</title>
+<rect x="246" y="517.5" width="28.484" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="275.8840406246746" y="516.25" width="42.3796875" height="13" rx="0" fill="#ffffff"/>
+<text x="277.4840406246746" y="527.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">20.6%</text>
+</g>
+<text x="7" y="560" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">Chemformer Base</text>
+<rect x="5" y="543" width="350" height="1" rx="0" fill="#e5ecee"/>
+<rect x="7.5" y="568" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="42.0" y="568" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="76.5" y="568" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="44.81451605361594" data-split="Grouped-random" data-track="Linear" data-model="Chemformer Base"><title>Chemformer Base, Linear, Grouped-random. Mean test RMSE reduction 44.8%.</title>
+<rect x="8" y="570.0" width="61.844" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="71.24403215398999" y="568.75" width="42.95" height="13" rx="0" fill="#ffffff"/>
+<text x="72.84403215398999" y="579.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">44.8%</text>
+</g>
+<g data-reduction="48.70142002181881" data-split="Scaffold" data-track="Linear" data-model="Chemformer Base"><title>Chemformer Base, Linear, Scaffold. Mean test RMSE reduction 48.7%.</title>
+<rect x="8" y="585.5" width="67.208" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="76.60795963010997" y="584.25" width="42.1140625" height="13" rx="0" fill="#ffffff"/>
+<text x="78.20795963010997" y="595.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">48.7%</text>
+</g>
+<rect x="126.5" y="568" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="161.0" y="568" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="195.5" y="568" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="42.19187677276969" data-split="Grouped-random" data-track="Main-flexible" data-model="Chemformer Base"><title>Chemformer Base, Main-flexible, Grouped-random. Mean test RMSE reduction 42.2%.</title>
+<rect x="127" y="570.0" width="58.2248" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="186.62478994642217" y="568.75" width="43.0125" height="13" rx="0" fill="#ffffff"/>
+<text x="188.22478994642216" y="579.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">42.2%</text>
+</g>
+<g data-reduction="45.608366866828256" data-split="Scaffold" data-track="Main-flexible" data-model="Chemformer Base"><title>Chemformer Base, Main-flexible, Scaffold. Mean test RMSE reduction 45.6%.</title>
+<rect x="127" y="585.5" width="62.9395" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="191.339546276223" y="584.25" width="42.36796875" height="13" rx="0" fill="#ffffff"/>
+<text x="192.93954627622298" y="595.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">45.6%</text>
+</g>
+<rect x="245.5" y="568" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="280.0" y="568" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="314.5" y="568" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="40.14117115277105" data-split="Grouped-random" data-track="SVR" data-model="Chemformer Base"><title>Chemformer Base, SVR, Grouped-random. Mean test RMSE reduction 40.1%.</title>
+<rect x="246" y="570.0" width="55.3948" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="302.794816190824" y="568.75" width="39.43046875" height="13" rx="0" fill="#ffffff"/>
+<text x="304.39481619082403" y="579.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">40.1%</text>
+</g>
+<g data-reduction="46.53089319532324" data-split="Scaffold" data-track="SVR" data-model="Chemformer Base"><title>Chemformer Base, SVR, Scaffold. Mean test RMSE reduction 46.5%.</title>
+<rect x="246" y="585.5" width="64.2126" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="311.61263260954604" y="584.25" width="42.4734375" height="13" rx="0" fill="#ffffff"/>
+<text x="313.21263260954606" y="595.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">46.5%</text>
+</g>
+<text x="7" y="628" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">Chemformer Large</text>
+<rect x="5" y="611" width="350" height="1" rx="0" fill="#e5ecee"/>
+<rect x="7.5" y="636" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="42.0" y="636" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="76.5" y="636" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="45.51013802091197" data-split="Grouped-random" data-track="Linear" data-model="Chemformer Large"><title>Chemformer Large, Linear, Grouped-random. Mean test RMSE reduction 45.5%.</title>
+<rect x="8" y="638.0" width="62.804" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="72.2039904688585" y="636.75" width="42.2234375" height="13" rx="0" fill="#ffffff"/>
+<text x="73.8039904688585" y="647.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">45.5%</text>
+</g>
+<g data-reduction="46.689064643563704" data-split="Scaffold" data-track="Linear" data-model="Chemformer Large"><title>Chemformer Large, Linear, Scaffold. Mean test RMSE reduction 46.7%.</title>
+<rect x="8" y="653.5" width="64.4309" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="73.83090920811792" y="652.25" width="41.99296875" height="13" rx="0" fill="#ffffff"/>
+<text x="75.43090920811791" y="663.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">46.7%</text>
+</g>
+<rect x="126.5" y="636" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="161.0" y="636" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="195.5" y="636" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="43.02272763054178" data-split="Grouped-random" data-track="Main-flexible" data-model="Chemformer Large"><title>Chemformer Large, Main-flexible, Grouped-random. Mean test RMSE reduction 43.0%.</title>
+<rect x="127" y="638.0" width="59.3714" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="187.77136413014767" y="636.75" width="42.903125" height="13" rx="0" fill="#ffffff"/>
+<text x="189.37136413014767" y="647.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">43.0%</text>
+</g>
+<g data-reduction="46.13568713440474" data-split="Scaffold" data-track="Main-flexible" data-model="Chemformer Large"><title>Chemformer Large, Main-flexible, Scaffold. Mean test RMSE reduction 46.1%.</title>
+<rect x="127" y="653.5" width="63.6672" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="192.06724824547854" y="652.25" width="39.16875" height="13" rx="0" fill="#ffffff"/>
+<text x="193.66724824547853" y="663.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">46.1%</text>
+</g>
+<rect x="245.5" y="636" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="280.0" y="636" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="314.5" y="636" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="39.12846080789699" data-split="Grouped-random" data-track="SVR" data-model="Chemformer Large"><title>Chemformer Large, SVR, Grouped-random. Mean test RMSE reduction 39.1%.</title>
+<rect x="246" y="638.0" width="53.9973" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="301.3972759148978" y="636.75" width="38.86796875" height="13" rx="0" fill="#ffffff"/>
+<text x="302.99727591489784" y="647.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">39.1%</text>
+</g>
+<g data-reduction="46.02125875280803" data-split="Scaffold" data-track="SVR" data-model="Chemformer Large"><title>Chemformer Large, SVR, Scaffold. Mean test RMSE reduction 46.0%.</title>
+<rect x="246" y="653.5" width="63.5093" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="310.90933707887507" y="652.25" width="42.81328125" height="13" rx="0" fill="#ffffff"/>
+<text x="312.5093370788751" y="663.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">46.0%</text>
+</g>
+<text x="5" y="701" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.05" fill="#146674">SUPPLEMENTARY</text>
+<rect x="140" y="697" width="215" height="1" rx="0" fill="#cedde3"/>
+<text x="59" y="726" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="0" fill="#142f42">Linear</text>
+<rect x="6" y="735" width="110" height="1.5" rx="0" fill="#87adb9"/>
+<text x="178" y="726" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="0" fill="#142f42">Main-flexible</text>
+<rect x="125" y="735" width="110" height="1.5" rx="0" fill="#87adb9"/>
+<text x="297" y="726" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="0" fill="#142f42">SVR</text>
+<rect x="244" y="735" width="110" height="1.5" rx="0" fill="#87adb9"/>
+<text x="8.0" y="757" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0%</text>
+<text x="77.0" y="757" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">50%</text>
+<text x="127.0" y="757" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0%</text>
+<text x="196.0" y="757" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">50%</text>
+<text x="246.0" y="757" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">0%</text>
+<text x="315.0" y="757" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">50%</text>
+<text x="7" y="781" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">CLAMP</text>
+<rect x="7.5" y="789" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="42.0" y="789" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="76.5" y="789" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="32.660933482238036" data-split="Grouped-random" data-track="Linear" data-model="CLAMP"><title>CLAMP, Linear, Grouped-random. Mean test RMSE reduction 32.7%.</title>
+<rect x="8" y="791.0" width="45.0721" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="54.47208820548849" y="789.75" width="41.85625" height="13" rx="0" fill="#ffffff"/>
+<text x="56.07208820548849" y="800.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">32.7%</text>
+</g>
+<g data-reduction="32.33244963516443" data-split="Scaffold" data-track="Linear" data-model="CLAMP"><title>CLAMP, Linear, Scaffold. Mean test RMSE reduction 32.3%.</title>
+<rect x="8" y="806.5" width="44.6188" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="54.018780496526915" y="805.25" width="42.46171875" height="13" rx="0" fill="#ffffff"/>
+<text x="55.61878049652692" y="816.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">32.3%</text>
+</g>
+<rect x="126.5" y="789" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="161.0" y="789" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="195.5" y="789" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="29.79513677900491" data-split="Grouped-random" data-track="Main-flexible" data-model="CLAMP"><title>CLAMP, Main-flexible, Grouped-random. Mean test RMSE reduction 29.8%.</title>
+<rect x="127" y="791.0" width="41.1173" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="169.51728875502678" y="789.75" width="42.2078125" height="13" rx="0" fill="#ffffff"/>
+<text x="171.11728875502678" y="800.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">29.8%</text>
+</g>
+<g data-reduction="24.239665483983853" data-split="Scaffold" data-track="Main-flexible" data-model="CLAMP"><title>CLAMP, Main-flexible, Scaffold. Mean test RMSE reduction 24.2%.</title>
+<rect x="127" y="806.5" width="33.4507" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="161.85073836789772" y="805.25" width="42.3953125" height="13" rx="0" fill="#ffffff"/>
+<text x="163.4507383678977" y="816.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">24.2%</text>
+</g>
+<rect x="245.5" y="789" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="280.0" y="789" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="314.5" y="789" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="24.97200405879647" data-split="Grouped-random" data-track="SVR" data-model="CLAMP"><title>CLAMP, SVR, Grouped-random. Mean test RMSE reduction 25.0%.</title>
+<rect x="246" y="791.0" width="34.4614" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="281.8613656011391" y="789.75" width="42.06328125" height="13" rx="0" fill="#ffffff"/>
+<text x="283.4613656011391" y="800.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">25.0%</text>
+</g>
+<g data-reduction="29.1117837121084" data-split="Scaffold" data-track="SVR" data-model="CLAMP"><title>CLAMP, SVR, Scaffold. Mean test RMSE reduction 29.1%.</title>
+<rect x="246" y="806.5" width="40.1743" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="287.57426152270955" y="805.25" width="38.73515625" height="13" rx="0" fill="#ffffff"/>
+<text x="289.17426152270957" y="816.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">29.1%</text>
+</g>
+<text x="7" y="849" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">ChemBERTa 5M-MLM</text>
+<rect x="5" y="832" width="350" height="1" rx="0" fill="#e5ecee"/>
+<rect x="7.5" y="857" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="42.0" y="857" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="76.5" y="857" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="30.623502160898127" data-split="Grouped-random" data-track="Linear" data-model="ChemBERTa 5M-MLM"><title>ChemBERTa 5M-MLM, Linear, Grouped-random. Mean test RMSE reduction 30.6%.</title>
+<rect x="8" y="859.0" width="42.2604" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="51.66043298203942" y="857.75" width="42.5125" height="13" rx="0" fill="#ffffff"/>
+<text x="53.26043298203942" y="868.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">30.6%</text>
+</g>
+<g data-reduction="27.606246046936526" data-split="Scaffold" data-track="Linear" data-model="ChemBERTa 5M-MLM"><title>ChemBERTa 5M-MLM, Linear, Scaffold. Mean test RMSE reduction 27.6%.</title>
+<rect x="8" y="874.5" width="38.0966" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="47.49661954477241" y="873.25" width="40.2234375" height="13" rx="0" fill="#ffffff"/>
+<text x="49.09661954477241" y="884.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">27.6%</text>
+</g>
+<rect x="126.5" y="857" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="161.0" y="857" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="195.5" y="857" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="32.6135878444328" data-split="Grouped-random" data-track="Main-flexible" data-model="ChemBERTa 5M-MLM"><title>ChemBERTa 5M-MLM, Main-flexible, Grouped-random. Mean test RMSE reduction 32.6%.</title>
+<rect x="127" y="859.0" width="45.0068" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="173.40675122531727" y="857.75" width="42.48125" height="13" rx="0" fill="#ffffff"/>
+<text x="175.00675122531726" y="868.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">32.6%</text>
+</g>
+<g data-reduction="37.314735528583505" data-split="Scaffold" data-track="Main-flexible" data-model="ChemBERTa 5M-MLM"><title>ChemBERTa 5M-MLM, Main-flexible, Scaffold. Mean test RMSE reduction 37.3%.</title>
+<rect x="127" y="874.5" width="51.4943" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="179.89433502944524" y="873.25" width="40.33671875" height="13" rx="0" fill="#ffffff"/>
+<text x="181.49433502944524" y="884.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">37.3%</text>
+</g>
+<rect x="245.5" y="857" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="280.0" y="857" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="314.5" y="857" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="29.202317442501254" data-split="Grouped-random" data-track="SVR" data-model="ChemBERTa 5M-MLM"><title>ChemBERTa 5M-MLM, SVR, Grouped-random. Mean test RMSE reduction 29.2%.</title>
+<rect x="246" y="859.0" width="40.2992" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="287.69919807065173" y="857.75" width="42.3484375" height="13" rx="0" fill="#ffffff"/>
+<text x="289.29919807065176" y="868.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">29.2%</text>
+</g>
+<g data-reduction="30.11457098541401" data-split="Scaffold" data-track="SVR" data-model="ChemBERTa 5M-MLM"><title>ChemBERTa 5M-MLM, SVR, Scaffold. Mean test RMSE reduction 30.1%.</title>
+<rect x="246" y="874.5" width="41.5581" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="288.9581079598713" y="873.25" width="39.06328125" height="13" rx="0" fill="#ffffff"/>
+<text x="290.55810795987134" y="884.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">30.1%</text>
+</g>
+<text x="7" y="917" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">ChemBERTa 10M-MLM</text>
+<rect x="5" y="900" width="350" height="1" rx="0" fill="#e5ecee"/>
+<rect x="7.5" y="925" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="42.0" y="925" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="76.5" y="925" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="27.674563423123686" data-split="Grouped-random" data-track="Linear" data-model="ChemBERTa 10M-MLM"><title>ChemBERTa 10M-MLM, Linear, Grouped-random. Mean test RMSE reduction 27.7%.</title>
+<rect x="8" y="927.0" width="38.1909" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="47.59089752391069" y="925.75" width="39.5984375" height="13" rx="0" fill="#ffffff"/>
+<text x="49.19089752391069" y="936.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">27.7%</text>
+</g>
+<g data-reduction="30.677538865390343" data-split="Scaffold" data-track="Linear" data-model="ChemBERTa 10M-MLM"><title>ChemBERTa 10M-MLM, Linear, Scaffold. Mean test RMSE reduction 30.7%.</title>
+<rect x="8" y="942.5" width="42.335" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="51.73500363423867" y="941.25" width="41.8875" height="13" rx="0" fill="#ffffff"/>
+<text x="53.335003634238674" y="952.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">30.7%</text>
+</g>
+<rect x="126.5" y="925" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="161.0" y="925" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="195.5" y="925" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="30.309158331610025" data-split="Grouped-random" data-track="Main-flexible" data-model="ChemBERTa 10M-MLM"><title>ChemBERTa 10M-MLM, Main-flexible, Grouped-random. Mean test RMSE reduction 30.3%.</title>
+<rect x="127" y="927.0" width="41.8266" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="170.22663849762185" y="925.75" width="42.49296875" height="13" rx="0" fill="#ffffff"/>
+<text x="171.82663849762184" y="936.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">30.3%</text>
+</g>
+<g data-reduction="35.866996977698456" data-split="Scaffold" data-track="Main-flexible" data-model="ChemBERTa 10M-MLM"><title>ChemBERTa 10M-MLM, Main-flexible, Scaffold. Mean test RMSE reduction 35.9%.</title>
+<rect x="127" y="942.5" width="49.4965" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="177.89645582922387" y="941.25" width="42.22734375" height="13" rx="0" fill="#ffffff"/>
+<text x="179.49645582922386" y="952.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">35.9%</text>
+</g>
+<rect x="245.5" y="925" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="280.0" y="925" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="314.5" y="925" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="29.00077967908832" data-split="Grouped-random" data-track="SVR" data-model="ChemBERTa 10M-MLM"><title>ChemBERTa 10M-MLM, SVR, Grouped-random. Mean test RMSE reduction 29.0%.</title>
+<rect x="246" y="927.0" width="40.0211" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="287.42107595714185" y="925.75" width="42.3796875" height="13" rx="0" fill="#ffffff"/>
+<text x="289.0210759571419" y="936.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">29.0%</text>
+</g>
+<g data-reduction="37.1235588219464" data-split="Scaffold" data-track="SVR" data-model="ChemBERTa 10M-MLM"><title>ChemBERTa 10M-MLM, SVR, Scaffold. Mean test RMSE reduction 37.1%.</title>
+<rect x="246" y="942.5" width="51.2305" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="298.630511174286" y="941.25" width="36.90703125" height="13" rx="0" fill="#ffffff"/>
+<text x="300.23051117428605" y="952.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">37.1%</text>
+</g>
+<text x="7" y="985" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">ChemBERTa 77M-MLM</text>
+<rect x="5" y="968" width="350" height="1" rx="0" fill="#e5ecee"/>
+<rect x="7.5" y="993" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="42.0" y="993" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="76.5" y="993" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="25.414944459728062" data-split="Grouped-random" data-track="Linear" data-model="ChemBERTa 77M-MLM"><title>ChemBERTa 77M-MLM, Linear, Grouped-random. Mean test RMSE reduction 25.4%.</title>
+<rect x="8" y="995.0" width="35.0726" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="44.47262335442473" y="993.75" width="42.53203125" height="13" rx="0" fill="#ffffff"/>
+<text x="46.07262335442473" y="1004.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">25.4%</text>
+</g>
+<g data-reduction="33.534891159257135" data-split="Scaffold" data-track="Linear" data-model="ChemBERTa 77M-MLM"><title>ChemBERTa 77M-MLM, Linear, Scaffold. Mean test RMSE reduction 33.5%.</title>
+<rect x="8" y="1010.5" width="46.2781" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="55.67814979977484" y="1009.25" width="42.19609375" height="13" rx="0" fill="#ffffff"/>
+<text x="57.278149799774845" y="1020.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">33.5%</text>
+</g>
+<rect x="126.5" y="993" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="161.0" y="993" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="195.5" y="993" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="28.720504711173945" data-split="Grouped-random" data-track="Main-flexible" data-model="ChemBERTa 77M-MLM"><title>ChemBERTa 77M-MLM, Main-flexible, Grouped-random. Mean test RMSE reduction 28.7%.</title>
+<rect x="127" y="995.0" width="39.6343" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="168.03429650142004" y="993.75" width="41.6140625" height="13" rx="0" fill="#ffffff"/>
+<text x="169.63429650142004" y="1004.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">28.7%</text>
+</g>
+<g data-reduction="36.32495673102031" data-split="Scaffold" data-track="Main-flexible" data-model="ChemBERTa 77M-MLM"><title>ChemBERTa 77M-MLM, Main-flexible, Scaffold. Mean test RMSE reduction 36.3%.</title>
+<rect x="127" y="1010.5" width="50.1284" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="178.528440288808" y="1009.25" width="42.23125" height="13" rx="0" fill="#ffffff"/>
+<text x="180.128440288808" y="1020.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">36.3%</text>
+</g>
+<rect x="245.5" y="993" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="280.0" y="993" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="314.5" y="993" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="28.191289778944792" data-split="Grouped-random" data-track="SVR" data-model="ChemBERTa 77M-MLM"><title>ChemBERTa 77M-MLM, SVR, Grouped-random. Mean test RMSE reduction 28.2%.</title>
+<rect x="246" y="995.0" width="38.904" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="286.3039798949438" y="993.75" width="42.403125" height="13" rx="0" fill="#ffffff"/>
+<text x="287.9039798949438" y="1004.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">28.2%</text>
+</g>
+<g data-reduction="33.173332817575876" data-split="Scaffold" data-track="SVR" data-model="ChemBERTa 77M-MLM"><title>ChemBERTa 77M-MLM, SVR, Scaffold. Mean test RMSE reduction 33.2%.</title>
+<rect x="246" y="1010.5" width="45.7792" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="293.1791992882547" y="1009.25" width="42.5046875" height="13" rx="0" fill="#ffffff"/>
+<text x="294.77919928825474" y="1020.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">33.2%</text>
+</g>
+<text x="7" y="1053" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">ChemBERTa 5M-MTR</text>
+<rect x="5" y="1036" width="350" height="1" rx="0" fill="#e5ecee"/>
+<rect x="7.5" y="1061" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="42.0" y="1061" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="76.5" y="1061" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="40.073413617937874" data-split="Grouped-random" data-track="Linear" data-model="ChemBERTa 5M-MTR"><title>ChemBERTa 5M-MTR, Linear, Grouped-random. Mean test RMSE reduction 40.1%.</title>
+<rect x="8" y="1063.0" width="55.3013" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="64.70131079275427" y="1061.75" width="39.43046875" height="13" rx="0" fill="#ffffff"/>
+<text x="66.30131079275426" y="1072.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">40.1%</text>
+</g>
+<g data-reduction="40.34839243846537" data-split="Scaffold" data-track="Linear" data-model="ChemBERTa 5M-MTR"><title>ChemBERTa 5M-MTR, Linear, Scaffold. Mean test RMSE reduction 40.3%.</title>
+<rect x="8" y="1078.5" width="55.6808" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="65.08078156508222" y="1077.25" width="42.86015625" height="13" rx="0" fill="#ffffff"/>
+<text x="66.68078156508221" y="1088.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">40.3%</text>
+</g>
+<rect x="126.5" y="1061" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="161.0" y="1061" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="195.5" y="1061" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="37.6634290996244" data-split="Grouped-random" data-track="Main-flexible" data-model="ChemBERTa 5M-MTR"><title>ChemBERTa 5M-MTR, Main-flexible, Grouped-random. Mean test RMSE reduction 37.7%.</title>
+<rect x="127" y="1063.0" width="51.9755" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="180.37553215748167" y="1061.75" width="39.73125" height="13" rx="0" fill="#ffffff"/>
+<text x="181.97553215748167" y="1072.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">37.7%</text>
+</g>
+<g data-reduction="38.46659400871943" data-split="Scaffold" data-track="Main-flexible" data-model="ChemBERTa 5M-MTR"><title>ChemBERTa 5M-MTR, Main-flexible, Scaffold. Mean test RMSE reduction 38.5%.</title>
+<rect x="127" y="1078.5" width="53.0839" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="181.48389973203282" y="1077.25" width="42.22734375" height="13" rx="0" fill="#ffffff"/>
+<text x="183.08389973203282" y="1088.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">38.5%</text>
+</g>
+<rect x="245.5" y="1061" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="280.0" y="1061" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="314.5" y="1061" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="35.106256467626636" data-split="Grouped-random" data-track="SVR" data-model="ChemBERTa 5M-MTR"><title>ChemBERTa 5M-MTR, SVR, Grouped-random. Mean test RMSE reduction 35.1%.</title>
+<rect x="246" y="1063.0" width="48.4466" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="295.84663392532474" y="1061.75" width="38.5515625" height="13" rx="0" fill="#ffffff"/>
+<text x="297.44663392532476" y="1072.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">35.1%</text>
+</g>
+<g data-reduction="36.67092193463062" data-split="Scaffold" data-track="SVR" data-model="ChemBERTa 5M-MTR"><title>ChemBERTa 5M-MTR, SVR, Scaffold. Mean test RMSE reduction 36.7%.</title>
+<rect x="246" y="1078.5" width="50.6059" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="298.00587226979025" y="1077.25" width="41.62578125" height="13" rx="0" fill="#ffffff"/>
+<text x="299.60587226979027" y="1088.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">36.7%</text>
+</g>
+<text x="7" y="1121" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">ChemBERTa 10M-MTR</text>
+<rect x="5" y="1104" width="350" height="1" rx="0" fill="#e5ecee"/>
+<rect x="7.5" y="1129" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="42.0" y="1129" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="76.5" y="1129" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="38.45297381494236" data-split="Grouped-random" data-track="Linear" data-model="ChemBERTa 10M-MTR"><title>ChemBERTa 10M-MTR, Linear, Grouped-random. Mean test RMSE reduction 38.5%.</title>
+<rect x="8" y="1131.0" width="53.0651" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="62.46510386462045" y="1129.75" width="42.22734375" height="13" rx="0" fill="#ffffff"/>
+<text x="64.06510386462045" y="1140.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">38.5%</text>
+</g>
+<g data-reduction="42.004883864219295" data-split="Scaffold" data-track="Linear" data-model="ChemBERTa 10M-MTR"><title>ChemBERTa 10M-MTR, Linear, Scaffold. Mean test RMSE reduction 42.0%.</title>
+<rect x="8" y="1146.5" width="57.9667" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="67.36673973262263" y="1145.25" width="43.04375" height="13" rx="0" fill="#ffffff"/>
+<text x="68.96673973262263" y="1156.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">42.0%</text>
+</g>
+<rect x="126.5" y="1129" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="161.0" y="1129" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="195.5" y="1129" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="37.8757515725957" data-split="Grouped-random" data-track="Main-flexible" data-model="ChemBERTa 10M-MTR"><title>ChemBERTa 10M-MTR, Main-flexible, Grouped-random. Mean test RMSE reduction 37.9%.</title>
+<rect x="127" y="1131.0" width="52.2685" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="180.66853717018208" y="1129.75" width="40.5828125" height="13" rx="0" fill="#ffffff"/>
+<text x="182.26853717018207" y="1140.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">37.9%</text>
+</g>
+<g data-reduction="41.11141247902725" data-split="Scaffold" data-track="Main-flexible" data-model="ChemBERTa 10M-MTR"><title>ChemBERTa 10M-MTR, Main-flexible, Scaffold. Mean test RMSE reduction 41.1%.</title>
+<rect x="127" y="1146.5" width="56.7337" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="185.13374922105763" y="1145.25" width="36.559375" height="13" rx="0" fill="#ffffff"/>
+<text x="186.73374922105762" y="1156.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">41.1%</text>
+</g>
+<rect x="245.5" y="1129" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="280.0" y="1129" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="314.5" y="1129" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="35.767402239002415" data-split="Grouped-random" data-track="SVR" data-model="ChemBERTa 10M-MTR"><title>ChemBERTa 10M-MTR, SVR, Grouped-random. Mean test RMSE reduction 35.8%.</title>
+<rect x="246" y="1131.0" width="49.359" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="296.7590150898233" y="1129.75" width="42.02421875" height="13" rx="0" fill="#ffffff"/>
+<text x="298.35901508982334" y="1140.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">35.8%</text>
+</g>
+<g data-reduction="37.13907027724693" data-split="Scaffold" data-track="SVR" data-model="ChemBERTa 10M-MTR"><title>ChemBERTa 10M-MTR, SVR, Scaffold. Mean test RMSE reduction 37.1%.</title>
+<rect x="246" y="1146.5" width="51.2519" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="298.6519169826007" y="1145.25" width="36.90703125" height="13" rx="0" fill="#ffffff"/>
+<text x="300.25191698260073" y="1156.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">37.1%</text>
+</g>
+<text x="7" y="1189" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">ChemBERTa 77M-MTR</text>
+<rect x="5" y="1172" width="350" height="1" rx="0" fill="#e5ecee"/>
+<rect x="7.5" y="1197" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="42.0" y="1197" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="76.5" y="1197" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="36.63964283337709" data-split="Grouped-random" data-track="Linear" data-model="ChemBERTa 77M-MTR"><title>ChemBERTa 77M-MTR, Linear, Grouped-random. Mean test RMSE reduction 36.6%.</title>
+<rect x="8" y="1199.0" width="50.5627" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="59.96270711006038" y="1197.75" width="42.25078125" height="13" rx="0" fill="#ffffff"/>
+<text x="61.56270711006038" y="1208.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">36.6%</text>
+</g>
+<g data-reduction="3.218118966445121" data-split="Scaffold" data-track="Linear" data-model="ChemBERTa 77M-MTR"><title>ChemBERTa 77M-MTR, Linear, Scaffold. Mean test RMSE reduction 3.2%.</title>
+<rect x="8" y="1214.5" width="4.441" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="13.841004173694268" y="1213.25" width="34.66875" height="13" rx="0" fill="#ffffff"/>
+<text x="15.441004173694267" y="1224.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">3.2%</text>
+</g>
+<rect x="126.5" y="1197" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="161.0" y="1197" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="195.5" y="1197" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="35.44943103850603" data-split="Grouped-random" data-track="Main-flexible" data-model="ChemBERTa 77M-MTR"><title>ChemBERTa 77M-MTR, Main-flexible, Grouped-random. Mean test RMSE reduction 35.4%.</title>
+<rect x="127" y="1199.0" width="48.9202" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="177.32021483313832" y="1197.75" width="42.66484375" height="13" rx="0" fill="#ffffff"/>
+<text x="178.92021483313832" y="1208.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">35.4%</text>
+</g>
+<g data-reduction="4.67592098383778" data-split="Scaffold" data-track="Main-flexible" data-model="ChemBERTa 77M-MTR"><title>ChemBERTa 77M-MTR, Main-flexible, Scaffold. Mean test RMSE reduction 4.7%.</title>
+<rect x="127" y="1214.5" width="6.4528" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="134.85277095769615" y="1213.25" width="34.0984375" height="13" rx="0" fill="#ffffff"/>
+<text x="136.45277095769615" y="1224.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">4.7%</text>
+</g>
+<rect x="245.5" y="1197" width="1" height="30" rx="0" fill="#c4d5dc"/>
+<rect x="280.0" y="1197" width="1" height="30" rx="0" fill="#e5ecee"/>
+<rect x="314.5" y="1197" width="1" height="30" rx="0" fill="#e5ecee"/>
+<g data-reduction="33.720337163047496" data-split="Grouped-random" data-track="SVR" data-model="ChemBERTa 77M-MTR"><title>ChemBERTa 77M-MTR, SVR, Grouped-random. Mean test RMSE reduction 33.7%.</title>
+<rect x="246" y="1199.0" width="46.5341" height="10.5" rx="0.9" fill="#126880"/>
+<rect x="293.93406528500554" y="1197.75" width="41.715625" height="13" rx="0" fill="#ffffff"/>
+<text x="295.53406528500557" y="1208.625" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">33.7%</text>
+</g>
+<g data-reduction="24.734347191439028" data-split="Scaffold" data-track="SVR" data-model="ChemBERTa 77M-MTR"><title>ChemBERTa 77M-MTR, SVR, Scaffold. Mean test RMSE reduction 24.7%.</title>
+<rect x="246" y="1214.5" width="34.1334" height="10.5" rx="0.9" fill="#c36428"/>
+<rect x="281.53339912418585" y="1213.25" width="41.60625" height="13" rx="0" fill="#ffffff"/>
+<text x="283.13339912418587" y="1224.125" text-anchor="start" font-size="12.5" font-weight="500" letter-spacing="0" fill="#142f42">24.7%</text>
+</g>
+<rect x="5" y="1243" width="350" height="1" rx="0" fill="#cedde3"/>
+<text x="5" y="1265" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">Longer bars indicate a larger reduction in mean</text>
+<text x="5" y="1282" text-anchor="start" font-size="12" font-weight="500" letter-spacing="0" fill="#455d6d">test RMSE relative to Morgan fingerprints.</text>
+</g>
+</svg>

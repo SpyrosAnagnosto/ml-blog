@@ -153,6 +153,18 @@ title: Chem Blog
   <div class="home-grid">
 
     <a class="home-card"
+       href="{{ '/esol-results.html' | relative_url }}">
+      <span class="home-tag">Benchmark Results</span>
+      <h3>Do Molecular Embeddings Outperform Morgan Fingerprints on ESOL?</h3>
+      <p>
+        We compare solubility predictions for 1,115 molecules,
+        test which improvements are statistically significant,
+        and report a separate evaluation of CheMeleon.
+      </p>
+      <span class="home-link">Read article →</span>
+    </a>
+
+    <a class="home-card"
        href="{{ '/benchmark-methods.html' | relative_url }}">
       <span class="home-tag">Benchmark Methods</span>
       <h3>Benchmarking Molecular Embeddings</h3>

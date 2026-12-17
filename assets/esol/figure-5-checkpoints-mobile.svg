@@ -1,0 +1,595 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1482" viewBox="0 0 360 1482" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Figure 5. Within-family checkpoint comparisons on ESOL</title>
+<desc id="chart-desc">Thirteen checkpoint pairs across six conditions. Each cell reports the checkpoint with lower mean test RMSE across five repetitions and the absolute difference. ChemFM 3B leads in five of six conditions and Chemformer Large in three. ChemBERTa MTR has lower mean error than MLM in 15 of 18 comparisons. MLM leads in the three scaffold comparisons at 77M. None of the 78 differences was statistically significant after Holm correction.</desc>
+<rect width="360" height="1482" fill="#ffffff"/>
+<g font-family="Inter, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="5" y="19" text-anchor="start" font-size="11.5" font-weight="700" letter-spacing="1.65" fill="#146674">FIGURE 5</text>
+<rect x="84" y="14" width="271" height="1" rx="0" fill="#cedde3"/>
+<text x="5" y="47" text-anchor="start" font-size="20.5" font-weight="700" letter-spacing="-0.55" fill="#142f42">Which checkpoint had lower RMSE?</text>
+<text x="5" y="70" text-anchor="start" font-size="13" font-weight="400" letter-spacing="0" fill="#455d6d">Each cell names the checkpoint with lower mean</text>
+<text x="5" y="88" text-anchor="start" font-size="13" font-weight="400" letter-spacing="0" fill="#455d6d">test RMSE and shows the size of the difference.</text>
+<rect x="5" y="101" width="17" height="16" rx="2" fill="#f7e9ef"/>
+<rect x="5" y="101" width="3" height="16" rx="1" fill="#83365c"/>
+<text x="29" y="114" text-anchor="start" font-size="12.5" font-weight="600" letter-spacing="0" fill="#83365c">First checkpoint</text>
+<rect x="170" y="101" width="17" height="16" rx="2" fill="#d9efed"/>
+<rect x="170" y="101" width="3" height="16" rx="1" fill="#006364"/>
+<text x="194" y="114" text-anchor="start" font-size="12.5" font-weight="600" letter-spacing="0" fill="#006364">Second checkpoint</text>
+<text x="5" y="147" text-anchor="start" font-size="15.5" font-weight="700" letter-spacing="-0.25" fill="#142f42">Model size</text>
+<text x="90.5" y="170" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#142f42">Grouped-random</text>
+<rect x="6.0" y="177" width="169.0" height="1.3" rx="0" fill="#cedde3"/>
+<text x="33.5" y="199" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Linear</text>
+<text x="90.5" y="192" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Main-</text>
+<text x="90.5" y="205" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">flexible</text>
+<text x="147.5" y="199" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">SVR</text>
+<text x="269.5" y="170" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#142f42">Scaffold</text>
+<rect x="185.0" y="177" width="169.0" height="1.3" rx="0" fill="#cedde3"/>
+<text x="212.5" y="199" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Linear</text>
+<text x="269.5" y="192" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Main-</text>
+<text x="269.5" y="205" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">flexible</text>
+<text x="326.5" y="199" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">SVR</text>
+<text x="7" y="230" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">ChemFM</text>
+<text x="264" y="230" text-anchor="end" font-size="13.4" font-weight="700" letter-spacing="0" fill="#83365c">1B</text>
+<text x="283" y="230" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">vs</text>
+<text x="302" y="230" text-anchor="start" font-size="13.4" font-weight="700" letter-spacing="0" fill="#006364">3B</text>
+<g data-first="ChemFM 1B" data-second="ChemFM 3B" data-split="Grouped-random" data-track="Linear" data-difference="-0.020496810244857232" data-lower="ChemFM 1B">
+<title>Grouped-random · Linear · ChemFM 1B had a lower mean test RMSE than ChemFM 3B by 0.020.</title>
+<rect x="6.0" y="238" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="33.5" y="253" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">1B</text>
+<text x="33.5" y="269" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.020</text>
+</g>
+<g data-first="ChemFM 1B" data-second="ChemFM 3B" data-split="Grouped-random" data-track="Main-flexible" data-difference="0.0015420908041357873" data-lower="ChemFM 3B">
+<title>Grouped-random · Main-flexible · ChemFM 3B had a lower mean test RMSE than ChemFM 1B by 0.002.</title>
+<rect x="63.0" y="238" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="90.5" y="253" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">3B</text>
+<text x="90.5" y="269" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.002</text>
+</g>
+<g data-first="ChemFM 1B" data-second="ChemFM 3B" data-split="Grouped-random" data-track="SVR" data-difference="0.008751069920842004" data-lower="ChemFM 3B">
+<title>Grouped-random · SVR · ChemFM 3B had a lower mean test RMSE than ChemFM 1B by 0.009.</title>
+<rect x="120.0" y="238" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="147.5" y="253" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">3B</text>
+<text x="147.5" y="269" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.009</text>
+</g>
+<g data-first="ChemFM 1B" data-second="ChemFM 3B" data-split="Scaffold" data-track="Linear" data-difference="0.04849853262042949" data-lower="ChemFM 3B">
+<title>Scaffold · Linear · ChemFM 3B had a lower mean test RMSE than ChemFM 1B by 0.048.</title>
+<rect x="185.0" y="238" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="212.5" y="253" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">3B</text>
+<text x="212.5" y="269" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.048</text>
+</g>
+<g data-first="ChemFM 1B" data-second="ChemFM 3B" data-split="Scaffold" data-track="Main-flexible" data-difference="0.019692401574933526" data-lower="ChemFM 3B">
+<title>Scaffold · Main-flexible · ChemFM 3B had a lower mean test RMSE than ChemFM 1B by 0.020.</title>
+<rect x="242.0" y="238" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="269.5" y="253" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">3B</text>
+<text x="269.5" y="269" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.020</text>
+</g>
+<g data-first="ChemFM 1B" data-second="ChemFM 3B" data-split="Scaffold" data-track="SVR" data-difference="0.06246098679934744" data-lower="ChemFM 3B">
+<title>Scaffold · SVR · ChemFM 3B had a lower mean test RMSE than ChemFM 1B by 0.062.</title>
+<rect x="299.0" y="238" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="326.5" y="253" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">3B</text>
+<text x="326.5" y="269" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.062</text>
+</g>
+<text x="7" y="297" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">Chemformer</text>
+<text x="264" y="297" text-anchor="end" font-size="13.4" font-weight="700" letter-spacing="0" fill="#83365c">Base</text>
+<text x="283" y="297" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">vs</text>
+<text x="302" y="297" text-anchor="start" font-size="13.4" font-weight="700" letter-spacing="0" fill="#006364">Large</text>
+<g data-first="Chemformer Base" data-second="Chemformer Large" data-split="Grouped-random" data-track="Linear" data-difference="0.008311270820180572" data-lower="Chemformer Large">
+<title>Grouped-random · Linear · Chemformer Large had a lower mean test RMSE than Chemformer Base by 0.008.</title>
+<rect x="6.0" y="305" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="33.5" y="320" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">Large</text>
+<text x="33.5" y="336" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.008</text>
+</g>
+<g data-first="Chemformer Base" data-second="Chemformer Large" data-split="Grouped-random" data-track="Main-flexible" data-difference="0.008904166322764607" data-lower="Chemformer Large">
+<title>Grouped-random · Main-flexible · Chemformer Large had a lower mean test RMSE than Chemformer Base by 0.009.</title>
+<rect x="63.0" y="305" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="90.5" y="320" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">Large</text>
+<text x="90.5" y="336" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.009</text>
+</g>
+<g data-first="Chemformer Base" data-second="Chemformer Large" data-split="Grouped-random" data-track="SVR" data-difference="-0.010834971613782995" data-lower="Chemformer Base">
+<title>Grouped-random · SVR · Chemformer Base had a lower mean test RMSE than Chemformer Large by 0.011.</title>
+<rect x="120.0" y="305" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="147.5" y="320" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">Base</text>
+<text x="147.5" y="336" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.011</text>
+</g>
+<g data-first="Chemformer Base" data-second="Chemformer Large" data-split="Scaffold" data-track="Linear" data-difference="-0.027183003242927373" data-lower="Chemformer Base">
+<title>Scaffold · Linear · Chemformer Base had a lower mean test RMSE than Chemformer Large by 0.027.</title>
+<rect x="185.0" y="305" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="212.5" y="320" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">Base</text>
+<text x="212.5" y="336" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.027</text>
+</g>
+<g data-first="Chemformer Base" data-second="Chemformer Large" data-split="Scaffold" data-track="Main-flexible" data-difference="0.006726761698503258" data-lower="Chemformer Large">
+<title>Scaffold · Main-flexible · Chemformer Large had a lower mean test RMSE than Chemformer Base by 0.007.</title>
+<rect x="242.0" y="305" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="269.5" y="320" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">Large</text>
+<text x="269.5" y="336" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.007</text>
+</g>
+<g data-first="Chemformer Base" data-second="Chemformer Large" data-split="Scaffold" data-track="SVR" data-difference="-0.00644570967108884" data-lower="Chemformer Base">
+<title>Scaffold · SVR · Chemformer Base had a lower mean test RMSE than Chemformer Large by 0.006.</title>
+<rect x="299.0" y="305" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="326.5" y="320" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">Base</text>
+<text x="326.5" y="336" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.006</text>
+</g>
+<text x="5" y="377" text-anchor="start" font-size="15.5" font-weight="700" letter-spacing="-0.25" fill="#142f42">ChemBERTa pretraining data size</text>
+<text x="90.5" y="400" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#142f42">Grouped-random</text>
+<rect x="6.0" y="407" width="169.0" height="1.3" rx="0" fill="#cedde3"/>
+<text x="33.5" y="429" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Linear</text>
+<text x="90.5" y="422" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Main-</text>
+<text x="90.5" y="435" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">flexible</text>
+<text x="147.5" y="429" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">SVR</text>
+<text x="269.5" y="400" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#142f42">Scaffold</text>
+<rect x="185.0" y="407" width="169.0" height="1.3" rx="0" fill="#cedde3"/>
+<text x="212.5" y="429" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Linear</text>
+<text x="269.5" y="422" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Main-</text>
+<text x="269.5" y="435" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">flexible</text>
+<text x="326.5" y="429" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">SVR</text>
+<text x="7" y="460" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">MLM</text>
+<text x="264" y="460" text-anchor="end" font-size="13.4" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="283" y="460" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">vs</text>
+<text x="302" y="460" text-anchor="start" font-size="13.4" font-weight="700" letter-spacing="0" fill="#006364">10M</text>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 10M-MLM" data-split="Grouped-random" data-track="Linear" data-difference="-0.03523383336647083" data-lower="ChemBERTa 5M-MLM">
+<title>Grouped-random · Linear · ChemBERTa 5M-MLM had a lower mean test RMSE than ChemBERTa 10M-MLM by 0.035.</title>
+<rect x="6.0" y="468" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="33.5" y="483" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="33.5" y="499" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.035</text>
+</g>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 10M-MLM" data-split="Grouped-random" data-track="Main-flexible" data-difference="-0.024696398239610184" data-lower="ChemBERTa 5M-MLM">
+<title>Grouped-random · Main-flexible · ChemBERTa 5M-MLM had a lower mean test RMSE than ChemBERTa 10M-MLM by 0.025.</title>
+<rect x="63.0" y="468" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="90.5" y="483" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="90.5" y="499" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.025</text>
+</g>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 10M-MLM" data-split="Grouped-random" data-track="SVR" data-difference="-0.002156249273780242" data-lower="ChemBERTa 5M-MLM">
+<title>Grouped-random · SVR · ChemBERTa 5M-MLM had a lower mean test RMSE than ChemBERTa 10M-MLM by 0.002.</title>
+<rect x="120.0" y="468" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="147.5" y="483" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="147.5" y="499" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.002</text>
+</g>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 10M-MLM" data-split="Scaffold" data-track="Linear" data-difference="0.04148718638176148" data-lower="ChemBERTa 10M-MLM">
+<title>Scaffold · Linear · ChemBERTa 10M-MLM had a lower mean test RMSE than ChemBERTa 5M-MLM by 0.041.</title>
+<rect x="185.0" y="468" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="212.5" y="483" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">10M</text>
+<text x="212.5" y="499" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.041</text>
+</g>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 10M-MLM" data-split="Scaffold" data-track="Main-flexible" data-difference="-0.018468078760366692" data-lower="ChemBERTa 5M-MLM">
+<title>Scaffold · Main-flexible · ChemBERTa 5M-MLM had a lower mean test RMSE than ChemBERTa 10M-MLM by 0.018.</title>
+<rect x="242.0" y="468" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="269.5" y="483" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="269.5" y="499" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.018</text>
+</g>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 10M-MLM" data-split="Scaffold" data-track="SVR" data-difference="0.08864765980005954" data-lower="ChemBERTa 10M-MLM">
+<title>Scaffold · SVR · ChemBERTa 10M-MLM had a lower mean test RMSE than ChemBERTa 5M-MLM by 0.089.</title>
+<rect x="299.0" y="468" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="326.5" y="483" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">10M</text>
+<text x="326.5" y="499" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.089</text>
+</g>
+<text x="7" y="527" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">MLM</text>
+<text x="264" y="527" text-anchor="end" font-size="13.4" font-weight="700" letter-spacing="0" fill="#83365c">10M</text>
+<text x="283" y="527" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">vs</text>
+<text x="302" y="527" text-anchor="start" font-size="13.4" font-weight="700" letter-spacing="0" fill="#006364">77M</text>
+<g data-first="ChemBERTa 10M-MLM" data-second="ChemBERTa 77M-MLM" data-split="Grouped-random" data-track="Linear" data-difference="-0.02699786096203689" data-lower="ChemBERTa 10M-MLM">
+<title>Grouped-random · Linear · ChemBERTa 10M-MLM had a lower mean test RMSE than ChemBERTa 77M-MLM by 0.027.</title>
+<rect x="6.0" y="535" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="33.5" y="550" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">10M</text>
+<text x="33.5" y="566" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.027</text>
+</g>
+<g data-first="ChemBERTa 10M-MLM" data-second="ChemBERTa 77M-MLM" data-split="Grouped-random" data-track="Main-flexible" data-difference="-0.01702548168940472" data-lower="ChemBERTa 10M-MLM">
+<title>Grouped-random · Main-flexible · ChemBERTa 10M-MLM had a lower mean test RMSE than ChemBERTa 77M-MLM by 0.017.</title>
+<rect x="63.0" y="535" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="90.5" y="550" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">10M</text>
+<text x="90.5" y="566" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.017</text>
+</g>
+<g data-first="ChemBERTa 10M-MLM" data-second="ChemBERTa 77M-MLM" data-split="Grouped-random" data-track="SVR" data-difference="-0.008660719359778857" data-lower="ChemBERTa 10M-MLM">
+<title>Grouped-random · SVR · ChemBERTa 10M-MLM had a lower mean test RMSE than ChemBERTa 77M-MLM by 0.009.</title>
+<rect x="120.0" y="535" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="147.5" y="550" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">10M</text>
+<text x="147.5" y="566" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.009</text>
+</g>
+<g data-first="ChemBERTa 10M-MLM" data-second="ChemBERTa 77M-MLM" data-split="Scaffold" data-track="Linear" data-difference="0.038597266422054764" data-lower="ChemBERTa 77M-MLM">
+<title>Scaffold · Linear · ChemBERTa 77M-MLM had a lower mean test RMSE than ChemBERTa 10M-MLM by 0.039.</title>
+<rect x="185.0" y="535" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="212.5" y="550" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">77M</text>
+<text x="212.5" y="566" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.039</text>
+</g>
+<g data-first="ChemBERTa 10M-MLM" data-second="ChemBERTa 77M-MLM" data-split="Scaffold" data-track="Main-flexible" data-difference="0.0058419642056610765" data-lower="ChemBERTa 77M-MLM">
+<title>Scaffold · Main-flexible · ChemBERTa 77M-MLM had a lower mean test RMSE than ChemBERTa 10M-MLM by 0.006.</title>
+<rect x="242.0" y="535" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="269.5" y="550" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">77M</text>
+<text x="269.5" y="566" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.006</text>
+</g>
+<g data-first="ChemBERTa 10M-MLM" data-second="ChemBERTa 77M-MLM" data-split="Scaffold" data-track="SVR" data-difference="-0.049961320968996505" data-lower="ChemBERTa 10M-MLM">
+<title>Scaffold · SVR · ChemBERTa 10M-MLM had a lower mean test RMSE than ChemBERTa 77M-MLM by 0.050.</title>
+<rect x="299.0" y="535" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="326.5" y="550" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">10M</text>
+<text x="326.5" y="566" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.050</text>
+</g>
+<text x="7" y="594" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">MLM</text>
+<text x="264" y="594" text-anchor="end" font-size="13.4" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="283" y="594" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">vs</text>
+<text x="302" y="594" text-anchor="start" font-size="13.4" font-weight="700" letter-spacing="0" fill="#006364">77M</text>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 77M-MLM" data-split="Grouped-random" data-track="Linear" data-difference="-0.062231694328507725" data-lower="ChemBERTa 5M-MLM">
+<title>Grouped-random · Linear · ChemBERTa 5M-MLM had a lower mean test RMSE than ChemBERTa 77M-MLM by 0.062.</title>
+<rect x="6.0" y="602" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="33.5" y="617" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="33.5" y="633" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.062</text>
+</g>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 77M-MLM" data-split="Grouped-random" data-track="Main-flexible" data-difference="-0.0417218799290149" data-lower="ChemBERTa 5M-MLM">
+<title>Grouped-random · Main-flexible · ChemBERTa 5M-MLM had a lower mean test RMSE than ChemBERTa 77M-MLM by 0.042.</title>
+<rect x="63.0" y="602" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="90.5" y="617" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="90.5" y="633" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.042</text>
+</g>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 77M-MLM" data-split="Grouped-random" data-track="SVR" data-difference="-0.010816968633559099" data-lower="ChemBERTa 5M-MLM">
+<title>Grouped-random · SVR · ChemBERTa 5M-MLM had a lower mean test RMSE than ChemBERTa 77M-MLM by 0.011.</title>
+<rect x="120.0" y="602" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="147.5" y="617" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="147.5" y="633" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.011</text>
+</g>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 77M-MLM" data-split="Scaffold" data-track="Linear" data-difference="0.08008445280381624" data-lower="ChemBERTa 77M-MLM">
+<title>Scaffold · Linear · ChemBERTa 77M-MLM had a lower mean test RMSE than ChemBERTa 5M-MLM by 0.080.</title>
+<rect x="185.0" y="602" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="212.5" y="617" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">77M</text>
+<text x="212.5" y="633" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.080</text>
+</g>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 77M-MLM" data-split="Scaffold" data-track="Main-flexible" data-difference="-0.012626114554705614" data-lower="ChemBERTa 5M-MLM">
+<title>Scaffold · Main-flexible · ChemBERTa 5M-MLM had a lower mean test RMSE than ChemBERTa 77M-MLM by 0.013.</title>
+<rect x="242.0" y="602" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="269.5" y="617" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="269.5" y="633" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.013</text>
+</g>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 77M-MLM" data-split="Scaffold" data-track="SVR" data-difference="0.038686338831063025" data-lower="ChemBERTa 77M-MLM">
+<title>Scaffold · SVR · ChemBERTa 77M-MLM had a lower mean test RMSE than ChemBERTa 5M-MLM by 0.039.</title>
+<rect x="299.0" y="602" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="326.5" y="617" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">77M</text>
+<text x="326.5" y="633" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.039</text>
+</g>
+<text x="7" y="668" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">MTR</text>
+<text x="264" y="668" text-anchor="end" font-size="13.4" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="283" y="668" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">vs</text>
+<text x="302" y="668" text-anchor="start" font-size="13.4" font-weight="700" letter-spacing="0" fill="#006364">10M</text>
+<g data-first="ChemBERTa 5M-MTR" data-second="ChemBERTa 10M-MTR" data-split="Grouped-random" data-track="Linear" data-difference="-0.019360967139734387" data-lower="ChemBERTa 5M-MTR">
+<title>Grouped-random · Linear · ChemBERTa 5M-MTR had a lower mean test RMSE than ChemBERTa 10M-MTR by 0.019.</title>
+<rect x="6.0" y="676" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="33.5" y="691" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="33.5" y="707" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.019</text>
+</g>
+<g data-first="ChemBERTa 5M-MTR" data-second="ChemBERTa 10M-MTR" data-split="Grouped-random" data-track="Main-flexible" data-difference="0.002275444017072603" data-lower="ChemBERTa 10M-MTR">
+<title>Grouped-random · Main-flexible · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 5M-MTR by 0.002.</title>
+<rect x="63.0" y="676" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="90.5" y="691" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">10M</text>
+<text x="90.5" y="707" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.002</text>
+</g>
+<g data-first="ChemBERTa 5M-MTR" data-second="ChemBERTa 10M-MTR" data-split="Grouped-random" data-track="SVR" data-difference="0.007073587923425562" data-lower="ChemBERTa 10M-MTR">
+<title>Grouped-random · SVR · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 5M-MTR by 0.007.</title>
+<rect x="120.0" y="676" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="147.5" y="691" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">10M</text>
+<text x="147.5" y="707" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.007</text>
+</g>
+<g data-first="ChemBERTa 5M-MTR" data-second="ChemBERTa 10M-MTR" data-split="Scaffold" data-track="Linear" data-difference="0.022375974087237994" data-lower="ChemBERTa 10M-MTR">
+<title>Scaffold · Linear · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 5M-MTR by 0.022.</title>
+<rect x="185.0" y="676" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="212.5" y="691" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">10M</text>
+<text x="212.5" y="707" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.022</text>
+</g>
+<g data-first="ChemBERTa 5M-MTR" data-second="ChemBERTa 10M-MTR" data-split="Scaffold" data-track="Main-flexible" data-difference="0.03373863035328926" data-lower="ChemBERTa 10M-MTR">
+<title>Scaffold · Main-flexible · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 5M-MTR by 0.034.</title>
+<rect x="242.0" y="676" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="269.5" y="691" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">10M</text>
+<text x="269.5" y="707" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.034</text>
+</g>
+<g data-first="ChemBERTa 5M-MTR" data-second="ChemBERTa 10M-MTR" data-split="Scaffold" data-track="SVR" data-difference="0.005921005426190629" data-lower="ChemBERTa 10M-MTR">
+<title>Scaffold · SVR · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 5M-MTR by 0.006.</title>
+<rect x="299.0" y="676" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="326.5" y="691" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">10M</text>
+<text x="326.5" y="707" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.006</text>
+</g>
+<text x="7" y="735" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">MTR</text>
+<text x="264" y="735" text-anchor="end" font-size="13.4" font-weight="700" letter-spacing="0" fill="#83365c">10M</text>
+<text x="283" y="735" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">vs</text>
+<text x="302" y="735" text-anchor="start" font-size="13.4" font-weight="700" letter-spacing="0" fill="#006364">77M</text>
+<g data-first="ChemBERTa 10M-MTR" data-second="ChemBERTa 77M-MTR" data-split="Grouped-random" data-track="Linear" data-difference="-0.021665625272008236" data-lower="ChemBERTa 10M-MTR">
+<title>Grouped-random · Linear · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 77M-MTR by 0.022.</title>
+<rect x="6.0" y="743" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="33.5" y="758" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">10M</text>
+<text x="33.5" y="774" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.022</text>
+</g>
+<g data-first="ChemBERTa 10M-MTR" data-second="ChemBERTa 77M-MTR" data-split="Grouped-random" data-track="Main-flexible" data-difference="-0.026002695171796587" data-lower="ChemBERTa 10M-MTR">
+<title>Grouped-random · Main-flexible · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 77M-MTR by 0.026.</title>
+<rect x="63.0" y="743" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="90.5" y="758" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">10M</text>
+<text x="90.5" y="774" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.026</text>
+</g>
+<g data-first="ChemBERTa 10M-MTR" data-second="ChemBERTa 77M-MTR" data-split="Grouped-random" data-track="SVR" data-difference="-0.021901516165805913" data-lower="ChemBERTa 10M-MTR">
+<title>Grouped-random · SVR · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 77M-MTR by 0.022.</title>
+<rect x="120.0" y="743" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="147.5" y="758" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">10M</text>
+<text x="147.5" y="774" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.022</text>
+</g>
+<g data-first="ChemBERTa 10M-MTR" data-second="ChemBERTa 77M-MTR" data-split="Scaffold" data-track="Linear" data-difference="-0.5239336786095238" data-lower="ChemBERTa 10M-MTR">
+<title>Scaffold · Linear · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 77M-MTR by 0.524.</title>
+<rect x="185.0" y="743" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="212.5" y="758" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">10M</text>
+<text x="212.5" y="774" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.524</text>
+</g>
+<g data-first="ChemBERTa 10M-MTR" data-second="ChemBERTa 77M-MTR" data-split="Scaffold" data-track="Main-flexible" data-difference="-0.4647893959820771" data-lower="ChemBERTa 10M-MTR">
+<title>Scaffold · Main-flexible · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 77M-MTR by 0.465.</title>
+<rect x="242.0" y="743" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="269.5" y="758" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">10M</text>
+<text x="269.5" y="774" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.465</text>
+</g>
+<g data-first="ChemBERTa 10M-MTR" data-second="ChemBERTa 77M-MTR" data-split="Scaffold" data-track="SVR" data-difference="-0.15689136543981802" data-lower="ChemBERTa 10M-MTR">
+<title>Scaffold · SVR · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 77M-MTR by 0.157.</title>
+<rect x="299.0" y="743" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="326.5" y="758" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">10M</text>
+<text x="326.5" y="774" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.157</text>
+</g>
+<text x="7" y="802" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">MTR</text>
+<text x="264" y="802" text-anchor="end" font-size="13.4" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="283" y="802" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">vs</text>
+<text x="302" y="802" text-anchor="start" font-size="13.4" font-weight="700" letter-spacing="0" fill="#006364">77M</text>
+<g data-first="ChemBERTa 5M-MTR" data-second="ChemBERTa 77M-MTR" data-split="Grouped-random" data-track="Linear" data-difference="-0.04102659241174263" data-lower="ChemBERTa 5M-MTR">
+<title>Grouped-random · Linear · ChemBERTa 5M-MTR had a lower mean test RMSE than ChemBERTa 77M-MTR by 0.041.</title>
+<rect x="6.0" y="810" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="33.5" y="825" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="33.5" y="841" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.041</text>
+</g>
+<g data-first="ChemBERTa 5M-MTR" data-second="ChemBERTa 77M-MTR" data-split="Grouped-random" data-track="Main-flexible" data-difference="-0.02372725115472398" data-lower="ChemBERTa 5M-MTR">
+<title>Grouped-random · Main-flexible · ChemBERTa 5M-MTR had a lower mean test RMSE than ChemBERTa 77M-MTR by 0.024.</title>
+<rect x="63.0" y="810" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="90.5" y="825" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="90.5" y="841" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.024</text>
+</g>
+<g data-first="ChemBERTa 5M-MTR" data-second="ChemBERTa 77M-MTR" data-split="Grouped-random" data-track="SVR" data-difference="-0.01482792824238035" data-lower="ChemBERTa 5M-MTR">
+<title>Grouped-random · SVR · ChemBERTa 5M-MTR had a lower mean test RMSE than ChemBERTa 77M-MTR by 0.015.</title>
+<rect x="120.0" y="810" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="147.5" y="825" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="147.5" y="841" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.015</text>
+</g>
+<g data-first="ChemBERTa 5M-MTR" data-second="ChemBERTa 77M-MTR" data-split="Scaffold" data-track="Linear" data-difference="-0.5015577045222858" data-lower="ChemBERTa 5M-MTR">
+<title>Scaffold · Linear · ChemBERTa 5M-MTR had a lower mean test RMSE than ChemBERTa 77M-MTR by 0.502.</title>
+<rect x="185.0" y="810" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="212.5" y="825" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="212.5" y="841" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.502</text>
+</g>
+<g data-first="ChemBERTa 5M-MTR" data-second="ChemBERTa 77M-MTR" data-split="Scaffold" data-track="Main-flexible" data-difference="-0.4310507656287878" data-lower="ChemBERTa 5M-MTR">
+<title>Scaffold · Main-flexible · ChemBERTa 5M-MTR had a lower mean test RMSE than ChemBERTa 77M-MTR by 0.431.</title>
+<rect x="242.0" y="810" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="269.5" y="825" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="269.5" y="841" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.431</text>
+</g>
+<g data-first="ChemBERTa 5M-MTR" data-second="ChemBERTa 77M-MTR" data-split="Scaffold" data-track="SVR" data-difference="-0.15097036001362737" data-lower="ChemBERTa 5M-MTR">
+<title>Scaffold · SVR · ChemBERTa 5M-MTR had a lower mean test RMSE than ChemBERTa 77M-MTR by 0.151.</title>
+<rect x="299.0" y="810" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="326.5" y="825" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">5M</text>
+<text x="326.5" y="841" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.151</text>
+</g>
+<text x="5" y="882" text-anchor="start" font-size="15.5" font-weight="700" letter-spacing="-0.25" fill="#142f42">ChemBERTa pretraining objective</text>
+<text x="90.5" y="905" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#142f42">Grouped-random</text>
+<rect x="6.0" y="912" width="169.0" height="1.3" rx="0" fill="#cedde3"/>
+<text x="33.5" y="934" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Linear</text>
+<text x="90.5" y="927" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Main-</text>
+<text x="90.5" y="940" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">flexible</text>
+<text x="147.5" y="934" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">SVR</text>
+<text x="269.5" y="905" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#142f42">Scaffold</text>
+<rect x="185.0" y="912" width="169.0" height="1.3" rx="0" fill="#cedde3"/>
+<text x="212.5" y="934" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Linear</text>
+<text x="269.5" y="927" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Main-</text>
+<text x="269.5" y="940" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">flexible</text>
+<text x="326.5" y="934" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">SVR</text>
+<text x="7" y="965" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">5M</text>
+<text x="264" y="965" text-anchor="end" font-size="13.4" font-weight="700" letter-spacing="0" fill="#83365c">MLM</text>
+<text x="283" y="965" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">vs</text>
+<text x="302" y="965" text-anchor="start" font-size="13.4" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 5M-MTR" data-split="Grouped-random" data-track="Linear" data-difference="0.11290726434572314" data-lower="ChemBERTa 5M-MTR">
+<title>Grouped-random · Linear · ChemBERTa 5M-MTR had a lower mean test RMSE than ChemBERTa 5M-MLM by 0.113.</title>
+<rect x="6.0" y="973" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="33.5" y="988" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<text x="33.5" y="1004" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.113</text>
+</g>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 5M-MTR" data-split="Grouped-random" data-track="Main-flexible" data-difference="0.05411876995632634" data-lower="ChemBERTa 5M-MTR">
+<title>Grouped-random · Main-flexible · ChemBERTa 5M-MTR had a lower mean test RMSE than ChemBERTa 5M-MLM by 0.054.</title>
+<rect x="63.0" y="973" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="90.5" y="988" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<text x="90.5" y="1004" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.054</text>
+</g>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 5M-MTR" data-split="Grouped-random" data-track="SVR" data-difference="0.06316614821851559" data-lower="ChemBERTa 5M-MTR">
+<title>Grouped-random · SVR · ChemBERTa 5M-MTR had a lower mean test RMSE than ChemBERTa 5M-MLM by 0.063.</title>
+<rect x="120.0" y="973" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="147.5" y="988" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<text x="147.5" y="1004" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.063</text>
+</g>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 5M-MTR" data-split="Scaffold" data-track="Linear" data-difference="0.17212158966828117" data-lower="ChemBERTa 5M-MTR">
+<title>Scaffold · Linear · ChemBERTa 5M-MTR had a lower mean test RMSE than ChemBERTa 5M-MLM by 0.172.</title>
+<rect x="185.0" y="973" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="212.5" y="988" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<text x="212.5" y="1004" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.172</text>
+</g>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 5M-MTR" data-split="Scaffold" data-track="Main-flexible" data-difference="0.0146936842421872" data-lower="ChemBERTa 5M-MTR">
+<title>Scaffold · Main-flexible · ChemBERTa 5M-MTR had a lower mean test RMSE than ChemBERTa 5M-MLM by 0.015.</title>
+<rect x="242.0" y="973" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="269.5" y="988" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<text x="269.5" y="1004" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.015</text>
+</g>
+<g data-first="ChemBERTa 5M-MLM" data-second="ChemBERTa 5M-MTR" data-split="Scaffold" data-track="SVR" data-difference="0.08292283879372446" data-lower="ChemBERTa 5M-MTR">
+<title>Scaffold · SVR · ChemBERTa 5M-MTR had a lower mean test RMSE than ChemBERTa 5M-MLM by 0.083.</title>
+<rect x="299.0" y="973" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="326.5" y="988" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<text x="326.5" y="1004" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.083</text>
+</g>
+<text x="7" y="1032" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">10M</text>
+<text x="264" y="1032" text-anchor="end" font-size="13.4" font-weight="700" letter-spacing="0" fill="#83365c">MLM</text>
+<text x="283" y="1032" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">vs</text>
+<text x="302" y="1032" text-anchor="start" font-size="13.4" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<g data-first="ChemBERTa 10M-MLM" data-second="ChemBERTa 10M-MTR" data-split="Grouped-random" data-track="Linear" data-difference="0.12878013057245957" data-lower="ChemBERTa 10M-MTR">
+<title>Grouped-random · Linear · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 10M-MLM by 0.129.</title>
+<rect x="6.0" y="1040" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="33.5" y="1055" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<text x="33.5" y="1071" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.129</text>
+</g>
+<g data-first="ChemBERTa 10M-MLM" data-second="ChemBERTa 10M-MTR" data-split="Grouped-random" data-track="Main-flexible" data-difference="0.08109061221300913" data-lower="ChemBERTa 10M-MTR">
+<title>Grouped-random · Main-flexible · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 10M-MLM by 0.081.</title>
+<rect x="63.0" y="1040" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="90.5" y="1055" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<text x="90.5" y="1071" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.081</text>
+</g>
+<g data-first="ChemBERTa 10M-MLM" data-second="ChemBERTa 10M-MTR" data-split="Grouped-random" data-track="SVR" data-difference="0.07239598541572138" data-lower="ChemBERTa 10M-MTR">
+<title>Grouped-random · SVR · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 10M-MLM by 0.072.</title>
+<rect x="120.0" y="1040" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="147.5" y="1055" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<text x="147.5" y="1071" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.072</text>
+</g>
+<g data-first="ChemBERTa 10M-MLM" data-second="ChemBERTa 10M-MTR" data-split="Scaffold" data-track="Linear" data-difference="0.1530103773737577" data-lower="ChemBERTa 10M-MTR">
+<title>Scaffold · Linear · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 10M-MLM by 0.153.</title>
+<rect x="185.0" y="1040" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="212.5" y="1055" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<text x="212.5" y="1071" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.153</text>
+</g>
+<g data-first="ChemBERTa 10M-MLM" data-second="ChemBERTa 10M-MTR" data-split="Scaffold" data-track="Main-flexible" data-difference="0.06690039335584315" data-lower="ChemBERTa 10M-MTR">
+<title>Scaffold · Main-flexible · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 10M-MLM by 0.067.</title>
+<rect x="242.0" y="1040" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="269.5" y="1055" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<text x="269.5" y="1071" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.067</text>
+</g>
+<g data-first="ChemBERTa 10M-MLM" data-second="ChemBERTa 10M-MTR" data-split="Scaffold" data-track="SVR" data-difference="0.00019618441985556068" data-lower="ChemBERTa 10M-MTR">
+<title>Scaffold · SVR · ChemBERTa 10M-MTR had a lower mean test RMSE than ChemBERTa 10M-MLM by 0.0002.</title>
+<rect x="299.0" y="1040" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="326.5" y="1055" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<text x="326.5" y="1071" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.0002</text>
+</g>
+<text x="7" y="1099" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">77M</text>
+<text x="264" y="1099" text-anchor="end" font-size="13.4" font-weight="700" letter-spacing="0" fill="#83365c">MLM</text>
+<text x="283" y="1099" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">vs</text>
+<text x="302" y="1099" text-anchor="start" font-size="13.4" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<g data-first="ChemBERTa 77M-MLM" data-second="ChemBERTa 77M-MTR" data-split="Grouped-random" data-track="Linear" data-difference="0.13411236626248824" data-lower="ChemBERTa 77M-MTR">
+<title>Grouped-random · Linear · ChemBERTa 77M-MTR had a lower mean test RMSE than ChemBERTa 77M-MLM by 0.134.</title>
+<rect x="6.0" y="1107" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="33.5" y="1122" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<text x="33.5" y="1138" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.134</text>
+</g>
+<g data-first="ChemBERTa 77M-MLM" data-second="ChemBERTa 77M-MTR" data-split="Grouped-random" data-track="Main-flexible" data-difference="0.07211339873061726" data-lower="ChemBERTa 77M-MTR">
+<title>Grouped-random · Main-flexible · ChemBERTa 77M-MTR had a lower mean test RMSE than ChemBERTa 77M-MLM by 0.072.</title>
+<rect x="63.0" y="1107" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="90.5" y="1122" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<text x="90.5" y="1138" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.072</text>
+</g>
+<g data-first="ChemBERTa 77M-MLM" data-second="ChemBERTa 77M-MTR" data-split="Grouped-random" data-track="SVR" data-difference="0.059155188609694334" data-lower="ChemBERTa 77M-MTR">
+<title>Grouped-random · SVR · ChemBERTa 77M-MTR had a lower mean test RMSE than ChemBERTa 77M-MLM by 0.059.</title>
+<rect x="120.0" y="1107" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="147.5" y="1122" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">MTR</text>
+<text x="147.5" y="1138" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.059</text>
+</g>
+<g data-first="ChemBERTa 77M-MLM" data-second="ChemBERTa 77M-MTR" data-split="Scaffold" data-track="Linear" data-difference="-0.40952056765782086" data-lower="ChemBERTa 77M-MLM">
+<title>Scaffold · Linear · ChemBERTa 77M-MLM had a lower mean test RMSE than ChemBERTa 77M-MTR by 0.410.</title>
+<rect x="185.0" y="1107" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="212.5" y="1122" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">MLM</text>
+<text x="212.5" y="1138" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.410</text>
+</g>
+<g data-first="ChemBERTa 77M-MLM" data-second="ChemBERTa 77M-MTR" data-split="Scaffold" data-track="Main-flexible" data-difference="-0.403730966831895" data-lower="ChemBERTa 77M-MLM">
+<title>Scaffold · Main-flexible · ChemBERTa 77M-MLM had a lower mean test RMSE than ChemBERTa 77M-MTR by 0.404.</title>
+<rect x="242.0" y="1107" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="269.5" y="1122" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">MLM</text>
+<text x="269.5" y="1138" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.404</text>
+</g>
+<g data-first="ChemBERTa 77M-MLM" data-second="ChemBERTa 77M-MTR" data-split="Scaffold" data-track="SVR" data-difference="-0.10673386005096594" data-lower="ChemBERTa 77M-MLM">
+<title>Scaffold · SVR · ChemBERTa 77M-MLM had a lower mean test RMSE than ChemBERTa 77M-MTR by 0.107.</title>
+<rect x="299.0" y="1107" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="326.5" y="1122" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">MLM</text>
+<text x="326.5" y="1138" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.107</text>
+</g>
+<text x="5" y="1179" text-anchor="start" font-size="15.5" font-weight="700" letter-spacing="-0.25" fill="#142f42">Multiple differences between checkpoints</text>
+<text x="90.5" y="1202" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#142f42">Grouped-random</text>
+<rect x="6.0" y="1209" width="169.0" height="1.3" rx="0" fill="#cedde3"/>
+<text x="33.5" y="1231" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Linear</text>
+<text x="90.5" y="1224" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Main-</text>
+<text x="90.5" y="1237" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">flexible</text>
+<text x="147.5" y="1231" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">SVR</text>
+<text x="269.5" y="1202" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0" fill="#142f42">Scaffold</text>
+<rect x="185.0" y="1209" width="169.0" height="1.3" rx="0" fill="#cedde3"/>
+<text x="212.5" y="1231" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Linear</text>
+<text x="269.5" y="1224" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">Main-</text>
+<text x="269.5" y="1237" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">flexible</text>
+<text x="326.5" y="1231" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="0" fill="#455d6d">SVR</text>
+<text x="7" y="1262" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">MoLFormer</text>
+<text x="264" y="1262" text-anchor="end" font-size="13.4" font-weight="700" letter-spacing="0" fill="#83365c">XL</text>
+<text x="283" y="1262" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">vs</text>
+<text x="302" y="1262" text-anchor="start" font-size="13.4" font-weight="700" letter-spacing="0" fill="#006364">c3</text>
+<g data-first="MoLFormer XL-both-10pct" data-second="MoLFormer c3-1.1B" data-split="Grouped-random" data-track="Linear" data-difference="0.006170963770418392" data-lower="MoLFormer c3-1.1B">
+<title>Grouped-random · Linear · MoLFormer c3-1.1B had a lower mean test RMSE than MoLFormer XL-both-10pct by 0.006.</title>
+<rect x="6.0" y="1270" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="33.5" y="1285" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">c3</text>
+<text x="33.5" y="1301" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.006</text>
+</g>
+<g data-first="MoLFormer XL-both-10pct" data-second="MoLFormer c3-1.1B" data-split="Grouped-random" data-track="Main-flexible" data-difference="0.014801555279171841" data-lower="MoLFormer c3-1.1B">
+<title>Grouped-random · Main-flexible · MoLFormer c3-1.1B had a lower mean test RMSE than MoLFormer XL-both-10pct by 0.015.</title>
+<rect x="63.0" y="1270" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="90.5" y="1285" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">c3</text>
+<text x="90.5" y="1301" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.015</text>
+</g>
+<g data-first="MoLFormer XL-both-10pct" data-second="MoLFormer c3-1.1B" data-split="Grouped-random" data-track="SVR" data-difference="-0.017124276443995345" data-lower="MoLFormer XL-both-10pct">
+<title>Grouped-random · SVR · MoLFormer XL-both-10pct had a lower mean test RMSE than MoLFormer c3-1.1B by 0.017.</title>
+<rect x="120.0" y="1270" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="147.5" y="1285" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">XL</text>
+<text x="147.5" y="1301" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.017</text>
+</g>
+<g data-first="MoLFormer XL-both-10pct" data-second="MoLFormer c3-1.1B" data-split="Scaffold" data-track="Linear" data-difference="0.008400630007493493" data-lower="MoLFormer c3-1.1B">
+<title>Scaffold · Linear · MoLFormer c3-1.1B had a lower mean test RMSE than MoLFormer XL-both-10pct by 0.008.</title>
+<rect x="185.0" y="1270" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="212.5" y="1285" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">c3</text>
+<text x="212.5" y="1301" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.008</text>
+</g>
+<g data-first="MoLFormer XL-both-10pct" data-second="MoLFormer c3-1.1B" data-split="Scaffold" data-track="Main-flexible" data-difference="0.03327266239800299" data-lower="MoLFormer c3-1.1B">
+<title>Scaffold · Main-flexible · MoLFormer c3-1.1B had a lower mean test RMSE than MoLFormer XL-both-10pct by 0.033.</title>
+<rect x="242.0" y="1270" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="269.5" y="1285" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">c3</text>
+<text x="269.5" y="1301" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.033</text>
+</g>
+<g data-first="MoLFormer XL-both-10pct" data-second="MoLFormer c3-1.1B" data-split="Scaffold" data-track="SVR" data-difference="0.0011432636054269363" data-lower="MoLFormer c3-1.1B">
+<title>Scaffold · SVR · MoLFormer c3-1.1B had a lower mean test RMSE than MoLFormer XL-both-10pct by 0.001.</title>
+<rect x="299.0" y="1270" width="55.0" height="39" rx="2" fill="#d9efed"/>
+<text x="326.5" y="1285" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#006364">c3</text>
+<text x="326.5" y="1301" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.001</text>
+</g>
+<text x="7" y="1329" text-anchor="start" font-size="13.4" font-weight="600" letter-spacing="0" fill="#142f42">ChemBERTa MLM</text>
+<text x="264" y="1329" text-anchor="end" font-size="13.4" font-weight="700" letter-spacing="0" fill="#83365c">77M</text>
+<text x="283" y="1329" text-anchor="middle" font-size="12" font-weight="400" letter-spacing="0" fill="#455d6d">vs</text>
+<text x="302" y="1329" text-anchor="start" font-size="13.4" font-weight="700" letter-spacing="0" fill="#006364">100M</text>
+<g data-first="ChemBERTa 77M-MLM" data-second="ChemBERTa 100M-MLM" data-split="Grouped-random" data-track="Linear" data-difference="-0.1053115006221722" data-lower="ChemBERTa 77M-MLM">
+<title>Grouped-random · Linear · ChemBERTa 77M-MLM had a lower mean test RMSE than ChemBERTa 100M-MLM by 0.105.</title>
+<rect x="6.0" y="1337" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="33.5" y="1352" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">77M</text>
+<text x="33.5" y="1368" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.105</text>
+</g>
+<g data-first="ChemBERTa 77M-MLM" data-second="ChemBERTa 100M-MLM" data-split="Grouped-random" data-track="Main-flexible" data-difference="-0.22313463026380065" data-lower="ChemBERTa 77M-MLM">
+<title>Grouped-random · Main-flexible · ChemBERTa 77M-MLM had a lower mean test RMSE than ChemBERTa 100M-MLM by 0.223.</title>
+<rect x="63.0" y="1337" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="90.5" y="1352" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">77M</text>
+<text x="90.5" y="1368" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.223</text>
+</g>
+<g data-first="ChemBERTa 77M-MLM" data-second="ChemBERTa 100M-MLM" data-split="Grouped-random" data-track="SVR" data-difference="-0.22436117104227637" data-lower="ChemBERTa 77M-MLM">
+<title>Grouped-random · SVR · ChemBERTa 77M-MLM had a lower mean test RMSE than ChemBERTa 100M-MLM by 0.224.</title>
+<rect x="120.0" y="1337" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="147.5" y="1352" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">77M</text>
+<text x="147.5" y="1368" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.224</text>
+</g>
+<g data-first="ChemBERTa 77M-MLM" data-second="ChemBERTa 100M-MLM" data-split="Scaffold" data-track="Linear" data-difference="-0.2759552179577684" data-lower="ChemBERTa 77M-MLM">
+<title>Scaffold · Linear · ChemBERTa 77M-MLM had a lower mean test RMSE than ChemBERTa 100M-MLM by 0.276.</title>
+<rect x="185.0" y="1337" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="212.5" y="1352" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">77M</text>
+<text x="212.5" y="1368" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.276</text>
+</g>
+<g data-first="ChemBERTa 77M-MLM" data-second="ChemBERTa 100M-MLM" data-split="Scaffold" data-track="Main-flexible" data-difference="-0.29989735078294877" data-lower="ChemBERTa 77M-MLM">
+<title>Scaffold · Main-flexible · ChemBERTa 77M-MLM had a lower mean test RMSE than ChemBERTa 100M-MLM by 0.300.</title>
+<rect x="242.0" y="1337" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="269.5" y="1352" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">77M</text>
+<text x="269.5" y="1368" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.300</text>
+</g>
+<g data-first="ChemBERTa 77M-MLM" data-second="ChemBERTa 100M-MLM" data-split="Scaffold" data-track="SVR" data-difference="-0.33499591833498205" data-lower="ChemBERTa 77M-MLM">
+<title>Scaffold · SVR · ChemBERTa 77M-MLM had a lower mean test RMSE than ChemBERTa 100M-MLM by 0.335.</title>
+<rect x="299.0" y="1337" width="55.0" height="39" rx="2" fill="#f7e9ef"/>
+<text x="326.5" y="1352" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0" fill="#83365c">77M</text>
+<text x="326.5" y="1368" text-anchor="middle" font-size="11.75" font-weight="500" letter-spacing="0" fill="#142f42">0.335</text>
+</g>
+<rect x="5" y="1389" width="350" height="1" rx="0" fill="#cedde3"/>
+<text x="5" y="1410" text-anchor="start" font-size="12.25" font-weight="500" letter-spacing="0" fill="#455d6d">ESOL  ·  Mean test RMSE over five repetitions.</text>
+<text x="5" y="1429" text-anchor="start" font-size="12.25" font-weight="400" letter-spacing="0" fill="#455d6d">MoLFormer XL = XL-both-10pct and c3 = c3-1.1B.</text>
+<text x="5" y="1453" text-anchor="start" font-size="12.6" font-weight="600" letter-spacing="0" fill="#142f42">None of the 78 differences reached statistical</text>
+<text x="5" y="1471" text-anchor="start" font-size="12.6" font-weight="600" letter-spacing="0" fill="#142f42">significance after Holm correction (α = 0.05).</text>
+</g>
+</svg>
